@@ -1,0 +1,12 @@
+# Tyre rules for the 2025 season (SPEC §5.5). Rules are data, not code.
+season: 2025
+rules:
+  - id: dry-two-compounds
+    description: A dry race must use at least 2 different dry compounds.
+    min_dry_compounds: 2
+    source_url: https://www.fia.com/regulation/category/110
+  - id: monaco-two-stops
+    description: 2025 Monaco Grand Prix only. At least 2 pit stops (3 sets of tyres).
+    circuit: monaco
+    min_stops: 2
+    source_url: https://en.wikipedia.org/wiki/2025_Monaco_Grand_Prix

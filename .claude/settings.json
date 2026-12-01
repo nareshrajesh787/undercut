@@ -1,0 +1,13 @@
+{
+  "model": "sonnet",
+  "permissions": {
+    "deny": [
+      "Read(./data/lake/**)",
+      "Read(./.cache/**)",
+      "Edit(./scripts/gates/**)",
+      "Write(./scripts/gates/**)",
+      "Edit(./forecasts/**)",
+      "Write(./forecasts/**)"
+    ]
+  }
+}
