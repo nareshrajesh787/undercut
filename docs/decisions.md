@@ -64,3 +64,10 @@ The simulator uses uniforms stratified within each previous-state group. This is
 **What:** `forecast_race` predicts every lap after the cutoff that has a compound and tyre age. Scoring joins to the lake's clean target laps afterwards.
 **Why:** whether a future lap is clean depends on the future (slow-outlier median), so choosing forecast rows by it leaks. The gate's perturbation check (2.06) caught this.
 **Also:** a race-cutoff with no clean training laps (e.g. the 2025 Miami wet start at 25%) yields an empty forecast and a row with `n_laps = 0`.
+
+## 2026-12-01: Phase 2 decisions (taken by the agent on the owner's instruction to use judgement; revert in review if you disagree)
+
+- **SPEC §7.4 #4 reworded** (see the SPEC diff in this PR). The literal claim is false under the `types.py` semantics: a higher entry hazard makes staying out more valuable, because a cheaper later stop stays available, and 40-60% of states flip. The tested claim is that the SC option value never falls as the hazards scale up.
+- **M3 baseline:** M3 beats the plain constant rate on 2026 (0.09146 vs 0.09203 pooled log-loss) but not `constant_recent`, which weights the target's own season (0.09090). §8.3 says only "constant rate", so the gate stays as written. Do not claim M3 beats every baseline. On 2024 and 2025 it beats both. Revisit once more 2026 races are in.
+- **Pit loss in the DP:** `DPProblem.pit_loss_s[s]` is the incremental loss over a green-flag stop on top of the lap cost and `slowdown_s[s]`. M2's lake-derived whole-lap loss (about 80 s under SC) already contains the neutralized-lap slowdown, so the adapter that builds a `DPProblem` from M2 must set `pit_loss_s[SC] = M2 median - slowdown_s[SC]` (likewise for VSC). It is not built yet (Phase 3/4); the DP itself is unchanged.
+- **ruff skips `scripts/gates/`:** kept. Gates stay byte-for-byte as the owner approves them.
