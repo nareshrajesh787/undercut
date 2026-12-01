@@ -28,3 +28,9 @@
 
 **Unverified**
 - Official numbers come from `make eval` (eval-agent). Gate 2.17-2.20 not yet run end to end. M2 error and M4/M1b not evaluated or built.
+
+## 2026-12-01 session: Phase 3
+
+- Done: `undercut forecast` and `undercut score` (`src/undercut/forecast/`), append-only CI guard and tests, ingest/forecast/score workflows with generated schedules, gate 3 passes offline (16/19; 3 online checks skipped).
+- Failed or changed: first forecast used all practice laps and gave implausible wear slopes (0.2-0.5 s/lap); restricted to long runs.
+- Unverified: the online replay (gate checks 3.17-3.19) needs the workflows on `main`, then dispatching forecast and score for 2025 round 24; live ingest/forecast path; Abu Dhabi 2026 schedule.
