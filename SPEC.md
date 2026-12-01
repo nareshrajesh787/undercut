@@ -214,7 +214,7 @@ At each replay lap: update M1 with laps ≤ t (all drivers), set the current sta
 1. The DP equals brute force on all plans with ≤ 2 stops, on 5 no-SC races (tolerance 1e-6 s).
 2. With hazard = 0, the closed-loop and open-loop optima are identical; SC option value = 0.
 3. SC option value ≥ 0 always.
-4. Monotonicity: increasing the hazard never makes "pit under SC" less attractive at a fixed state.
+4. Monotonicity: scaling up the SC and VSC entry hazards never decreases the SC option value (open-loop minus closed-loop expected time).
 5. Consistency: the simulator's mean time for a fixed policy equals the DP expected value within 0.5 s over 10,000 scenarios.
 6. Rules: no output plan uses a single dry compound; no stint exceeds A_max.
 7. Python and TypeScript parity on 50 golden cases: expected times within 1e-6 s, identical policies.
