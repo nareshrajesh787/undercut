@@ -1,0 +1,25 @@
+{
+  "races": [
+    {
+      "event_name": "Abu Dhabi Grand Prix",
+      "id": "2025-24",
+      "round": 24,
+      "season": 2025,
+      "total_laps": 58
+    },
+    {
+      "event_name": "Las Vegas Grand Prix",
+      "id": "2026-21",
+      "round": 21,
+      "season": 2026,
+      "total_laps": 50
+    },
+    {
+      "event_name": "Qatar Grand Prix",
+      "id": "2026-22",
+      "round": 22,
+      "season": 2026,
+      "total_laps": 57
+    }
+  ]
+}

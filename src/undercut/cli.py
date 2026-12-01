@@ -34,6 +34,11 @@ def main(argv: list[str] | None = None) -> int:
     sc.add_argument("round", type=int)
     sc.add_argument("--root", type=Path, default=Path.cwd())
     sc.add_argument("--lake", type=Path, default=None, help="default ROOT/data/lake")
+    ex = sub.add_parser("export", help="golden parity cases or site-data/ (SPEC §10.2, §10.4)")
+    ex.add_argument("what", choices=("golden", "site"))
+    ex.add_argument("--root", type=Path, default=Path.cwd())
+    ex.add_argument("--out", type=Path, default=None, help="default ROOT")
+    ex.add_argument("--lake", type=Path, default=None, help="default ROOT/data/lake")
     args = parser.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
     if args.command == "data":
@@ -46,6 +51,19 @@ def main(argv: list[str] | None = None) -> int:
         from undercut.types import LAP_MODELS
 
         run_eval(args.root, models=tuple(args.models) if args.models else LAP_MODELS)
+    elif args.command == "export":
+        out = args.out if args.out is not None else args.root
+        if args.what == "golden":
+            from undercut.export import golden
+
+            paths = golden.write(out)
+        else:
+            from undercut.eval.backtest import load_lake
+            from undercut.export import site
+
+            lake_dir = args.lake if args.lake is not None else args.root / "data" / "lake"
+            paths = site.write(load_lake(lake_dir), args.root, out)
+        sys.stdout.write("".join(f"{p}\n" for p in paths))
     elif args.command in ("forecast", "score"):
         return _forecast_or_score(args)
     return 0

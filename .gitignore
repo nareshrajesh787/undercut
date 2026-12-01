@@ -9,5 +9,4 @@ __pycache__/
 data/lake/
 node_modules/
 web/dist/
-site-data/
 *.ipynb_checkpoints

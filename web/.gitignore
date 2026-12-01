@@ -1,0 +1,6 @@
+node_modules
+.next
+out
+public/site-data
+next-env.d.ts
+*.tsbuildinfo

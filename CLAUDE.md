@@ -34,6 +34,9 @@ make gate-3 GATE_ARGS=--offline  # CI form of gate 3: skips the online replay ch
 uv run undercut forecast <season> <round> [--dry-run]   # SPEC §9.2
 uv run undercut score <season> <round>                  # SPEC §9.4
 cd web && pnpm test           # vitest incl. Python↔TS parity
+cd web && pnpm build          # static export to web/out/
+cd web && pnpm exec playwright install chromium   # once; needed by make gate-4
+uv run undercut export golden|site   # parity cases (tests/golden/) and site-data/
 ```
 
 Keep this list current. If you add a command, document it here.

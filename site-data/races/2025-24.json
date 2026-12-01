@@ -1,0 +1,7037 @@
+{
+  "circuit_key": 70,
+  "circuit_name": "Yas Marina Circuit",
+  "drivers": [
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "ALB",
+      "stints": [
+        {
+          "compound": "SOFT",
+          "end_lap": 8,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 33,
+          "start_lap": 9
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 34
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "ALO",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 16,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 17
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "ANT",
+      "stints": [
+        {
+          "compound": "HARD",
+          "end_lap": 32,
+          "start_lap": 1
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 33
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "BEA",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 14,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 15
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "BOR",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 15,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 16
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        }
+      ],
+      "driver": "COL",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 15,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 40,
+          "start_lap": 16
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 57,
+          "start_lap": 41
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        }
+      ],
+      "driver": "GAS",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 13,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 40,
+          "start_lap": 14
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 57,
+          "start_lap": 41
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        }
+      ],
+      "driver": "HAD",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 14,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 57,
+          "start_lap": 15
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "HAM",
+      "stints": [
+        {
+          "compound": "SOFT",
+          "end_lap": 8,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 31,
+          "start_lap": 9
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 32
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "HUL",
+      "stints": [
+        {
+          "compound": "SOFT",
+          "end_lap": 7,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 42,
+          "start_lap": 8
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 43
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        }
+      ],
+      "driver": "LAW",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 21,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 57,
+          "start_lap": 22
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "LEC",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 16,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 39,
+          "start_lap": 17
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 40
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "NOR",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 16,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 40,
+          "start_lap": 17
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 41
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "OCO",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 19,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 20
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "PIA",
+      "stints": [
+        {
+          "compound": "HARD",
+          "end_lap": 41,
+          "start_lap": 1
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 42
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "HARD",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "RUS",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 14,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 15
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "SAI",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 18,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 19
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "MEDIUM",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "STR",
+      "stints": [
+        {
+          "compound": "HARD",
+          "end_lap": 42,
+          "start_lap": 1
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 43
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "TSU",
+      "stints": [
+        {
+          "compound": "HARD",
+          "end_lap": 32,
+          "start_lap": 1
+        },
+        {
+          "compound": "MEDIUM",
+          "end_lap": 58,
+          "start_lap": 33
+        }
+      ]
+    },
+    {
+      "advice": [
+        {
+          "green": "stay",
+          "lap": 1,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 2,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 3,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 4,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 5,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 6,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 7,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 8,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 9,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 10,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 11,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 12,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 13,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 14,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 15,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 16,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 17,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 18,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 19,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 20,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 21,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 22,
+          "sc": "stay"
+        },
+        {
+          "green": "SOFT",
+          "lap": 23,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 24,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 25,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 26,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 27,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 28,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 29,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 30,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 31,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 32,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 33,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 34,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 35,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 36,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 37,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 38,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 39,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 40,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 41,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 42,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 43,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 44,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 45,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 46,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 47,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 48,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 49,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 50,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 51,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 52,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 53,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 54,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 55,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 56,
+          "sc": "stay"
+        },
+        {
+          "green": "stay",
+          "lap": 57,
+          "sc": "stay"
+        }
+      ],
+      "driver": "VER",
+      "stints": [
+        {
+          "compound": "MEDIUM",
+          "end_lap": 23,
+          "start_lap": 1
+        },
+        {
+          "compound": "HARD",
+          "end_lap": 58,
+          "start_lap": 24
+        }
+      ]
+    }
+  ],
+  "event_name": "Abu Dhabi Grand Prix",
+  "neutralizations": [],
+  "round": 24,
+  "season": 2025,
+  "total_laps": 58,
+  "wear": [
+    {
+      "beta": {
+        "HARD": [
+          0.0506,
+          0.0345
+        ],
+        "MEDIUM": [
+          0.0632,
+          0.0409
+        ],
+        "SOFT": [
+          0.0867,
+          0.0516
+        ]
+      },
+      "lap": 1
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0506,
+          0.0345
+        ],
+        "MEDIUM": [
+          0.0632,
+          0.0409
+        ],
+        "SOFT": [
+          0.0867,
+          0.0516
+        ]
+      },
+      "lap": 2
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0261,
+          0.034
+        ],
+        "MEDIUM": [
+          0.0297,
+          0.0399
+        ],
+        "SOFT": [
+          0.0421,
+          0.0505
+        ]
+      },
+      "lap": 3
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0193,
+          0.0327
+        ],
+        "MEDIUM": [
+          0.0186,
+          0.0372
+        ],
+        "SOFT": [
+          0.0314,
+          0.0483
+        ]
+      },
+      "lap": 4
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0058,
+          0.0309
+        ],
+        "MEDIUM": [
+          -0.0014,
+          0.0332
+        ],
+        "SOFT": [
+          0.008,
+          0.0452
+        ]
+      },
+      "lap": 5
+    },
+    {
+      "beta": {
+        "HARD": [
+          -0.0018,
+          0.0286
+        ],
+        "MEDIUM": [
+          -0.003,
+          0.0285
+        ],
+        "SOFT": [
+          -0.007,
+          0.0407
+        ]
+      },
+      "lap": 6
+    },
+    {
+      "beta": {
+        "HARD": [
+          -0.0017,
+          0.0263
+        ],
+        "MEDIUM": [
+          0.0001,
+          0.0243
+        ],
+        "SOFT": [
+          -0.0035,
+          0.0369
+        ]
+      },
+      "lap": 7
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0001,
+          0.0244
+        ],
+        "MEDIUM": [
+          0.0038,
+          0.021
+        ],
+        "SOFT": [
+          -0.0016,
+          0.0355
+        ]
+      },
+      "lap": 8
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.001,
+          0.0225
+        ],
+        "MEDIUM": [
+          -0.0024,
+          0.0183
+        ],
+        "SOFT": [
+          -0.0065,
+          0.0348
+        ]
+      },
+      "lap": 9
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0084,
+          0.0207
+        ],
+        "MEDIUM": [
+          0.0074,
+          0.016
+        ],
+        "SOFT": [
+          -0.0003,
+          0.0342
+        ]
+      },
+      "lap": 10
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0223,
+          0.0192
+        ],
+        "MEDIUM": [
+          0.0265,
+          0.0143
+        ],
+        "SOFT": [
+          0.0092,
+          0.0339
+        ]
+      },
+      "lap": 11
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.04,
+          0.0179
+        ],
+        "MEDIUM": [
+          0.043,
+          0.0131
+        ],
+        "SOFT": [
+          0.0198,
+          0.0338
+        ]
+      },
+      "lap": 12
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0505,
+          0.0167
+        ],
+        "MEDIUM": [
+          0.0531,
+          0.0121
+        ],
+        "SOFT": [
+          0.0234,
+          0.0336
+        ]
+      },
+      "lap": 13
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0601,
+          0.0156
+        ],
+        "MEDIUM": [
+          0.0592,
+          0.0115
+        ],
+        "SOFT": [
+          0.0268,
+          0.0335
+        ]
+      },
+      "lap": 14
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0624,
+          0.0145
+        ],
+        "MEDIUM": [
+          0.0581,
+          0.011
+        ],
+        "SOFT": [
+          0.0256,
+          0.0333
+        ]
+      },
+      "lap": 15
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0616,
+          0.0135
+        ],
+        "MEDIUM": [
+          0.0606,
+          0.0108
+        ],
+        "SOFT": [
+          0.0223,
+          0.0329
+        ]
+      },
+      "lap": 16
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0558,
+          0.0127
+        ],
+        "MEDIUM": [
+          0.0586,
+          0.0106
+        ],
+        "SOFT": [
+          0.0127,
+          0.0327
+        ]
+      },
+      "lap": 17
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0506,
+          0.012
+        ],
+        "MEDIUM": [
+          0.0534,
+          0.0103
+        ],
+        "SOFT": [
+          -0.002,
+          0.0323
+        ]
+      },
+      "lap": 18
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0514,
+          0.0115
+        ],
+        "MEDIUM": [
+          0.0521,
+          0.0102
+        ],
+        "SOFT": [
+          -0.0074,
+          0.0323
+        ]
+      },
+      "lap": 19
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0559,
+          0.0111
+        ],
+        "MEDIUM": [
+          0.0524,
+          0.0101
+        ],
+        "SOFT": [
+          -0.0079,
+          0.0321
+        ]
+      },
+      "lap": 20
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0661,
+          0.0108
+        ],
+        "MEDIUM": [
+          0.0535,
+          0.0101
+        ],
+        "SOFT": [
+          -0.0015,
+          0.0323
+        ]
+      },
+      "lap": 21
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0642,
+          0.0106
+        ],
+        "MEDIUM": [
+          0.055,
+          0.0101
+        ],
+        "SOFT": [
+          0.0057,
+          0.0322
+        ]
+      },
+      "lap": 22
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0642,
+          0.0101
+        ],
+        "MEDIUM": [
+          0.0555,
+          0.0101
+        ],
+        "SOFT": [
+          0.0068,
+          0.0322
+        ]
+      },
+      "lap": 23
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0655,
+          0.0098
+        ],
+        "MEDIUM": [
+          0.0564,
+          0.01
+        ],
+        "SOFT": [
+          0.0086,
+          0.0322
+        ]
+      },
+      "lap": 24
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0619,
+          0.0096
+        ],
+        "MEDIUM": [
+          0.0576,
+          0.0101
+        ],
+        "SOFT": [
+          0.0111,
+          0.0323
+        ]
+      },
+      "lap": 25
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0565,
+          0.0094
+        ],
+        "MEDIUM": [
+          0.0592,
+          0.0101
+        ],
+        "SOFT": [
+          0.0141,
+          0.0323
+        ]
+      },
+      "lap": 26
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0536,
+          0.0091
+        ],
+        "MEDIUM": [
+          0.0596,
+          0.0101
+        ],
+        "SOFT": [
+          0.0139,
+          0.0323
+        ]
+      },
+      "lap": 27
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0516,
+          0.0089
+        ],
+        "MEDIUM": [
+          0.0592,
+          0.01
+        ],
+        "SOFT": [
+          0.0134,
+          0.0322
+        ]
+      },
+      "lap": 28
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0511,
+          0.0086
+        ],
+        "MEDIUM": [
+          0.0589,
+          0.01
+        ],
+        "SOFT": [
+          0.0128,
+          0.0322
+        ]
+      },
+      "lap": 29
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0506,
+          0.0085
+        ],
+        "MEDIUM": [
+          0.0593,
+          0.01
+        ],
+        "SOFT": [
+          0.0142,
+          0.0321
+        ]
+      },
+      "lap": 30
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0526,
+          0.0083
+        ],
+        "MEDIUM": [
+          0.0598,
+          0.01
+        ],
+        "SOFT": [
+          0.0157,
+          0.0321
+        ]
+      },
+      "lap": 31
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0534,
+          0.0083
+        ],
+        "MEDIUM": [
+          0.0612,
+          0.01
+        ],
+        "SOFT": [
+          0.0191,
+          0.0321
+        ]
+      },
+      "lap": 32
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0522,
+          0.0078
+        ],
+        "MEDIUM": [
+          0.0606,
+          0.0096
+        ],
+        "SOFT": [
+          0.0174,
+          0.0318
+        ]
+      },
+      "lap": 33
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0577,
+          0.007
+        ],
+        "MEDIUM": [
+          0.0682,
+          0.0091
+        ],
+        "SOFT": [
+          0.0283,
+          0.0314
+        ]
+      },
+      "lap": 34
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0572,
+          0.0066
+        ],
+        "MEDIUM": [
+          0.0702,
+          0.0088
+        ],
+        "SOFT": [
+          0.0288,
+          0.0312
+        ]
+      },
+      "lap": 35
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0565,
+          0.0063
+        ],
+        "MEDIUM": [
+          0.0714,
+          0.0087
+        ],
+        "SOFT": [
+          0.0312,
+          0.0311
+        ]
+      },
+      "lap": 36
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0554,
+          0.0062
+        ],
+        "MEDIUM": [
+          0.0716,
+          0.0087
+        ],
+        "SOFT": [
+          0.0318,
+          0.031
+        ]
+      },
+      "lap": 37
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0558,
+          0.006
+        ],
+        "MEDIUM": [
+          0.0717,
+          0.0087
+        ],
+        "SOFT": [
+          0.032,
+          0.031
+        ]
+      },
+      "lap": 38
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0569,
+          0.0059
+        ],
+        "MEDIUM": [
+          0.0718,
+          0.0087
+        ],
+        "SOFT": [
+          0.0338,
+          0.031
+        ]
+      },
+      "lap": 39
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0558,
+          0.0058
+        ],
+        "MEDIUM": [
+          0.0719,
+          0.0087
+        ],
+        "SOFT": [
+          0.0323,
+          0.031
+        ]
+      },
+      "lap": 40
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0558,
+          0.0058
+        ],
+        "MEDIUM": [
+          0.0708,
+          0.0087
+        ],
+        "SOFT": [
+          0.0318,
+          0.0309
+        ]
+      },
+      "lap": 41
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0552,
+          0.0057
+        ],
+        "MEDIUM": [
+          0.0716,
+          0.0086
+        ],
+        "SOFT": [
+          0.0327,
+          0.0309
+        ]
+      },
+      "lap": 42
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0557,
+          0.0056
+        ],
+        "MEDIUM": [
+          0.0718,
+          0.0085
+        ],
+        "SOFT": [
+          0.0339,
+          0.0309
+        ]
+      },
+      "lap": 43
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0569,
+          0.0055
+        ],
+        "MEDIUM": [
+          0.073,
+          0.0084
+        ],
+        "SOFT": [
+          0.0369,
+          0.0309
+        ]
+      },
+      "lap": 44
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0567,
+          0.0055
+        ],
+        "MEDIUM": [
+          0.0732,
+          0.0083
+        ],
+        "SOFT": [
+          0.0362,
+          0.0308
+        ]
+      },
+      "lap": 45
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0562,
+          0.0054
+        ],
+        "MEDIUM": [
+          0.0741,
+          0.0082
+        ],
+        "SOFT": [
+          0.0346,
+          0.0308
+        ]
+      },
+      "lap": 46
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0555,
+          0.0054
+        ],
+        "MEDIUM": [
+          0.0748,
+          0.0081
+        ],
+        "SOFT": [
+          0.0327,
+          0.0308
+        ]
+      },
+      "lap": 47
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0549,
+          0.0054
+        ],
+        "MEDIUM": [
+          0.0749,
+          0.008
+        ],
+        "SOFT": [
+          0.032,
+          0.0308
+        ]
+      },
+      "lap": 48
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0539,
+          0.0053
+        ],
+        "MEDIUM": [
+          0.0762,
+          0.0079
+        ],
+        "SOFT": [
+          0.032,
+          0.0307
+        ]
+      },
+      "lap": 49
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0528,
+          0.0053
+        ],
+        "MEDIUM": [
+          0.077,
+          0.0077
+        ],
+        "SOFT": [
+          0.0314,
+          0.0307
+        ]
+      },
+      "lap": 50
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0518,
+          0.0053
+        ],
+        "MEDIUM": [
+          0.0793,
+          0.0076
+        ],
+        "SOFT": [
+          0.0315,
+          0.0307
+        ]
+      },
+      "lap": 51
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0511,
+          0.0052
+        ],
+        "MEDIUM": [
+          0.081,
+          0.0075
+        ],
+        "SOFT": [
+          0.0316,
+          0.0307
+        ]
+      },
+      "lap": 52
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0513,
+          0.0052
+        ],
+        "MEDIUM": [
+          0.083,
+          0.0074
+        ],
+        "SOFT": [
+          0.034,
+          0.0308
+        ]
+      },
+      "lap": 53
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0507,
+          0.0052
+        ],
+        "MEDIUM": [
+          0.0861,
+          0.0073
+        ],
+        "SOFT": [
+          0.0355,
+          0.0308
+        ]
+      },
+      "lap": 54
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0502,
+          0.0052
+        ],
+        "MEDIUM": [
+          0.0874,
+          0.0072
+        ],
+        "SOFT": [
+          0.0374,
+          0.0308
+        ]
+      },
+      "lap": 55
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0495,
+          0.0052
+        ],
+        "MEDIUM": [
+          0.0899,
+          0.0071
+        ],
+        "SOFT": [
+          0.0386,
+          0.0308
+        ]
+      },
+      "lap": 56
+    },
+    {
+      "beta": {
+        "HARD": [
+          0.0496,
+          0.0052
+        ],
+        "MEDIUM": [
+          0.0924,
+          0.007
+        ],
+        "SOFT": [
+          0.0416,
+          0.0308
+        ]
+      },
+      "lap": 57
+    }
+  ]
+}

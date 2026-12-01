@@ -35,3 +35,9 @@
 - Failed or changed: first forecast used all practice laps and gave implausible wear slopes (0.2-0.5 s/lap); restricted to long runs.
 - Unverified: the online replay (gate checks 3.17-3.19) needs the workflows on `main`, then dispatching forecast and score for 2025 round 24; live ingest/forecast path; Abu Dhabi 2026 schedule.
 - Update (same day): after merging, dispatched forecast.yml then score.yml for 2025 round 24 (dry run). Both succeeded; tag `forecast-2025-24`, release with SHA-256, score on `forecast-data`. `make gate-3` prints `GATE 3: PASS` (19/19). Still unverified: the live ingest/forecast path and the Abu Dhabi 2026 schedule.
+
+## 2026-12-01 session: Phase 4
+
+- Done: `undercut export golden|site`; web app (Next.js static export, 6 pages) and TS engine (dp, sim, conjugate) in a web worker; 50 DP + 12 conjugate parity tests; gate 4 passes locally 13/13 (Lighthouse accessibility 100 on all pages).
+- Unverified: CI web job on GitHub runners; Vercel deployment.
+- Gaps: sandbox has no tyre-cliff term (params export lacks it); no team deviations on the degradation page; simulator parity is statistical, not bit-level; no eslint.
