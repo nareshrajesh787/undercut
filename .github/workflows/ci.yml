@@ -21,3 +21,4 @@ jobs:
       - run: make test
       # CI runs the gate of every phase passed so far (SPEC §12).
       - run: make gate-1
+      - run: make gate-2
