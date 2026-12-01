@@ -1,4 +1,26 @@
-.PHONY: gate-1
+.PHONY: install data test lint eval site all gate-1
+
+install:
+	uv sync
+
+data:
+	uv run undercut data
+
+test:
+	uv run pytest -q --tb=short
+
+lint:
+	uv run ruff check .
+	uv run ruff format --check .
+	uv run mypy
+
+eval:
+	@echo "not yet implemented (Phase 2)"
+
+site:
+	@echo "not yet implemented (Phase 4)"
+
+all: data test lint eval site
 
 # Phase acceptance gates (KICKOFF; SPEC §15). Owner-owned: do not edit scripts/gates/ to pass.
 # GATE_ARGS=--no-build reuses the existing lake for fast iteration (never prints PASS).

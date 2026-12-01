@@ -1,0 +1,24 @@
+{
+  "seasons": {
+    "2022": {
+      "repo": "https://github.com/TracingInsights/2022",
+      "sha": "df396d091c4a40a3a6b733631da3497f8c91d89f"
+    },
+    "2023": {
+      "repo": "https://github.com/TracingInsights/2023",
+      "sha": "737c84d3ae14b9883a671ca248d015b69cf1cb58"
+    },
+    "2024": {
+      "repo": "https://github.com/TracingInsights/2024",
+      "sha": "d1543a71370d9b617b627319f8ad80b2f85dfd5e"
+    },
+    "2025": {
+      "repo": "https://github.com/TracingInsights/2025",
+      "sha": "dfb3ea3f50b69857fe8e40cabe5e899743c59f6a"
+    },
+    "2026": {
+      "repo": "https://github.com/TracingInsights/2026",
+      "sha": "8e51f23a86ba00bfbfdc6b315be43b52e3f48084"
+    }
+  }
+}

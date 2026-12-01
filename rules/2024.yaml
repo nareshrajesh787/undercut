@@ -1,0 +1,7 @@
+# Tyre rules for the 2024 season (SPEC §5.5). Rules are data, not code.
+season: 2024
+rules:
+  - id: dry-two-compounds
+    description: A dry race must use at least 2 different dry compounds.
+    min_dry_compounds: 2
+    source_url: https://www.fia.com/regulation/category/110
