@@ -1,4 +1,4 @@
-.PHONY: install data test lint eval site all gate-1 gate-2
+.PHONY: install data test lint eval site all gate-1 gate-2 gate-3
 
 install:
 	uv sync
@@ -29,3 +29,7 @@ gate-1:
 
 gate-2:
 	uv run python scripts/gates/phase2.py $(GATE_ARGS)
+
+# GATE_ARGS=--offline skips the online replay checks (CI); prints OFFLINE PASS, never PASS.
+gate-3:
+	uv run python scripts/gates/phase3.py $(GATE_ARGS)
