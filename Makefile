@@ -1,4 +1,4 @@
-.PHONY: install data test lint eval site all gate-1
+.PHONY: install data test lint eval site all gate-1 gate-2
 
 install:
 	uv sync
@@ -15,7 +15,7 @@ lint:
 	uv run mypy
 
 eval:
-	@echo "not yet implemented (Phase 2)"
+	uv run undercut eval
 
 site:
 	@echo "not yet implemented (Phase 4)"
@@ -26,3 +26,6 @@ all: data test lint eval site
 # GATE_ARGS=--no-build reuses the existing lake for fast iteration (never prints PASS).
 gate-1:
 	uv run python scripts/gates/phase1.py $(GATE_ARGS)
+
+gate-2:
+	uv run python scripts/gates/phase2.py $(GATE_ARGS)

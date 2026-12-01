@@ -1,0 +1,8 @@
+check,measured,lower,upper,reference,met
+M1 median lap RMSE below M0b at cutoff 0.5,0.811062,,0.851604,,1
+M1 median lap RMSE below M0b at cutoff 0.75,0.767431,,0.858748,,1
+M1 median remaining-time error at cutoff 0.5 within limit (s),9.171741,,10.0,,1
+M1 pooled 80 interval coverage within band,0.806712,0.75,0.85,,1
+M3 pooled 2026 hazard log-loss below constant rate,0.09146,,0.092022,,1
+M0 at cutoff 0.5 lap RMSE (s) reproduces feasibility baseline 1.58,1.582283,1.501,1.659,1.58,1
+M0 at cutoff 0.5 remaining-time error (s) reproduces feasibility baseline 29.6,30.539854,28.12,31.08,29.6,1
