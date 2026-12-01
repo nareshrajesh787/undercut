@@ -1,0 +1,13 @@
+.DS_Store
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+data/lake/
+node_modules/
+web/dist/
+site-data/
+*.ipynb_checkpoints
