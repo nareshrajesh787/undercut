@@ -1,0 +1,1974 @@
+{
+  "by_era": [
+    {
+      "compound": "SOFT",
+      "era": "2022-2025",
+      "n_races": 35,
+      "p10": 0.0328,
+      "p50": 0.0639,
+      "p90": 0.1522
+    },
+    {
+      "compound": "MEDIUM",
+      "era": "2022-2025",
+      "n_races": 78,
+      "p10": 0.0174,
+      "p50": 0.0595,
+      "p90": 0.1177
+    },
+    {
+      "compound": "HARD",
+      "era": "2022-2025",
+      "n_races": 75,
+      "p10": 0.0158,
+      "p50": 0.0455,
+      "p90": 0.1069
+    },
+    {
+      "compound": "SOFT",
+      "era": "2026",
+      "n_races": 16,
+      "p10": -0.0063,
+      "p50": 0.0422,
+      "p90": 0.0672
+    },
+    {
+      "compound": "MEDIUM",
+      "era": "2026",
+      "n_races": 20,
+      "p10": -0.003,
+      "p50": 0.0507,
+      "p90": 0.0937
+    },
+    {
+      "compound": "HARD",
+      "era": "2026",
+      "n_races": 16,
+      "p10": 0.012,
+      "p50": 0.0437,
+      "p90": 0.0832
+    }
+  ],
+  "by_race": [
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "SOFT",
+      "round": 1,
+      "season": 2022,
+      "slope_s_per_lap": 0.1764
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "MEDIUM",
+      "round": 1,
+      "season": 2022,
+      "slope_s_per_lap": 0.1438
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "HARD",
+      "round": 1,
+      "season": 2022,
+      "slope_s_per_lap": 0.1586
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "MEDIUM",
+      "round": 2,
+      "season": 2022,
+      "slope_s_per_lap": 0.0531
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "HARD",
+      "round": 2,
+      "season": 2022,
+      "slope_s_per_lap": -0.0031
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "MEDIUM",
+      "round": 3,
+      "season": 2022,
+      "slope_s_per_lap": 0.0869
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "HARD",
+      "round": 3,
+      "season": 2022,
+      "slope_s_per_lap": -0.0075
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "MEDIUM",
+      "round": 5,
+      "season": 2022,
+      "slope_s_per_lap": -0.0065
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "HARD",
+      "round": 5,
+      "season": 2022,
+      "slope_s_per_lap": -0.0034
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "SOFT",
+      "round": 6,
+      "season": 2022,
+      "slope_s_per_lap": 0.1374
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "MEDIUM",
+      "round": 6,
+      "season": 2022,
+      "slope_s_per_lap": 0.1174
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "MEDIUM",
+      "round": 8,
+      "season": 2022,
+      "slope_s_per_lap": 0.1039
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "HARD",
+      "round": 8,
+      "season": 2022,
+      "slope_s_per_lap": 0.0322
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "MEDIUM",
+      "round": 9,
+      "season": 2022,
+      "slope_s_per_lap": -0.0023
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "HARD",
+      "round": 9,
+      "season": 2022,
+      "slope_s_per_lap": 0.0329
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "SOFT",
+      "round": 10,
+      "season": 2022,
+      "slope_s_per_lap": 0.0401
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "MEDIUM",
+      "round": 10,
+      "season": 2022,
+      "slope_s_per_lap": 0.0049
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "HARD",
+      "round": 10,
+      "season": 2022,
+      "slope_s_per_lap": 0.0244
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "MEDIUM",
+      "round": 11,
+      "season": 2022,
+      "slope_s_per_lap": 0.0455
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "HARD",
+      "round": 11,
+      "season": 2022,
+      "slope_s_per_lap": 0.0679
+    },
+    {
+      "circuit_key": 28,
+      "circuit_name": "Paul Ricard",
+      "compound": "MEDIUM",
+      "round": 12,
+      "season": 2022,
+      "slope_s_per_lap": 0.0821
+    },
+    {
+      "circuit_key": 28,
+      "circuit_name": "Paul Ricard",
+      "compound": "HARD",
+      "round": 12,
+      "season": 2022,
+      "slope_s_per_lap": 0.0683
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "SOFT",
+      "round": 13,
+      "season": 2022,
+      "slope_s_per_lap": 0.149
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "MEDIUM",
+      "round": 13,
+      "season": 2022,
+      "slope_s_per_lap": 0.0674
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "HARD",
+      "round": 13,
+      "season": 2022,
+      "slope_s_per_lap": 0.0182
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "SOFT",
+      "round": 14,
+      "season": 2022,
+      "slope_s_per_lap": 0.1848
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "MEDIUM",
+      "round": 14,
+      "season": 2022,
+      "slope_s_per_lap": 0.1835
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "HARD",
+      "round": 14,
+      "season": 2022,
+      "slope_s_per_lap": 0.1376
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "SOFT",
+      "round": 15,
+      "season": 2022,
+      "slope_s_per_lap": 0.0697
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "MEDIUM",
+      "round": 15,
+      "season": 2022,
+      "slope_s_per_lap": 0.0525
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "HARD",
+      "round": 15,
+      "season": 2022,
+      "slope_s_per_lap": 0.0289
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "SOFT",
+      "round": 16,
+      "season": 2022,
+      "slope_s_per_lap": 0.0374
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "MEDIUM",
+      "round": 16,
+      "season": 2022,
+      "slope_s_per_lap": 0.0274
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "HARD",
+      "round": 16,
+      "season": 2022,
+      "slope_s_per_lap": 0.0477
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "MEDIUM",
+      "round": 19,
+      "season": 2022,
+      "slope_s_per_lap": 0.0599
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "HARD",
+      "round": 19,
+      "season": 2022,
+      "slope_s_per_lap": 0.0482
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "SOFT",
+      "round": 20,
+      "season": 2022,
+      "slope_s_per_lap": 0.0385
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "MEDIUM",
+      "round": 20,
+      "season": 2022,
+      "slope_s_per_lap": 0.0257
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "HARD",
+      "round": 20,
+      "season": 2022,
+      "slope_s_per_lap": 0.0391
+    },
+    {
+      "circuit_key": 14,
+      "circuit_name": "Interlagos",
+      "compound": "SOFT",
+      "round": 21,
+      "season": 2022,
+      "slope_s_per_lap": 0.0386
+    },
+    {
+      "circuit_key": 14,
+      "circuit_name": "Interlagos",
+      "compound": "MEDIUM",
+      "round": 21,
+      "season": 2022,
+      "slope_s_per_lap": 0.0706
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "SOFT",
+      "round": 22,
+      "season": 2022,
+      "slope_s_per_lap": 0.1417
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "MEDIUM",
+      "round": 22,
+      "season": 2022,
+      "slope_s_per_lap": 0.1184
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "HARD",
+      "round": 22,
+      "season": 2022,
+      "slope_s_per_lap": 0.0564
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "SOFT",
+      "round": 1,
+      "season": 2023,
+      "slope_s_per_lap": 0.1341
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "HARD",
+      "round": 1,
+      "season": 2023,
+      "slope_s_per_lap": 0.1205
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "MEDIUM",
+      "round": 2,
+      "season": 2023,
+      "slope_s_per_lap": -0.0041
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "HARD",
+      "round": 2,
+      "season": 2023,
+      "slope_s_per_lap": 0.0036
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "MEDIUM",
+      "round": 3,
+      "season": 2023,
+      "slope_s_per_lap": 0.0373
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "HARD",
+      "round": 3,
+      "season": 2023,
+      "slope_s_per_lap": -0.0212
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "MEDIUM",
+      "round": 4,
+      "season": 2023,
+      "slope_s_per_lap": 0.0744
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "HARD",
+      "round": 4,
+      "season": 2023,
+      "slope_s_per_lap": 0.0254
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "MEDIUM",
+      "round": 5,
+      "season": 2023,
+      "slope_s_per_lap": 0.017
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "HARD",
+      "round": 5,
+      "season": 2023,
+      "slope_s_per_lap": 0.0237
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "SOFT",
+      "round": 7,
+      "season": 2023,
+      "slope_s_per_lap": 0.0462
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "MEDIUM",
+      "round": 7,
+      "season": 2023,
+      "slope_s_per_lap": 0.0598
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "HARD",
+      "round": 7,
+      "season": 2023,
+      "slope_s_per_lap": 0.0489
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "MEDIUM",
+      "round": 8,
+      "season": 2023,
+      "slope_s_per_lap": 0.0272
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "HARD",
+      "round": 8,
+      "season": 2023,
+      "slope_s_per_lap": 0.0275
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "MEDIUM",
+      "round": 9,
+      "season": 2023,
+      "slope_s_per_lap": 0.0623
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "HARD",
+      "round": 9,
+      "season": 2023,
+      "slope_s_per_lap": 0.0611
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "SOFT",
+      "round": 10,
+      "season": 2023,
+      "slope_s_per_lap": 0.021
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "MEDIUM",
+      "round": 10,
+      "season": 2023,
+      "slope_s_per_lap": 0.0164
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "HARD",
+      "round": 10,
+      "season": 2023,
+      "slope_s_per_lap": 0.0192
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "MEDIUM",
+      "round": 11,
+      "season": 2023,
+      "slope_s_per_lap": 0.0549
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "HARD",
+      "round": 11,
+      "season": 2023,
+      "slope_s_per_lap": 0.0657
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "SOFT",
+      "round": 12,
+      "season": 2023,
+      "slope_s_per_lap": 0.1544
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "MEDIUM",
+      "round": 12,
+      "season": 2023,
+      "slope_s_per_lap": 0.2292
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "MEDIUM",
+      "round": 14,
+      "season": 2023,
+      "slope_s_per_lap": 0.0664
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "HARD",
+      "round": 14,
+      "season": 2023,
+      "slope_s_per_lap": 0.0662
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "MEDIUM",
+      "round": 15,
+      "season": 2023,
+      "slope_s_per_lap": 0.0508
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "HARD",
+      "round": 15,
+      "season": 2023,
+      "slope_s_per_lap": 0.0314
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "SOFT",
+      "round": 16,
+      "season": 2023,
+      "slope_s_per_lap": 0.1046
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "MEDIUM",
+      "round": 16,
+      "season": 2023,
+      "slope_s_per_lap": 0.1104
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "HARD",
+      "round": 16,
+      "season": 2023,
+      "slope_s_per_lap": 0.1161
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "MEDIUM",
+      "round": 17,
+      "season": 2023,
+      "slope_s_per_lap": 0.0149
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "HARD",
+      "round": 17,
+      "season": 2023,
+      "slope_s_per_lap": 0.0728
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "MEDIUM",
+      "round": 18,
+      "season": 2023,
+      "slope_s_per_lap": 0.073
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "HARD",
+      "round": 18,
+      "season": 2023,
+      "slope_s_per_lap": 0.0811
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "MEDIUM",
+      "round": 19,
+      "season": 2023,
+      "slope_s_per_lap": 0.0468
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "HARD",
+      "round": 19,
+      "season": 2023,
+      "slope_s_per_lap": 0.0496
+    },
+    {
+      "circuit_key": 14,
+      "circuit_name": "Interlagos",
+      "compound": "SOFT",
+      "round": 20,
+      "season": 2023,
+      "slope_s_per_lap": 0.0556
+    },
+    {
+      "circuit_key": 14,
+      "circuit_name": "Interlagos",
+      "compound": "MEDIUM",
+      "round": 20,
+      "season": 2023,
+      "slope_s_per_lap": 0.0591
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "MEDIUM",
+      "round": 21,
+      "season": 2023,
+      "slope_s_per_lap": 0.0665
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "HARD",
+      "round": 21,
+      "season": 2023,
+      "slope_s_per_lap": 0.0247
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "MEDIUM",
+      "round": 22,
+      "season": 2023,
+      "slope_s_per_lap": 0.0814
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "HARD",
+      "round": 22,
+      "season": 2023,
+      "slope_s_per_lap": 0.0604
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "SOFT",
+      "round": 1,
+      "season": 2024,
+      "slope_s_per_lap": 0.1363
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "HARD",
+      "round": 1,
+      "season": 2024,
+      "slope_s_per_lap": 0.1104
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "SOFT",
+      "round": 2,
+      "season": 2024,
+      "slope_s_per_lap": 0.1185
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "MEDIUM",
+      "round": 2,
+      "season": 2024,
+      "slope_s_per_lap": 0.0452
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "HARD",
+      "round": 2,
+      "season": 2024,
+      "slope_s_per_lap": 0.0512
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "MEDIUM",
+      "round": 3,
+      "season": 2024,
+      "slope_s_per_lap": 0.0737
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "HARD",
+      "round": 3,
+      "season": 2024,
+      "slope_s_per_lap": 0.0453
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "SOFT",
+      "round": 4,
+      "season": 2024,
+      "slope_s_per_lap": 0.1802
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "MEDIUM",
+      "round": 4,
+      "season": 2024,
+      "slope_s_per_lap": 0.1189
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "HARD",
+      "round": 4,
+      "season": 2024,
+      "slope_s_per_lap": 0.1174
+    },
+    {
+      "circuit_key": 49,
+      "circuit_name": "Shanghai",
+      "compound": "SOFT",
+      "round": 5,
+      "season": 2024,
+      "slope_s_per_lap": 0.1081
+    },
+    {
+      "circuit_key": 49,
+      "circuit_name": "Shanghai",
+      "compound": "MEDIUM",
+      "round": 5,
+      "season": 2024,
+      "slope_s_per_lap": 0.1446
+    },
+    {
+      "circuit_key": 49,
+      "circuit_name": "Shanghai",
+      "compound": "HARD",
+      "round": 5,
+      "season": 2024,
+      "slope_s_per_lap": 0.1141
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "MEDIUM",
+      "round": 6,
+      "season": 2024,
+      "slope_s_per_lap": 0.0232
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "HARD",
+      "round": 6,
+      "season": 2024,
+      "slope_s_per_lap": 0.0297
+    },
+    {
+      "circuit_key": 6,
+      "circuit_name": "Imola",
+      "compound": "MEDIUM",
+      "round": 7,
+      "season": 2024,
+      "slope_s_per_lap": 0.064
+    },
+    {
+      "circuit_key": 6,
+      "circuit_name": "Imola",
+      "compound": "HARD",
+      "round": 7,
+      "season": 2024,
+      "slope_s_per_lap": 0.0455
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "MEDIUM",
+      "round": 8,
+      "season": 2024,
+      "slope_s_per_lap": 0.0246
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "HARD",
+      "round": 8,
+      "season": 2024,
+      "slope_s_per_lap": 0.0377
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "SOFT",
+      "round": 10,
+      "season": 2024,
+      "slope_s_per_lap": 0.0903
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "MEDIUM",
+      "round": 10,
+      "season": 2024,
+      "slope_s_per_lap": 0.084
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "HARD",
+      "round": 10,
+      "season": 2024,
+      "slope_s_per_lap": 0.0813
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "MEDIUM",
+      "round": 11,
+      "season": 2024,
+      "slope_s_per_lap": 0.0801
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "HARD",
+      "round": 11,
+      "season": 2024,
+      "slope_s_per_lap": 0.0582
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "MEDIUM",
+      "round": 13,
+      "season": 2024,
+      "slope_s_per_lap": 0.0681
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "HARD",
+      "round": 13,
+      "season": 2024,
+      "slope_s_per_lap": 0.0763
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "SOFT",
+      "round": 14,
+      "season": 2024,
+      "slope_s_per_lap": 0.0397
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "MEDIUM",
+      "round": 14,
+      "season": 2024,
+      "slope_s_per_lap": 0.0636
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "HARD",
+      "round": 14,
+      "season": 2024,
+      "slope_s_per_lap": 0.0612
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "SOFT",
+      "round": 15,
+      "season": 2024,
+      "slope_s_per_lap": 0.0634
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "MEDIUM",
+      "round": 15,
+      "season": 2024,
+      "slope_s_per_lap": 0.0442
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "HARD",
+      "round": 15,
+      "season": 2024,
+      "slope_s_per_lap": 0.0387
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "MEDIUM",
+      "round": 16,
+      "season": 2024,
+      "slope_s_per_lap": 0.0304
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "HARD",
+      "round": 16,
+      "season": 2024,
+      "slope_s_per_lap": 0.0472
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "MEDIUM",
+      "round": 17,
+      "season": 2024,
+      "slope_s_per_lap": 0.0325
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "HARD",
+      "round": 17,
+      "season": 2024,
+      "slope_s_per_lap": 0.0334
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "SOFT",
+      "round": 18,
+      "season": 2024,
+      "slope_s_per_lap": 0.0309
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "MEDIUM",
+      "round": 18,
+      "season": 2024,
+      "slope_s_per_lap": 0.0664
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "HARD",
+      "round": 18,
+      "season": 2024,
+      "slope_s_per_lap": 0.0594
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "MEDIUM",
+      "round": 19,
+      "season": 2024,
+      "slope_s_per_lap": 0.045
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "HARD",
+      "round": 19,
+      "season": 2024,
+      "slope_s_per_lap": 0.0349
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "MEDIUM",
+      "round": 20,
+      "season": 2024,
+      "slope_s_per_lap": 0.0704
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "HARD",
+      "round": 20,
+      "season": 2024,
+      "slope_s_per_lap": 0.0289
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "MEDIUM",
+      "round": 22,
+      "season": 2024,
+      "slope_s_per_lap": 0.1782
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "HARD",
+      "round": 22,
+      "season": 2024,
+      "slope_s_per_lap": 0.0706
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "MEDIUM",
+      "round": 23,
+      "season": 2024,
+      "slope_s_per_lap": -0.0087
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "HARD",
+      "round": 23,
+      "season": 2024,
+      "slope_s_per_lap": -0.0045
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "MEDIUM",
+      "round": 24,
+      "season": 2024,
+      "slope_s_per_lap": 0.0724
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "HARD",
+      "round": 24,
+      "season": 2024,
+      "slope_s_per_lap": 0.0532
+    },
+    {
+      "circuit_key": 49,
+      "circuit_name": "Shanghai",
+      "compound": "MEDIUM",
+      "round": 2,
+      "season": 2025,
+      "slope_s_per_lap": 0.0722
+    },
+    {
+      "circuit_key": 49,
+      "circuit_name": "Shanghai",
+      "compound": "HARD",
+      "round": 2,
+      "season": 2025,
+      "slope_s_per_lap": 0.0374
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "SOFT",
+      "round": 3,
+      "season": 2025,
+      "slope_s_per_lap": 0.0584
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "MEDIUM",
+      "round": 3,
+      "season": 2025,
+      "slope_s_per_lap": 0.0507
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "HARD",
+      "round": 3,
+      "season": 2025,
+      "slope_s_per_lap": 0.0321
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "SOFT",
+      "round": 4,
+      "season": 2025,
+      "slope_s_per_lap": 0.1338
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "MEDIUM",
+      "round": 4,
+      "season": 2025,
+      "slope_s_per_lap": 0.112
+    },
+    {
+      "circuit_key": 63,
+      "circuit_name": "Sakhir",
+      "compound": "HARD",
+      "round": 4,
+      "season": 2025,
+      "slope_s_per_lap": 0.1299
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "MEDIUM",
+      "round": 5,
+      "season": 2025,
+      "slope_s_per_lap": 0.0712
+    },
+    {
+      "circuit_key": 149,
+      "circuit_name": "Jeddah",
+      "compound": "HARD",
+      "round": 5,
+      "season": 2025,
+      "slope_s_per_lap": 0.0248
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "MEDIUM",
+      "round": 6,
+      "season": 2025,
+      "slope_s_per_lap": 0.1186
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "HARD",
+      "round": 6,
+      "season": 2025,
+      "slope_s_per_lap": 0.1016
+    },
+    {
+      "circuit_key": 6,
+      "circuit_name": "Imola",
+      "compound": "MEDIUM",
+      "round": 7,
+      "season": 2025,
+      "slope_s_per_lap": 0.0525
+    },
+    {
+      "circuit_key": 6,
+      "circuit_name": "Imola",
+      "compound": "HARD",
+      "round": 7,
+      "season": 2025,
+      "slope_s_per_lap": 0.0554
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "SOFT",
+      "round": 8,
+      "season": 2025,
+      "slope_s_per_lap": 0.0493
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "MEDIUM",
+      "round": 8,
+      "season": 2025,
+      "slope_s_per_lap": 0.0245
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "HARD",
+      "round": 8,
+      "season": 2025,
+      "slope_s_per_lap": 0.0328
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "SOFT",
+      "round": 9,
+      "season": 2025,
+      "slope_s_per_lap": 0.0964
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "MEDIUM",
+      "round": 9,
+      "season": 2025,
+      "slope_s_per_lap": 0.065
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "MEDIUM",
+      "round": 10,
+      "season": 2025,
+      "slope_s_per_lap": 0.0819
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "HARD",
+      "round": 10,
+      "season": 2025,
+      "slope_s_per_lap": 0.0192
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "SOFT",
+      "round": 11,
+      "season": 2025,
+      "slope_s_per_lap": -0.0086
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "MEDIUM",
+      "round": 11,
+      "season": 2025,
+      "slope_s_per_lap": 0.0629
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "HARD",
+      "round": 11,
+      "season": 2025,
+      "slope_s_per_lap": 0.0491
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "SOFT",
+      "round": 14,
+      "season": 2025,
+      "slope_s_per_lap": 0.0357
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "MEDIUM",
+      "round": 14,
+      "season": 2025,
+      "slope_s_per_lap": 0.0491
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "HARD",
+      "round": 14,
+      "season": 2025,
+      "slope_s_per_lap": 0.0471
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "SOFT",
+      "round": 15,
+      "season": 2025,
+      "slope_s_per_lap": 0.0552
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "MEDIUM",
+      "round": 15,
+      "season": 2025,
+      "slope_s_per_lap": 0.0361
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "HARD",
+      "round": 15,
+      "season": 2025,
+      "slope_s_per_lap": 0.0368
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "MEDIUM",
+      "round": 16,
+      "season": 2025,
+      "slope_s_per_lap": 0.0181
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "HARD",
+      "round": 16,
+      "season": 2025,
+      "slope_s_per_lap": 0.0142
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "MEDIUM",
+      "round": 17,
+      "season": 2025,
+      "slope_s_per_lap": 0.0194
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "HARD",
+      "round": 17,
+      "season": 2025,
+      "slope_s_per_lap": 0.0115
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "SOFT",
+      "round": 18,
+      "season": 2025,
+      "slope_s_per_lap": 0.0235
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "MEDIUM",
+      "round": 18,
+      "season": 2025,
+      "slope_s_per_lap": 0.0175
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "HARD",
+      "round": 18,
+      "season": 2025,
+      "slope_s_per_lap": 0.0674
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "SOFT",
+      "round": 19,
+      "season": 2025,
+      "slope_s_per_lap": 0.0502
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "MEDIUM",
+      "round": 19,
+      "season": 2025,
+      "slope_s_per_lap": 0.051
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "HARD",
+      "round": 19,
+      "season": 2025,
+      "slope_s_per_lap": 0.0297
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "SOFT",
+      "round": 20,
+      "season": 2025,
+      "slope_s_per_lap": 0.0639
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "MEDIUM",
+      "round": 20,
+      "season": 2025,
+      "slope_s_per_lap": 0.0506
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "HARD",
+      "round": 20,
+      "season": 2025,
+      "slope_s_per_lap": 0.0299
+    },
+    {
+      "circuit_key": 14,
+      "circuit_name": "Interlagos",
+      "compound": "SOFT",
+      "round": 21,
+      "season": 2025,
+      "slope_s_per_lap": 0.0787
+    },
+    {
+      "circuit_key": 14,
+      "circuit_name": "Interlagos",
+      "compound": "MEDIUM",
+      "round": 21,
+      "season": 2025,
+      "slope_s_per_lap": 0.057
+    },
+    {
+      "circuit_key": 14,
+      "circuit_name": "Interlagos",
+      "compound": "HARD",
+      "round": 21,
+      "season": 2025,
+      "slope_s_per_lap": 0.0937
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "MEDIUM",
+      "round": 22,
+      "season": 2025,
+      "slope_s_per_lap": 0.0401
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "HARD",
+      "round": 22,
+      "season": 2025,
+      "slope_s_per_lap": 0.0317
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "MEDIUM",
+      "round": 23,
+      "season": 2025,
+      "slope_s_per_lap": 0.0351
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "HARD",
+      "round": 23,
+      "season": 2025,
+      "slope_s_per_lap": 0.0302
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "MEDIUM",
+      "round": 24,
+      "season": 2025,
+      "slope_s_per_lap": 0.0948
+    },
+    {
+      "circuit_key": 70,
+      "circuit_name": "Yas Marina Circuit",
+      "compound": "HARD",
+      "round": 24,
+      "season": 2025,
+      "slope_s_per_lap": 0.0478
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "SOFT",
+      "round": 1,
+      "season": 2026,
+      "slope_s_per_lap": 0.064
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "MEDIUM",
+      "round": 1,
+      "season": 2026,
+      "slope_s_per_lap": -0.0239
+    },
+    {
+      "circuit_key": 10,
+      "circuit_name": "Melbourne",
+      "compound": "HARD",
+      "round": 1,
+      "season": 2026,
+      "slope_s_per_lap": 0.0457
+    },
+    {
+      "circuit_key": 49,
+      "circuit_name": "Shanghai",
+      "compound": "MEDIUM",
+      "round": 2,
+      "season": 2026,
+      "slope_s_per_lap": 0.1377
+    },
+    {
+      "circuit_key": 49,
+      "circuit_name": "Shanghai",
+      "compound": "HARD",
+      "round": 2,
+      "season": 2026,
+      "slope_s_per_lap": 0.0281
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "MEDIUM",
+      "round": 3,
+      "season": 2026,
+      "slope_s_per_lap": 0.0532
+    },
+    {
+      "circuit_key": 46,
+      "circuit_name": "Suzuka",
+      "compound": "HARD",
+      "round": 3,
+      "season": 2026,
+      "slope_s_per_lap": 0.0422
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "SOFT",
+      "round": 4,
+      "season": 2026,
+      "slope_s_per_lap": 0.0291
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "MEDIUM",
+      "round": 4,
+      "season": 2026,
+      "slope_s_per_lap": 0.0186
+    },
+    {
+      "circuit_key": 151,
+      "circuit_name": "Miami",
+      "compound": "HARD",
+      "round": 4,
+      "season": 2026,
+      "slope_s_per_lap": 0.0325
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "SOFT",
+      "round": 5,
+      "season": 2026,
+      "slope_s_per_lap": -0.017
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "MEDIUM",
+      "round": 5,
+      "season": 2026,
+      "slope_s_per_lap": -0.0013
+    },
+    {
+      "circuit_key": 23,
+      "circuit_name": "Montreal",
+      "compound": "HARD",
+      "round": 5,
+      "season": 2026,
+      "slope_s_per_lap": -0.0008
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "SOFT",
+      "round": 6,
+      "season": 2026,
+      "slope_s_per_lap": 0.0236
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "MEDIUM",
+      "round": 6,
+      "season": 2026,
+      "slope_s_per_lap": 0.0404
+    },
+    {
+      "circuit_key": 22,
+      "circuit_name": "Monte Carlo",
+      "compound": "HARD",
+      "round": 6,
+      "season": 2026,
+      "slope_s_per_lap": 0.0436
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "SOFT",
+      "round": 7,
+      "season": 2026,
+      "slope_s_per_lap": 0.2249
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "MEDIUM",
+      "round": 7,
+      "season": 2026,
+      "slope_s_per_lap": 0.1727
+    },
+    {
+      "circuit_key": 15,
+      "circuit_name": "Catalunya",
+      "compound": "HARD",
+      "round": 7,
+      "season": 2026,
+      "slope_s_per_lap": 0.1265
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "SOFT",
+      "round": 8,
+      "season": 2026,
+      "slope_s_per_lap": 0.0678
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "MEDIUM",
+      "round": 8,
+      "season": 2026,
+      "slope_s_per_lap": 0.0763
+    },
+    {
+      "circuit_key": 19,
+      "circuit_name": "Spielberg",
+      "compound": "HARD",
+      "round": 8,
+      "season": 2026,
+      "slope_s_per_lap": 0.0823
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "MEDIUM",
+      "round": 9,
+      "season": 2026,
+      "slope_s_per_lap": 0.0481
+    },
+    {
+      "circuit_key": 2,
+      "circuit_name": "Silverstone",
+      "compound": "HARD",
+      "round": 9,
+      "season": 2026,
+      "slope_s_per_lap": 0.0691
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "SOFT",
+      "round": 10,
+      "season": 2026,
+      "slope_s_per_lap": 0.0488
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "MEDIUM",
+      "round": 10,
+      "season": 2026,
+      "slope_s_per_lap": 0.0888
+    },
+    {
+      "circuit_key": 7,
+      "circuit_name": "Spa-Francorchamps",
+      "compound": "HARD",
+      "round": 10,
+      "season": 2026,
+      "slope_s_per_lap": 0.0438
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "SOFT",
+      "round": 11,
+      "season": 2026,
+      "slope_s_per_lap": 0.054
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "MEDIUM",
+      "round": 11,
+      "season": 2026,
+      "slope_s_per_lap": 0.0633
+    },
+    {
+      "circuit_key": 4,
+      "circuit_name": "Hungaroring",
+      "compound": "HARD",
+      "round": 11,
+      "season": 2026,
+      "slope_s_per_lap": 0.0842
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "SOFT",
+      "round": 12,
+      "season": 2026,
+      "slope_s_per_lap": 0.0481
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "MEDIUM",
+      "round": 12,
+      "season": 2026,
+      "slope_s_per_lap": 0.0805
+    },
+    {
+      "circuit_key": 55,
+      "circuit_name": "Zandvoort",
+      "compound": "HARD",
+      "round": 12,
+      "season": 2026,
+      "slope_s_per_lap": 0.0418
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "SOFT",
+      "round": 13,
+      "season": 2026,
+      "slope_s_per_lap": 0.0172
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "MEDIUM",
+      "round": 13,
+      "season": 2026,
+      "slope_s_per_lap": 0.0194
+    },
+    {
+      "circuit_key": 39,
+      "circuit_name": "Monza",
+      "compound": "HARD",
+      "round": 13,
+      "season": 2026,
+      "slope_s_per_lap": 0.0114
+    },
+    {
+      "circuit_key": 153,
+      "circuit_name": "Madring",
+      "compound": "SOFT",
+      "round": 14,
+      "season": 2026,
+      "slope_s_per_lap": 0.0045
+    },
+    {
+      "circuit_key": 153,
+      "circuit_name": "Madring",
+      "compound": "MEDIUM",
+      "round": 14,
+      "season": 2026,
+      "slope_s_per_lap": 0.0583
+    },
+    {
+      "circuit_key": 153,
+      "circuit_name": "Madring",
+      "compound": "HARD",
+      "round": 14,
+      "season": 2026,
+      "slope_s_per_lap": 0.0125
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "SOFT",
+      "round": 15,
+      "season": 2026,
+      "slope_s_per_lap": 0.0055
+    },
+    {
+      "circuit_key": 144,
+      "circuit_name": "Baku",
+      "compound": "MEDIUM",
+      "round": 15,
+      "season": 2026,
+      "slope_s_per_lap": 0.0149
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "SOFT",
+      "round": 17,
+      "season": 2026,
+      "slope_s_per_lap": 0.0526
+    },
+    {
+      "circuit_key": 61,
+      "circuit_name": "Singapore",
+      "compound": "MEDIUM",
+      "round": 17,
+      "season": 2026,
+      "slope_s_per_lap": 0.0396
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "SOFT",
+      "round": 18,
+      "season": 2026,
+      "slope_s_per_lap": 0.0665
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "MEDIUM",
+      "round": 18,
+      "season": 2026,
+      "slope_s_per_lap": 0.0759
+    },
+    {
+      "circuit_key": 9,
+      "circuit_name": "Austin",
+      "compound": "HARD",
+      "round": 18,
+      "season": 2026,
+      "slope_s_per_lap": 0.0623
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "SOFT",
+      "round": 19,
+      "season": 2026,
+      "slope_s_per_lap": 0.0363
+    },
+    {
+      "circuit_key": 65,
+      "circuit_name": "Mexico City",
+      "compound": "MEDIUM",
+      "round": 19,
+      "season": 2026,
+      "slope_s_per_lap": 0.0348
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "SOFT",
+      "round": 21,
+      "season": 2026,
+      "slope_s_per_lap": -0.0249
+    },
+    {
+      "circuit_key": 152,
+      "circuit_name": "Las Vegas",
+      "compound": "MEDIUM",
+      "round": 21,
+      "season": 2026,
+      "slope_s_per_lap": -0.0186
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "MEDIUM",
+      "round": 22,
+      "season": 2026,
+      "slope_s_per_lap": 0.0737
+    },
+    {
+      "circuit_key": 150,
+      "circuit_name": "Losail",
+      "compound": "HARD",
+      "round": 22,
+      "season": 2026,
+      "slope_s_per_lap": 0.0484
+    }
+  ]
+}
