@@ -15,7 +15,7 @@ lint:
 	uv run mypy
 
 eval:
-	@echo "not yet implemented (Phase 2)"
+	uv run undercut eval
 
 site:
 	@echo "not yet implemented (Phase 4)"
