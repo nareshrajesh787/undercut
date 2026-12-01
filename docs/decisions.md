@@ -11,3 +11,35 @@ Short entries for non-obvious choices: what, why, alternatives.
 **Alternatives:** Keep the check and skip it inside CI. Rejected because the gate would still call the network and would behave differently locally than in CI.
 
 **Approved by:** owner.
+
+## 2026-12-01: ruff skips `scripts/gates/`
+
+**What:** `extend-exclude = ["scripts/gates"]` and `force-exclude = true` in `pyproject.toml`.
+**Why:** CLAUDE.md #7 forbids editing the gates, and `make lint` would otherwise demand reformatting them and flag the `print` calls that the gate needs for its PASS/FAIL lines. `force-exclude` also covers pre-commit, which passes filenames explicitly. Owner: confirm you are happy with the gates being outside ruff.
+
+## 2026-12-01: round = rank of race start time
+
+**What:** `round` is the 1-indexed rank of the race start time within a season, over races actually held.
+**Why:** `LayoutRound` in `corners.json` repeats within a season (3, 8 and 11 recur) and is `None` for the 2026 "Bahrain" and "Spanish" events. Keys are always `(season, round, circuit_key)`, and joins use `circuit_key` (CLAUDE.md #3).
+**Alternatives:** official calendar round numbers need an external source, and the sandbox blocks the APIs that provide them.
+
+## 2026-12-01: sessions beyond the race
+
+**What:** The lake includes Sprint, Qualifying and Practice laps, cleaned with the same rules, with `circuit_key` taken from the event's Race folder.
+**Why:** SPEC §5.3 lists `session_type` in `laps`, and earlier sessions can serve as priors. Reference counts use Race sessions only.
+
+## 2026-12-01: dropped and excluded rows
+
+- Rows with no driver (130 rows, 2023 Hungary Practice 1) are dropped: they cannot be keyed.
+- A lap with no lap time gets `exclude_reason = slow_outlier`, since SPEC §5.4 has no reason for it. Propose a SPEC edit if you want a dedicated reason.
+- Pit stops are dropped when the in-lap or out-lap is over 3 times the driver's clean median, or has a red-flag code. These are stoppages, not stops, and they produced losses over 2,000 s in the first build.
+- `lap_start_s` can be slightly negative (laps that began before the session clock), so the contract allows it.
+
+## 2026-12-01: street circuits and rule sources
+
+- `street_circuit` is a fixed set of `circuit_key`s: Monte Carlo, Singapore, Baku, Jeddah, Miami, Las Vegas. SPEC §5.3 names the flag but not its definition. Madring and Melbourne are not flagged.
+- Rule `source_url`s point at stable listing pages (FIA Formula 1 regulations index, the Pirelli F1 tyre range page, and the 2025 Monaco GP page). They returned HTTP 200 on 2026-12-01. They are not article-level citations. Replace them with direct regulation PDFs if you want tighter sourcing.
+
+## 2026-12-01: Python 3.12 pinned
+
+**What:** `.python-version` is 3.12, per CLAUDE.md. `uv.lock` is committed.
