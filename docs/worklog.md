@@ -10,9 +10,9 @@
 
 **Failed / fixed along the way**
 - First `ruff format .` reformatted `scripts/gates/phase1.py`. Reverted immediately and excluded the gates from ruff (see decisions).
+- CI's first run failed gate check 1.01: git does not track empty directories, so `tests/golden/` and `tests/property/` were missing in a clean clone. Fixed with `.gitkeep` files; CI then passed.
 - First lake build failed contracts: rows with no driver, red-flag pit-stop losses, negative `lap_start_s`.
 
 **Unverified**
-- CI has not run on this branch yet (the workflow only runs on the PR).
 - FastF1 spot checks (local machine only, SPEC §5.1) are not done.
 - Rule `source_url`s are listing pages, not article-level citations.
