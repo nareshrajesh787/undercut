@@ -43,3 +43,24 @@ Short entries for non-obvious choices: what, why, alternatives.
 ## 2026-12-01: Python 3.12 pinned
 
 **What:** `.python-version` is 3.12, per CLAUDE.md. `uv.lock` is committed.
+
+## 2026-12-01: SPEC 7.4 #4 read as monotonicity of the SC option value (needs owner review)
+
+The pointwise reading (at a fixed state, Q_stay - Q_pit under SC rises with the entry hazard) is false under the types.py semantics: a higher hazard makes a later, cheaper stop more likely, so staying out gets more attractive. Measured on make_problem(30, 30, scale, seed): the advantage fell for 40-60% of states between scales 0 and 8, and the set of pit-under-SC states shrank. Longer SCs (lower sc_exit) shrink it too. test_spec74_4 therefore asserts that the SC option value (open-loop minus closed-loop time) never falls as the entry hazards are scaled up. Proposed SPEC edit: replace #4 with that statement, or state the intended pointwise quantity precisely.
+
+The simulator uses uniforms stratified within each previous-state group. This is unbiased and lowers the sd of the 10,000-scenario mean from about 1.4 s to 0.05 s, which the 0.5 s consistency check (#5) needs because race-time sd is about 143 s on the gate problem.
+## 2026-12-01: models (SPEC §6) design choices
+
+- **Race order** is `(season, round)` (round = rank of start time). Every prior, hazard, pit-loss and calibration input goes through `models._index.earlier_races`, which never returns the target or later races.
+- **M1 simplifications.** Traffic (M4) and cliff terms are not fit: `gap_ahead_s` is accepted and ignored, and `kappa/knee` default to zero unless `Priors` supplies them. Team deviations `b_{k,c}` are fit in-race (N(0, 0.015^2)) and are not in `Priors`; predict rows carry no team, so the driver-to-team map comes from the training laps.
+- **Data-derived constants** (`mu0_s` = mean training lap, `ref_temp_c`, `sigma_s` = blend of prior sigma and in-race residual rms) are fixed at fit time and kept through `update`, so sequential updates equal the batch fit exactly. `get_lap_model` can pin them.
+- **Priors**: per-race weak-prior fits aggregated with weights (same `circuit_key` x3; for 2026 targets 2026 races x4), pairwise-valid covariance, phi fixed at N(-0.055, 0.005^2), 2026 era variance factor `1 + 1/(1 + n_2026_races)` on delta/beta.
+- **Conformal**: split-conformal width multipliers (50% and 80% separately) from M1 standardized residuals on the latest 40 earlier races, per cutoff fraction. They travel in `ModelPriors` (a `Priors` subclass in `models/core.py`, also carrying `total_laps`), so `LapModel.fit(train, priors)` needs no new argument. M1/M0b also return `lo80_raw_s/hi80_raw_s` (uncalibrated) after `FORECAST_COLUMNS`.
+- **M2 definitions.** `pit_stops.loss_s` under SC/VSC is a whole-lap loss (median about 80 s for SC) while `circuits.pit_loss_ref_sc` is about 14 s. M2 shifts each reference by the global empirical-minus-reference gap for that state before blending. The strategy engine must not add `slowdown_s` on top of an M2 SC/VSC median without deciding which definition it wants. Owner: confirm.
+- **M3 baselines.** `constant` pools all earlier races equally (one flat rate per type, lap 1 included). `constant_recent` gives the target's own season M3's weight. On 2026 (22 races, pooled SC+VSC log-loss per at-risk lap) M3 is 0.09146, `constant` 0.09203, `constant_recent` 0.09090: M3 beats `constant` but NOT `constant_recent`. 2025 and 2024 M3 wins against both. Gate check 2.20 passes only against `constant`; the eval must report both.
+
+## 2026-12-01: forecasts cover every later lap, not only clean ones
+
+**What:** `forecast_race` predicts every lap after the cutoff that has a compound and tyre age. Scoring joins to the lake's clean target laps afterwards.
+**Why:** whether a future lap is clean depends on the future (slow-outlier median), so choosing forecast rows by it leaks. The gate's perturbation check (2.06) caught this.
+**Also:** a race-cutoff with no clean training laps (e.g. the 2025 Miami wet start at 25%) yields an empty forecast and a row with `n_laps = 0`.
