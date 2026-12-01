@@ -34,3 +34,4 @@
 - Done: `undercut forecast` and `undercut score` (`src/undercut/forecast/`), append-only CI guard and tests, ingest/forecast/score workflows with generated schedules, gate 3 passes offline (16/19; 3 online checks skipped).
 - Failed or changed: first forecast used all practice laps and gave implausible wear slopes (0.2-0.5 s/lap); restricted to long runs.
 - Unverified: the online replay (gate checks 3.17-3.19) needs the workflows on `main`, then dispatching forecast and score for 2025 round 24; live ingest/forecast path; Abu Dhabi 2026 schedule.
+- Update (same day): after merging, dispatched forecast.yml then score.yml for 2025 round 24 (dry run). Both succeeded; tag `forecast-2025-24`, release with SHA-256, score on `forecast-data`. `make gate-3` prints `GATE 3: PASS` (19/19). Still unverified: the live ingest/forecast path and the Abu Dhabi 2026 schedule.
