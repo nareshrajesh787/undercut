@@ -93,3 +93,19 @@ The simulator uses uniforms stratified within each previous-state group. This is
 - **M3 baseline:** M3 beats the plain constant rate on 2026 (0.09146 vs 0.09203 pooled log-loss) but not `constant_recent`, which weights the target's own season (0.09090). §8.3 says only "constant rate", so the gate stays as written. Do not claim M3 beats every baseline. On 2024 and 2025 it beats both. Revisit once more 2026 races are in.
 - **Pit loss in the DP:** `DPProblem.pit_loss_s[s]` is the incremental loss over a green-flag stop on top of the lap cost and `slowdown_s[s]`. M2's lake-derived whole-lap loss (about 80 s under SC) already contains the neutralized-lap slowdown, so the adapter that builds a `DPProblem` from M2 must set `pit_loss_s[SC] = M2 median - slowdown_s[SC]` (likewise for VSC). It is not built yet (Phase 3/4); the DP itself is unchanged.
 - **ruff skips `scripts/gates/`:** kept. Gates stay byte-for-byte as the owner approves them.
+
+## 2026-12-01: Abu Dhabi 2026 pre-registration: provisional no-go
+
+**What:** the Abu Dhabi schedule is not enabled. Gates 1-3 pass (the KICKOFF go/no-go condition), but a live forecast for a race that has not happened cannot run today. Decision stands unless the checks below pass on Fri Dec 4.
+
+**Why:** the lake only has events with Race laps (`ingest/build.py` skips an event without `Race/session_laptimes.json`), and a forecast reads its race's row from `sessions` (total laps, start time, circuit). Before lights out the race has neither. What is verified today: `ingest.yml` runs, moves the pins and publishes `lake-latest` (4.1 MB); that lake matches the pinned one (546 session rows, 22 races in 2026) because nothing newer exists; a forecast on the downloaded lake works (2026 round 22 as a dry run). Not verified: whether TracingInsights publishes a weekend's practice and qualifying laps before the race, and under what folder names.
+
+**Go/no-go checks, Fri Dec 4 after FP1 (and again Sat after qualifying):**
+1. Run `ingest.yml`, then check the raw 2026 Abu Dhabi folder: `Practice 1`/`Qualifying` laps present?
+2. If yes, build the upcoming weekend into the lake: for an event with no Race laps, take circuit metadata from a session folder, read start time and lap count from a small checked-in calendar entry, add its practice and qualifying rows and one `Race` row with no laps, and keep it out of `make eval` (the eval and gate 2 count races with laps). The forecast code needs no change after that. Estimated half a day including a test that hides a past race's Race folder and forecasts it.
+3. Add the three crons for Dec 5-6 (forecast about Sat 16:30 UTC, ingest Sat 15:30 UTC and Sun 15:00 UTC, score Sun 19:00 UTC, assuming a 13:00 UTC start, which is unverified) with `scripts/ci/gen_workflows.py` or by hand.
+4. Dispatch a rehearsal as `dry_run=true` for a completed 2026 race on the live lake, and read the output before trusting the schedule.
+
+**If any step fails by Sat midday, skip:** the first official pre-registration is then the 2027 opener (CLAUDE.md, key dates), with the 2027 pre-season for dry runs.
+
+**Forecast quality is not a reason to skip.** A badly wrong public forecast is expected and is scored, never edited (SPEC §13). The 2025 Abu Dhabi replay put 2 of the top 10 inside their windows; that number is in the worklog and was not tuned.
