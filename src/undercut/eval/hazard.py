@@ -22,7 +22,7 @@ KINDS = ("SC", "VSC")
 
 
 class HazardAPI(Protocol):
-    def get_hazard_model(self, lake: Lake, target: RaceKey) -> HazardModel: ...
+    def get_hazard_model(self, name: str, lake: Lake, target: RaceKey) -> HazardModel: ...
 
 
 def load_hazard_api() -> HazardAPI:
@@ -89,7 +89,7 @@ def evaluate_race(lake: Lake, race: RaceKey, api: HazardAPI | None = None) -> li
     api = api or load_hazard_api()
     total = total_laps(lake, race)
     neut = race_neutralizations(lake, race)
-    spec = api.get_hazard_model(lake, race).hazard(race, total, _street(lake, race))
+    spec = api.get_hazard_model("M3", lake, race).hazard(race, total, _street(lake, race))
     rows: list[dict[str, Any]] = []
     for kind in KINDS:
         laps, y = entry_outcomes(neut, total, kind)

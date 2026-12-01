@@ -103,6 +103,9 @@ def _score_one(
         "covered_80": math.nan,
         "coverage_80_raw": math.nan,
     }
+    if model != "M0" and sc.n_laps == 0:
+        row["covered_50"] = 0
+        row["covered_80"] = 0
     if model != "M0" and calibrate and sc.n_laps > 0:
         key = (model, cutoff)
         pool = pools.setdefault(key, [])
@@ -255,9 +258,24 @@ def acceptance_table(lap_sum: pd.DataFrame, haz_sum: pd.DataFrame) -> pd.DataFra
     """SPEC §8.3 targets: measured value against its bound(s), `met` computed here."""
     rows: list[dict[str, Any]] = []
 
-    def add(check: str, measured: float, lower: float, upper: float, met: bool) -> None:
+    def add(
+        check: str,
+        measured: float,
+        lower: float,
+        upper: float,
+        met: bool,
+        *,
+        reference: float = math.nan,
+    ) -> None:
         rows.append(
-            {"check": check, "measured": measured, "lower": lower, "upper": upper, "met": int(met)}
+            {
+                "check": check,
+                "measured": measured,
+                "lower": lower,
+                "upper": upper,
+                "reference": reference,
+                "met": int(met),
+            }
         )
 
     for c in (0.5, 0.75):
@@ -294,6 +312,7 @@ def acceptance_table(lap_sum: pd.DataFrame, haz_sum: pd.DataFrame) -> pd.DataFra
             lo,
             hi,
             lo <= v <= hi,
+            reference=ref,
         )
     return pd.DataFrame(rows)
 
