@@ -1,0 +1,652 @@
+{
+  "circuit_key": 70,
+  "code_sha": "7a9a7a958925058c688b23b55fb7e61dca340dcb",
+  "data_cutoff_utc": "2025-12-07T13:00:00+00:00",
+  "data_release": "lake-7f00b0589751",
+  "drivers": [
+    {
+      "driver": "ALB",
+      "expected_time_s": 5480.514355388317,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5481.347707364789,
+        "2": 5483.1569966434035,
+        "3": 5494.098535175096
+      }
+    },
+    {
+      "driver": "ALO",
+      "expected_time_s": 5480.514355388317,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5481.347707364789,
+        "2": 5483.1569966434035,
+        "3": 5494.098535175096
+      }
+    },
+    {
+      "driver": "ANT",
+      "expected_time_s": 5473.011441440533,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5473.844793417005,
+        "2": 5475.65408269562,
+        "3": 5486.595621227312
+      }
+    },
+    {
+      "driver": "BEA",
+      "expected_time_s": 5515.842139941661,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5516.675491918133,
+        "2": 5518.4847811967475,
+        "3": 5529.42631972844
+      }
+    },
+    {
+      "driver": "BOR",
+      "expected_time_s": 5465.887742866191,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5466.721094842663,
+        "2": 5468.530384121277,
+        "3": 5479.47192265297
+      }
+    },
+    {
+      "driver": "COL",
+      "expected_time_s": 5500.180958094252,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5501.014310070724,
+        "2": 5502.823599349338,
+        "3": 5513.765137881031
+      }
+    },
+    {
+      "driver": "GAS",
+      "expected_time_s": 5511.1337585562,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5511.9671105326715,
+        "2": 5513.776399811286,
+        "3": 5524.717938342978
+      }
+    },
+    {
+      "driver": "HAD",
+      "expected_time_s": 5424.5353694067,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5425.368721383172,
+        "2": 5427.178010661786,
+        "3": 5438.119549193479
+      }
+    },
+    {
+      "driver": "HAM",
+      "expected_time_s": 5489.553655775176,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5490.387007751648,
+        "2": 5492.196297030262,
+        "3": 5503.1378355619545
+      }
+    },
+    {
+      "driver": "HUL",
+      "expected_time_s": 5446.831293305341,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5447.664645281813,
+        "2": 5449.473934560428,
+        "3": 5460.41547309212
+      }
+    },
+    {
+      "driver": "LAW",
+      "expected_time_s": 5480.982772410265,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5481.816124386737,
+        "2": 5483.6254136653515,
+        "3": 5494.566952197044
+      }
+    },
+    {
+      "driver": "LEC",
+      "expected_time_s": 5457.2384786617,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5458.071830638172,
+        "2": 5459.881119916787,
+        "3": 5470.822658448479
+      }
+    },
+    {
+      "driver": "NOR",
+      "expected_time_s": 5447.314319155985,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5448.147671132457,
+        "2": 5449.956960411071,
+        "3": 5460.898498942764
+      }
+    },
+    {
+      "driver": "OCO",
+      "expected_time_s": 5480.514355388317,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5481.347707364789,
+        "2": 5483.1569966434035,
+        "3": 5494.098535175096
+      }
+    },
+    {
+      "driver": "PIA",
+      "expected_time_s": 5473.9375353604855,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5474.7708873369575,
+        "2": 5476.580176615572,
+        "3": 5487.521715147264
+      }
+    },
+    {
+      "driver": "RUS",
+      "expected_time_s": 5486.025409230065,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5486.858761206537,
+        "2": 5488.668050485151,
+        "3": 5499.6095890168435
+      }
+    },
+    {
+      "driver": "SAI",
+      "expected_time_s": 5488.74563171197,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5489.578983688442,
+        "2": 5491.388272967057,
+        "3": 5502.329811498749
+      }
+    },
+    {
+      "driver": "STR",
+      "expected_time_s": 5507.703450855187,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5508.536802831659,
+        "2": 5510.346092110273,
+        "3": 5521.287630641966
+      }
+    },
+    {
+      "driver": "TSU",
+      "expected_time_s": 5511.109662365287,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5511.9430143417585,
+        "2": 5513.752303620373,
+        "3": 5524.693842152065
+      }
+    },
+    {
+      "driver": "VER",
+      "expected_time_s": 5447.347695842673,
+      "green_plan": [
+        {
+          "compound": "HARD",
+          "lap": 26
+        }
+      ],
+      "pit_windows": [
+        {
+          "p10": 19,
+          "p50": 22,
+          "p90": 29,
+          "stop": 1
+        }
+      ],
+      "sc_option_value_s": 0.8333519764719313,
+      "sc_reaction": {
+        "pit_under_sc_laps": [],
+        "pit_under_vsc_laps": []
+      },
+      "start_compound": "SOFT",
+      "stop_family_s": {
+        "1": 5448.181047819145,
+        "2": 5449.990337097759,
+        "3": 5460.9318756294515
+      }
+    }
+  ],
+  "dry_run": true,
+  "generated_utc": "2026-12-01T21:19:53+00:00",
+  "model_versions": {
+    "M1": "1",
+    "M2": "1",
+    "M3": "1",
+    "dp": "1"
+  },
+  "p_sc": 0.5601318868244285,
+  "p_vsc": 0.33036841697619207,
+  "reference_car": {
+    "expected_time_s": 5480.514355388317,
+    "green_plan": [
+      {
+        "compound": "HARD",
+        "lap": 26
+      }
+    ],
+    "pit_windows": [
+      {
+        "p10": 19,
+        "p50": 22,
+        "p90": 29,
+        "stop": 1
+      }
+    ],
+    "sc_option_value_s": 0.8333519764719313,
+    "sc_reaction": {
+      "pit_under_sc_laps": [],
+      "pit_under_vsc_laps": []
+    },
+    "start_compound": "SOFT",
+    "stop_family_s": {
+      "1": 5481.347707364789,
+      "2": 5483.1569966434035,
+      "3": 5494.098535175096
+    }
+  },
+  "round": 24,
+  "schema_version": 1,
+  "season": 2025,
+  "stop_count": {
+    "p1": 0.5541276303526758,
+    "p2": 0.418894393486045,
+    "p3plus": 0.026977976161279248
+  },
+  "valid_for": "dry",
+  "wear_slope_s_per_lap": {
+    "HARD": {
+      "p10": 0.033975749152768714,
+      "p50": 0.0550009906792863,
+      "p90": 0.07602623220580389
+    },
+    "MEDIUM": {
+      "p10": 0.05928611374070325,
+      "p50": 0.07666609361891906,
+      "p90": 0.09404607349713487
+    },
+    "SOFT": {
+      "p10": 0.06572348970630001,
+      "p50": 0.09391750959814252,
+      "p90": 0.12211152948998502
+    }
+  }
+}
