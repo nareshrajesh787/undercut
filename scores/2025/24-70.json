@@ -1,0 +1,56 @@
+{
+  "circuit_key": 70,
+  "code_sha": "7a9a7a958925058c688b23b55fb7e61dca340dcb",
+  "dry_run": true,
+  "forecast_sha256": "6a190061e0b4c0286076ddfc431002d0334357496f0930e858e20f079097ebb8",
+  "generated_utc": "2026-12-01T21:21:00+00:00",
+  "in_scope": true,
+  "pit_windows": {
+    "n_drivers": 10,
+    "share_inside": 0.2
+  },
+  "remaining_time_error_s": {
+    "0.25": 11.812362223536816,
+    "0.5": 12.942531088733752,
+    "0.75": 4.628706747140505
+  },
+  "round": 24,
+  "sc": {
+    "brier": 0.3137477306374944,
+    "occurred": false,
+    "p": 0.5601318868244285
+  },
+  "schema_version": 1,
+  "season": 2025,
+  "stop_count": {
+    "baseline_log_score": -0.8690473120679905,
+    "log_score": -0.6882819076507196,
+    "realized": {
+      "p1": 13,
+      "p2": 7,
+      "p3plus": 0
+    }
+  },
+  "vsc": {
+    "brier": 0.10914329093535512,
+    "occurred": false,
+    "p": 0.33036841697619207
+  },
+  "wear_slope": {
+    "HARD": {
+      "abs_error_s_per_lap": 0.007178321326833027,
+      "hit": true,
+      "realized_s_per_lap": 0.04782266935245327
+    },
+    "MEDIUM": {
+      "abs_error_s_per_lap": 0.018180493711038928,
+      "hit": false,
+      "realized_s_per_lap": 0.09484658732995799
+    },
+    "SOFT": {
+      "abs_error_s_per_lap": null,
+      "hit": null,
+      "realized_s_per_lap": null
+    }
+  }
+}
