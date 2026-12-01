@@ -43,3 +43,9 @@ Short entries for non-obvious choices: what, why, alternatives.
 ## 2026-12-01: Python 3.12 pinned
 
 **What:** `.python-version` is 3.12, per CLAUDE.md. `uv.lock` is committed.
+
+## 2026-12-01: SPEC 7.4 #4 read as monotonicity of the SC option value (needs owner review)
+
+The pointwise reading (at a fixed state, Q_stay - Q_pit under SC rises with the entry hazard) is false under the types.py semantics: a higher hazard makes a later, cheaper stop more likely, so staying out gets more attractive. Measured on make_problem(30, 30, scale, seed): the advantage fell for 40-60% of states between scales 0 and 8, and the set of pit-under-SC states shrank. Longer SCs (lower sc_exit) shrink it too. test_spec74_4 therefore asserts that the SC option value (open-loop minus closed-loop time) never falls as the entry hazards are scaled up. Proposed SPEC edit: replace #4 with that statement, or state the intended pointwise quantity precisely.
+
+The simulator uses uniforms stratified within each previous-state group. This is unbiased and lowers the sd of the 10,000-scenario mean from about 1.4 s to 0.05 s, which the 0.5 s consistency check (#5) needs because race-time sd is about 143 s on the gate problem.
