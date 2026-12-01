@@ -65,6 +65,14 @@ The simulator uses uniforms stratified within each previous-state group. This is
 **Why:** whether a future lap is clean depends on the future (slow-outlier median), so choosing forecast rows by it leaks. The gate's perturbation check (2.06) caught this.
 **Also:** a race-cutoff with no clean training laps (e.g. the 2025 Miami wet start at 25%) yields an empty forecast and a row with `n_laps = 0`.
 
+## 2026-12-01: Phase 3 gate choices
+
+- **Offline mode.** The replay checks (3.17-3.19) need `gh` and `git fetch`. CI runs `make gate-3 GATE_ARGS=--offline`, which skips them and prints `GATE 3: OFFLINE PASS`. Only a local online run can print `GATE 3: PASS`. This keeps the rule that the gate in CI does not call the network.
+- **Exact schemas.** SPEC §9.2 and §9.4 list contents, not field names. The gate fixes the field names (see its docstring) and requires exact key sets.
+- **Score definitions** the gate recomputes: classified = completed >= 90% of laps; stop categories <= 1, 2, >= 3; baseline = category frequency over earlier dry 2022-2025 races; top 10 = classified with last-lap position <= 10; a driver is inside the windows only if their stop count matches and every stop is inside its P10-P90.
+- **Schedules.** "Keyed to the session times in sessions" means: every race of the latest season in the lake gets a forecast run in [-23 h, -1 h], an ingest run in [+1 h, +4 h] and a score run in [+3 h, +30 h] of the race start, and no workflow fires more than 4 times per race per year. Races not yet in the lake (2026 Abu Dhabi) are not checked; the owner enables that schedule at the Dec 4 go/no-go.
+- **`contents: write`** is allowed for ingest as well as forecast and score, because ingest uploads the lake as a Release asset (SPEC §10.1). SPEC §12 names only forecast and score; propose adding ingest.
+- **Open for the implementer:** branch protection requires PRs, so the forecast and score Actions cannot push to `main` with `GITHUB_TOKEN`. The gate only needs the forecast at its tag and the score on any origin branch. Choose between a `forecasts` branch, a bot PR, or a ruleset bypass, and record it here.
 ## 2026-12-01: Phase 2 decisions (taken by the agent on the owner's instruction to use judgement; revert in review if you disagree)
 
 - **SPEC §7.4 #4 reworded** (see the SPEC diff in this PR). The literal claim is false under the `types.py` semantics: a higher entry hazard makes staying out more valuable, because a cheaper later stop stays available, and 40-60% of states flip. The tested claim is that the SC option value never falls as the hazards scale up.
