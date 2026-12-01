@@ -30,6 +30,9 @@ make eval                     # writes reports/
 make site                     # exports site-data/ and builds web/
 make all                      # full reproducible run
 make gate-<N>                 # phase acceptance gate (PASS/FAIL lines)
+make gate-3 GATE_ARGS=--offline  # CI form of gate 3: skips the online replay checks
+uv run undercut forecast <season> <round> [--dry-run]   # SPEC §9.2
+uv run undercut score <season> <round>                  # SPEC §9.4
 cd web && pnpm test           # vitest incl. Python↔TS parity
 ```
 
