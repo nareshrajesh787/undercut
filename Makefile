@@ -1,4 +1,4 @@
-.PHONY: install data test lint eval site all gate-1 gate-2 gate-3
+.PHONY: install data test lint eval site all gate-1 gate-2 gate-3 gate-4
 
 install:
 	uv sync
@@ -33,3 +33,7 @@ gate-2:
 # GATE_ARGS=--offline skips the online replay checks (CI); prints OFFLINE PASS, never PASS.
 gate-3:
 	uv run python scripts/gates/phase3.py $(GATE_ARGS)
+
+# Needs node + pnpm and `cd web && pnpm exec playwright install chromium`.
+gate-4:
+	uv run python scripts/gates/phase4.py $(GATE_ARGS)
