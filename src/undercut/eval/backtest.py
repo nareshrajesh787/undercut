@@ -125,11 +125,14 @@ def forecast_m0(train_clean: pd.DataFrame, target: pd.DataFrame) -> pd.DataFrame
     """
     grp = train_clean.groupby("driver")["lap_time_s"]
     mean = grp.mean()
-    resid = train_clean["lap_time_s"] - train_clean["driver"].map(mean)
+    mean_by_driver = mean.to_dict()
+    resid = train_clean["lap_time_s"] - (
+        train_clean["driver"].astype(object).map(mean_by_driver).astype(float)
+    )
     dof = max(len(train_clean) - len(mean), 1)
     sd = max(float(np.sqrt((resid**2).sum() / dof)), M0_SD_FLOOR_S) if len(mean) else 1.0
     tgt = target[target["driver"].isin(mean.index)]
-    pred = tgt["driver"].map(mean.to_dict())
+    pred = tgt["driver"].astype(object).map(mean_by_driver).astype(float)
     return _normal_frame(tgt["driver"], tgt["lap"], pred, np.full(len(tgt), sd))
 
 
@@ -158,7 +161,13 @@ def forecast_race(
     last = cutoff_lap(total_laps(lake, race), cutoff)
     train = training_laps(laps, last)
     train_clean = train[train["is_clean"].astype(bool)]
-    target = target_laps(laps, last)
+    # Forecast every later lap with known features, not only the clean ones: whether a future
+    # lap is clean depends on the future itself, so selecting on it would leak (CLAUDE.md #2).
+    # Scoring joins to the clean targets afterwards.
+    later = laps[laps["lap"] > last]
+    target = later[later["tyre_age"].notna() & later["compound"].notna()]
+    if train_clean.empty:  # e.g. a wet start: nothing clean before the cutoff to forecast from
+        return pd.DataFrame({c: pd.Series(dtype=float) for c in FORECAST_COLUMNS})
     if model == "M0":
         return forecast_m0(train_clean, target)
 

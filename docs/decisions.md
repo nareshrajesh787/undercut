@@ -58,3 +58,9 @@ The simulator uses uniforms stratified within each previous-state group. This is
 - **Conformal**: split-conformal width multipliers (50% and 80% separately) from M1 standardized residuals on the latest 40 earlier races, per cutoff fraction. They travel in `ModelPriors` (a `Priors` subclass in `models/core.py`, also carrying `total_laps`), so `LapModel.fit(train, priors)` needs no new argument. M1/M0b also return `lo80_raw_s/hi80_raw_s` (uncalibrated) after `FORECAST_COLUMNS`.
 - **M2 definitions.** `pit_stops.loss_s` under SC/VSC is a whole-lap loss (median about 80 s for SC) while `circuits.pit_loss_ref_sc` is about 14 s. M2 shifts each reference by the global empirical-minus-reference gap for that state before blending. The strategy engine must not add `slowdown_s` on top of an M2 SC/VSC median without deciding which definition it wants. Owner: confirm.
 - **M3 baselines.** `constant` pools all earlier races equally (one flat rate per type, lap 1 included). `constant_recent` gives the target's own season M3's weight. On 2026 (22 races, pooled SC+VSC log-loss per at-risk lap) M3 is 0.09146, `constant` 0.09203, `constant_recent` 0.09090: M3 beats `constant` but NOT `constant_recent`. 2025 and 2024 M3 wins against both. Gate check 2.20 passes only against `constant`; the eval must report both.
+
+## 2026-12-01: forecasts cover every later lap, not only clean ones
+
+**What:** `forecast_race` predicts every lap after the cutoff that has a compound and tyre age. Scoring joins to the lake's clean target laps afterwards.
+**Why:** whether a future lap is clean depends on the future (slow-outlier median), so choosing forecast rows by it leaks. The gate's perturbation check (2.06) caught this.
+**Also:** a race-cutoff with no clean training laps (e.g. the 2025 Miami wet start at 25%) yields an empty forecast and a row with `n_laps = 0`.
