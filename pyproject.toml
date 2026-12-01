@@ -39,7 +39,7 @@ packages = ["src/undercut"]
 [tool.ruff]
 line-length = 100
 # Owner-owned acceptance gates are never reformatted or edited (CLAUDE.md #7).
-extend-exclude = ["scripts/gates"]
+extend-exclude = ["scripts/gates", "gate-drafts"]
 force-exclude = true
 target-version = "py312"
 src = ["src", "tests"]
