@@ -1,0 +1,11 @@
+# Tyre rules for the 2026 season (SPEC §5.5). Rules are data, not code.
+season: 2026
+rules:
+  - id: dry-two-compounds
+    description: A dry race must use at least 2 different dry compounds.
+    min_dry_compounds: 2
+    source_url: https://www.fia.com/regulation/category/110
+  - id: compound-range-c1-c5
+    description: Pirelli supplies C1 to C5 (C6 dropped). Data labels stay SOFT/MEDIUM/HARD. The 2025 Monaco two-stop rule is not applied in 2026.
+    compound_range: [C1, C5]
+    source_url: https://www.pirelli.com/tyres/en-ww/motorsport/f1/tyre-range
