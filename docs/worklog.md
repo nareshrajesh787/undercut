@@ -16,3 +16,15 @@
 **Unverified**
 - FastF1 spot checks (local machine only, SPEC §5.1) are not done.
 - Rule `source_url`s are listing pages, not article-level citations.
+
+## 2026-12-01: Phase 2 models (branch feat/phase2-models)
+
+**Done**
+- `src/undercut/models/`: M0, M0b, M1 (exact conjugate update), `build_priors` (earlier races only, conformal factors), M2 pit loss, M3 hazard plus constant baselines, `registry.py` entry points. Tests first in `tests/unit/test_models_*.py` (6 `*leakage*` tests; synthetic lake).
+- Local check on the real lake, dry 2024-2026 races (my own harness, not the gate; not yet in `reports/`): median lap RMSE at 50%: M0 1.582, M0b 0.852, M1 0.811; at 75%: M0b 0.859, M1 0.767. M1 median remaining-time error at 50%: 9.17 s. M1 pooled 80% coverage 0.796 (raw 0.635).
+
+**Failed / fixed**
+- First M3 lost to the constant baseline on 2026 (lap-1 spike with 1 of 22 lap-1 SCs). Raised the same-season weight, decayed lap-1 history by season, and defined the baselines explicitly (see decisions).
+
+**Unverified**
+- Official numbers come from `make eval` (eval-agent). Gate 2.17-2.20 not yet run end to end. M2 error and M4/M1b not evaluated or built.

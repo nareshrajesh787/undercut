@@ -43,3 +43,13 @@ Short entries for non-obvious choices: what, why, alternatives.
 ## 2026-12-01: Python 3.12 pinned
 
 **What:** `.python-version` is 3.12, per CLAUDE.md. `uv.lock` is committed.
+
+## 2026-12-01: models (SPEC §6) design choices
+
+- **Race order** is `(season, round)` (round = rank of start time). Every prior, hazard, pit-loss and calibration input goes through `models._index.earlier_races`, which never returns the target or later races.
+- **M1 simplifications.** Traffic (M4) and cliff terms are not fit: `gap_ahead_s` is accepted and ignored, and `kappa/knee` default to zero unless `Priors` supplies them. Team deviations `b_{k,c}` are fit in-race (N(0, 0.015^2)) and are not in `Priors`; predict rows carry no team, so the driver-to-team map comes from the training laps.
+- **Data-derived constants** (`mu0_s` = mean training lap, `ref_temp_c`, `sigma_s` = blend of prior sigma and in-race residual rms) are fixed at fit time and kept through `update`, so sequential updates equal the batch fit exactly. `get_lap_model` can pin them.
+- **Priors**: per-race weak-prior fits aggregated with weights (same `circuit_key` x3; for 2026 targets 2026 races x4), pairwise-valid covariance, phi fixed at N(-0.055, 0.005^2), 2026 era variance factor `1 + 1/(1 + n_2026_races)` on delta/beta.
+- **Conformal**: split-conformal width multipliers (50% and 80% separately) from M1 standardized residuals on the latest 40 earlier races, per cutoff fraction. They travel in `ModelPriors` (a `Priors` subclass in `models/core.py`, also carrying `total_laps`), so `LapModel.fit(train, priors)` needs no new argument. M1/M0b also return `lo80_raw_s/hi80_raw_s` (uncalibrated) after `FORECAST_COLUMNS`.
+- **M2 definitions.** `pit_stops.loss_s` under SC/VSC is a whole-lap loss (median about 80 s for SC) while `circuits.pit_loss_ref_sc` is about 14 s. M2 shifts each reference by the global empirical-minus-reference gap for that state before blending. The strategy engine must not add `slowdown_s` on top of an M2 SC/VSC median without deciding which definition it wants. Owner: confirm.
+- **M3 baselines.** `constant` pools all earlier races equally (one flat rate per type, lap 1 included). `constant_recent` gives the target's own season M3's weight. On 2026 (22 races, pooled SC+VSC log-loss per at-risk lap) M3 is 0.09146, `constant` 0.09203, `constant_recent` 0.09090: M3 beats `constant` but NOT `constant_recent`. 2025 and 2024 M3 wins against both. Gate check 2.20 passes only against `constant`; the eval must report both.
