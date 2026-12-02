@@ -41,7 +41,6 @@ export function Header() {
           </ul>
         </nav>
       </div>
-      <div className="kerb" aria-hidden="true" />
     </header>
   );
 }

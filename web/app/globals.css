@@ -31,11 +31,7 @@
 @layer base {
 html { color-scheme: dark; }
 body {
-  background:
-    radial-gradient(1100px 520px at 85% -10%, rgba(255, 61, 127, 0.14), transparent 60%),
-    radial-gradient(900px 480px at -10% 0%, rgba(184, 242, 58, 0.09), transparent 55%),
-    var(--color-page);
-  background-attachment: fixed;
+  background: var(--color-page);
   color: var(--color-ink);
   font-family: var(--font-sans);
   font-size: 1.0625rem;

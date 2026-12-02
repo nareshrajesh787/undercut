@@ -2,7 +2,6 @@ import { Accent } from "../components/ui";
 import Link from "next/link";
 import Hero from "../components/Hero";
 import { Empty } from "../components/States";
-import { Legend } from "../components/ui";
 import { fmt, loadSummary } from "../lib/data";
 
 const TOOLS = [
