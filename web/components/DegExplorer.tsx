@@ -104,7 +104,7 @@ export default function DegExplorer() {
           ))}
         </div>
       )}
-      <div className="card mt-3 !p-0 overflow-x-auto" tabIndex={0} role="region" aria-label="Realized wear slopes by season at this circuit">
+      <div className="tbl-wrap mt-3" tabIndex={0} role="region" aria-label="Realized wear slopes by season at this circuit">
         <table>
           <caption className="sr-only">Realized wear slope in s per lap by season and compound</caption>
           <thead>

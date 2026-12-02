@@ -107,7 +107,7 @@ function Dial({ value }: { value: number }) {
       <defs>
         <linearGradient id="dial" x1="0" x2="1"><stop offset="0" stopColor="#a99bf2" /><stop offset="1" stopColor="#5ccfb4" /></linearGradient>
       </defs>
-      <text x="100" y="92" textAnchor="middle" fontSize="34" fontWeight="800" fontStyle="italic" fill="#ECE8DF">{(v * 100).toFixed(1)}%</text>
+      <text x="100" y="92" textAnchor="middle" fontSize="34" fontWeight="800" fill="#ECE8DF">{(v * 100).toFixed(1)}%</text>
       <text x="100" y="112" textAnchor="middle" fontSize="10" fill="#A6A59D">your plan is fastest</text>
     </svg>
   );
@@ -267,7 +267,7 @@ export default function SandboxView() {
           </div>
           <ul className="!mt-3 grid gap-3 md:grid-cols-2">
             {stops.map((s, i) => (
-              <li key={s.key} className="border-t border-line pt-3">
+              <li key={s.key} className="border-t border-line pt-3 !max-w-none">
                 <div className="flex items-center justify-between">
                   <span className="label">Stop {i + 1}</span>
                   <button type="button" className="!min-h-9" onClick={() => setStops((all) => all.filter((r) => r.key !== s.key))}>
@@ -314,11 +314,11 @@ export default function SandboxView() {
                   <p className="sr-only">{(result.probUserFastest * 100).toFixed(1)} per cent</p>
                 </div>
                 <dl className="grid gap-3 sm:grid-cols-2">
-                  <div className="border-t border-line pt-3">
+                  <div className="border-t border-line pt-3 !max-w-none">
                     <dt className="text-sm text-muted">Mean gap to optimal policy</dt>
                     <dd className="stat-num mt-1 text-5xl text-violet">{result.gapToOptimalS.toFixed(1)} <span className="text-xl text-ink">s</span></dd>
                   </div>
-                  <div className="border-t border-line pt-3">
+                  <div className="border-t border-line pt-3 !max-w-none">
                     <dt className="text-sm text-muted">Value of reacting to a safety car</dt>
                     <dd className="stat-num mt-1 text-5xl text-teal">{result.scOptionValueS.toFixed(1)} <span className="text-xl text-ink">s</span></dd>
                   </div>

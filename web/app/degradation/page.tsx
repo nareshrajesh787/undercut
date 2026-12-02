@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import DegExplorer from "../../components/DegExplorer";
-import { PageHead } from "../../components/ui";
+import { Accent, PageHead } from "../../components/ui";
 import { loadDeg } from "../../lib/data";
 
 export const metadata: Metadata = { title: "Degradation explorer" };
@@ -9,7 +9,7 @@ export default function Page() {
   const deg = loadDeg();
   const eras = [...new Set(deg.by_era.map((e) => e.era))];
   return (
-    <>
+    <Accent accent="#e58fd8">
       <PageHead title="Tyre wear by era and circuit">
         <p className="!mt-0">
           Realized wear slopes (seconds per lap gained per lap of tyre age) by compound, for 2022 to 2025 against 2026,
@@ -39,6 +39,6 @@ export default function Page() {
           </tbody>
         </table>
       </div>
-    </>
+    </Accent>
   );
 }

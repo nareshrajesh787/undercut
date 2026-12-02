@@ -206,7 +206,7 @@ export default function ReplayView() {
                   aria-pressed={c.selected}
                   onClick={() => setDriverCode(c.key)}
                   className="flex w-full items-center justify-between gap-1 !px-2 text-sm"
-                  style={c.selected ? { borderColor: "#5ccfb4", boxShadow: "0 0 0 1px #5ccfb4" } : undefined}
+                  style={c.selected ? { borderColor: "var(--accent)", boxShadow: "0 0 0 1px var(--accent)" } : undefined}
                 >
                   <span>{c.code}</span>
                   <span className="chip-dot !h-5 !w-5 !text-[0.65rem]" style={{ background: c.color, color: INK_ON_FILL }}>

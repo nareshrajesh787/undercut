@@ -4,11 +4,11 @@ import { usePathname } from "next/navigation";
 import { LogoMark } from "./Cars";
 
 const NAV = [
-  ["/replay/", "Replay"],
-  ["/sandbox/", "Sandbox"],
-  ["/degradation/", "Tyre wear"],
-  ["/track-record/", "Track record"],
-  ["/methods/", "Methods"],
+  ["/replay/", "Replay", "#6fc0f2"],
+  ["/sandbox/", "Sandbox", "#a6e07a"],
+  ["/degradation/", "Tyre wear", "#e58fd8"],
+  ["/track-record/", "Track record", "#a99bf2"],
+  ["/methods/", "Methods", "#5ccfb4"],
 ] as const;
 
 export function Header() {
@@ -23,14 +23,15 @@ export function Header() {
         </Link>
         <nav aria-label="Main" className="min-w-0">
           <ul className="!mt-0 flex flex-wrap gap-x-5 gap-y-0">
-            {NAV.map(([href, label]) => {
+            {NAV.map(([href, label, color]) => {
               const on = here(href);
               return (
                 <li key={href}>
                   <Link
                     href={href}
                     aria-current={on ? "page" : undefined}
-                    className={`block py-2 text-base font-medium underline-offset-[10px] ${on ? "underline decoration-2" : "text-muted no-underline hover:text-ink hover:underline"}`}
+                    style={{ textDecorationColor: color }}
+                    className={`block py-2 text-base font-medium underline-offset-[10px] ${on ? "underline decoration-[3px]" : "text-muted no-underline hover:text-ink hover:underline hover:decoration-[3px]"}`}
                   >
                     {label}
                   </Link>

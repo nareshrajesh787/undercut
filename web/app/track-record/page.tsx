@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Empty } from "../../components/States";
-import { PageHead } from "../../components/ui";
+import { Accent, PageHead } from "../../components/ui";
 import { fmt, loadGallery, loadSummary } from "../../lib/data";
 
 export const metadata: Metadata = { title: "Track record" };
@@ -34,7 +34,7 @@ export default function Page() {
   const gallery = loadGallery();
   const worst = Math.max(...gallery.map((g) => g.remaining_time_medae_s), 1);
   return (
-    <>
+    <Accent accent="#a99bf2">
       <PageHead title="Track record">
         <p className="!mt-0">
           Every pre-registered forecast against what happened, in date order. A forecast file is written after qualifying and
@@ -91,6 +91,6 @@ export default function Page() {
           </ul>
         )}
       </section>
-    </>
+    </Accent>
   );
 }

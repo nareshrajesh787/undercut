@@ -9,8 +9,10 @@ export interface Livery {
 export const LIVERIES: Livery[] = [
   { body: "#5ccfb4", accent: "#10141B" },
   { body: "#a99bf2", accent: "#ECE8DF" },
-  { body: "#ECE8DF", accent: "#a99bf2" },
-  { body: "#ECE8DF", accent: "#566070" },
+  { body: "#ff8f7a", accent: "#10141B" },
+  { body: "#6fc0f2", accent: "#ECE8DF" },
+  { body: "#e58fd8", accent: "#10141B" },
+  { body: "#a6e07a", accent: "#10141B" },
 ];
 
 /** Top view, nose along +x, centred on the origin, about 30 units long. */

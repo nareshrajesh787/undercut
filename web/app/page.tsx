@@ -1,3 +1,4 @@
+import { Accent } from "../components/ui";
 import Link from "next/link";
 import Hero from "../components/Hero";
 import { Empty } from "../components/States";
@@ -13,7 +14,7 @@ export default function Home() {
   const s = loadSummary();
   const latest = s.track_record[s.track_record.length - 1];
   return (
-    <>
+    <Accent accent="#ff8f7a">
       <Hero />
 
       <section aria-labelledby="scores" className="sec">
@@ -55,6 +56,6 @@ export default function Home() {
           ))}
         </ul>
       </section>
-    </>
+    </Accent>
   );
 }

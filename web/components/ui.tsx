@@ -1,9 +1,16 @@
 import type { ReactNode } from "react";
 import { colorOf, INK_ON_FILL, letterOf, nameOf } from "../lib/compound";
 
+/** Wraps a page and sets its accent colour (section rules, big numbers, focus and hover). */
+export function Accent({ accent, children }: { accent: string; children: ReactNode }) {
+  return (
+    <div style={{ "--accent": accent } as React.CSSProperties}>{children}</div>
+  );
+}
+
 export function PageHead({ title, children }: { title: string; children?: ReactNode }) {
   return (
-    <header className="pb-2 pt-6">
+    <header className="pb-8 pt-6">
       <h1>{title}</h1>
       {children && <div className="mt-4 max-w-[62ch] text-lg text-muted">{children}</div>}
     </header>

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { PageHead } from "../../components/ui";
+import { Accent, PageHead } from "../../components/ui";
 import { fmt, loadSummary } from "../../lib/data";
 
 export const metadata: Metadata = { title: "Methods and model card" };
@@ -9,7 +9,7 @@ const REPO = "https://github.com/nareshrajesh787/undercut/blob/main";
 export default function Page() {
   const s = loadSummary();
   return (
-    <>
+    <Accent accent="#5ccfb4">
       <PageHead title="Methods and model card">
         <p className="!mt-0">What the numbers on this site are, where they come from and what they do not show.</p>
       </PageHead>
@@ -90,6 +90,6 @@ export default function Page() {
         <li>Team-level deviations in tyre wear are not exported yet.</li>
       </ul>
       </section>
-    </>
+    </Accent>
   );
 }

@@ -8,7 +8,6 @@
   --color-ink: #ece8df; /* bone */
   --color-muted: #a6a59d;
   --color-line: #323a47;
-  --color-accent: #ece8df;
   --color-kerb: #c8233b; /* kerb stripe and track-map kerbs only */
   --color-kerb-white: #f7f5f0;
   --color-amber: #f2b91d; /* safety-car markers only */
@@ -24,6 +23,11 @@
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
+@theme inline {
+  --color-accent: var(--accent);
+}
+:root { --accent: #ece8df; }
+
 @layer base {
 html { color-scheme: dark; }
 body {
@@ -36,7 +40,7 @@ body {
 }
 main p, main li { max-width: 68ch; }
 a { color: var(--color-ink); text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
-a:hover { text-decoration-thickness: 2px; }
+a:hover { text-decoration-thickness: 2px; color: var(--accent); }
 
 h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.01em; text-wrap: balance; }
 h1 { font-size: clamp(2.8rem, 9vw, 6rem); font-weight: 800; line-height: 0.92; letter-spacing: -0.015em; }
@@ -50,31 +54,33 @@ ul.bullets > li::before { content: ""; position: absolute; left: 0; top: 0.8em; 
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; font-variant-numeric: tabular-nums; }
 th, td { border-bottom: 1px solid var(--color-line); padding: 0.55rem 0.8rem 0.55rem 0; text-align: left; }
 th { font-weight: 600; color: var(--color-muted); }
-tbody tr:hover td, tbody tr:hover th { background: rgba(236, 232, 223, 0.04); }
+tbody tr:hover td, tbody tr:hover th { background: rgba(236, 232, 223, 0.06); }
+thead th { border-bottom-color: var(--accent); }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
 output, .tnum { font-variant-numeric: tabular-nums; }
 
-:focus-visible { outline: 3px solid var(--color-ink); outline-offset: 3px; box-shadow: 0 0 0 6px var(--color-page); border-radius: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; box-shadow: 0 0 0 6px var(--color-page); border-radius: 3px; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; }
 
 select, input[type="number"] {
   border: 1px solid var(--color-line); background: var(--color-raise); color: var(--color-ink);
   border-radius: 0.35rem; padding: 0.3rem 0.6rem; min-height: 2.75rem; font: inherit;
 }
-select:hover, input[type="number"]:hover { border-color: var(--color-muted); }
+select:hover, input[type="number"]:hover { border-color: var(--accent); }
 button {
   border: 1px solid var(--color-line); background: var(--color-raise); color: var(--color-ink);
   border-radius: 0.35rem; padding: 0.3rem 0.95rem; min-height: 2.75rem; font-weight: 600; cursor: pointer;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
-button:hover:not(:disabled) { border-color: var(--color-ink); }
+button:hover:not(:disabled) { border-color: var(--accent); }
 button:active:not(:disabled) { background: var(--color-line); }
 button:disabled { opacity: 0.5; cursor: not-allowed; }
-button.primary { background: var(--color-ink); color: var(--color-page); border-color: var(--color-ink); }
-button.primary:hover:not(:disabled) { background: #fff; }
-button[aria-pressed="true"].tab { background: var(--color-ink); color: var(--color-page); border-color: var(--color-ink); }
+button.primary { background: var(--accent); color: var(--color-page); border-color: var(--accent); }
+button.primary:hover:not(:disabled) { background: var(--color-ink); }
+button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+button[aria-pressed="true"].tab { background: var(--accent); color: var(--color-page); }
 
-input[type="range"] { width: 100%; accent-color: var(--color-teal); height: 2.25rem; cursor: grab; }
+input[type="range"] { width: 100%; accent-color: var(--accent); height: 2.25rem; cursor: grab; }
 }
 
 @layer components {
@@ -82,7 +88,7 @@ input[type="range"] { width: 100%; accent-color: var(--color-teal); height: 2.25
 .card { border: 1px solid var(--color-line); border-radius: 0.5rem; background: var(--color-panel); padding: 1rem; }
 .tbl-wrap { overflow-x: auto; border-top: 1px solid var(--color-line); }
 /* One 12-column grid. Section heading takes the left third, content the rest. */
-.sec { border-top: 1px solid var(--color-line); margin-top: 3.5rem; padding-top: 1.5rem; display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 1.5rem; }
+.sec { border-top: 3px solid var(--accent); margin-top: 3.5rem; padding-top: 1.5rem; display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 1.5rem; }
 .sec > h2 { margin-top: 0; }
 @media (min-width: 64rem) {
   .sec { grid-template-columns: repeat(12, minmax(0, 1fr)); }
@@ -101,11 +107,12 @@ input[type="range"] { width: 100%; accent-color: var(--color-teal); height: 2.25
   color: #10141b; font-weight: 700; font-size: 0.75rem;
 }
 .label { color: var(--color-muted); font-size: 0.9rem; font-weight: 500; }
-.stat-num { font-family: var(--font-display); font-weight: 800; line-height: 0.9; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
+.stat-num { color: var(--accent); font-family: var(--font-display); font-weight: 800; line-height: 0.9; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
 /* The one stripe: kerb red and white along the hero edge. */
 .kerb-stripe { height: 10px; background: repeating-linear-gradient(115deg, var(--color-kerb) 0 16px, var(--color-kerb-white) 16px 32px); }
 .row-link { display: grid; gap: 0.25rem 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--color-line); text-decoration: none; color: var(--color-ink); }
 .row-link:hover .row-title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.row-link:hover .row-title { color: var(--accent); }
 .row-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1; }
 }
 
