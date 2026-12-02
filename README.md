@@ -8,7 +8,7 @@ same engine in your browser.
 **Live site:** https://undercut-inky.vercel.app · Unofficial research project: for study, **not a tool for
 financial or live race decisions**.
 
-![Demo: the undercut hero, race replay with the lap slider, and the strategy sandbox](docs/demo.gif)
+![Demo: the night-race home with every driver's stints, the interactive undercut, and the full-field race replay](docs/demo.gif)
 
 ## The result, up front
 

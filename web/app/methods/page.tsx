@@ -110,7 +110,7 @@ export default function Page() {
         <Sec id="disclaimer" title="Disclaimer">
           <p className="!mt-0">
             This site is unofficial and non-commercial. It is not affiliated with Formula 1, the FIA, Pirelli or any team, and uses no
-            logos, team colours, images or fonts from any of them. Nothing here is betting or professional advice.
+            logos, team colours, images or fonts from any of them. Nothing here is financial or professional advice.
           </p>
         </Sec>
       </Paper>
