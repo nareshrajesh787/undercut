@@ -4,3 +4,5 @@ out
 public/site-data
 next-env.d.ts
 *.tsbuildinfo
+.vercel
+.env*

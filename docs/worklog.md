@@ -41,3 +41,4 @@
 - Done: `undercut export golden|site`; web app (Next.js static export, 6 pages) and TS engine (dp, sim, conjugate) in a web worker; 50 DP + 12 conjugate parity tests; gate 4 passes locally 13/13 (Lighthouse accessibility 100 on all pages).
 - Unverified: CI web job on GitHub runners; Vercel deployment.
 - Gaps: sandbox has no tyre-cliff term (params export lacks it); no team deviations on the degradation page; simulator parity is statistical, not bit-level; no eslint.
+- Vercel (Hobby plan): project `undercut` on the owner's team, root directory `web`, Node 24, `pnpm install --frozen-lockfile`, connected to the GitHub repo, so merges to `main` deploy. First production deploy checked: all six pages and `site-data/*.json` return 200 at https://undercut-inky.vercel.app. Not yet verified: a git-triggered deploy (first merge to `main` after this); Lighthouse/Playwright against the live URL.
