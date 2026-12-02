@@ -50,8 +50,8 @@ export default function DegExplorer() {
       <p className="text-sm text-muted">Bars run from the 10th to the 90th percentile of realized slopes. The white tick is the median. A bar further right wears faster.</p>
       <div className="card mt-2 !p-1">
         <svg viewBox={`0 0 ${W} ${H1}`} role="img" className="w-full" aria-label="Wear slope spread by compound and era" key={view}>
-          <rect width={W} height={H1} fill="#0a1022" />
-          {lo < 0 && hi > 0 && <line x1={x(0)} x2={x(0)} y1={8} y2={H1 - 24} stroke="#2a3668" strokeDasharray="4 4" />}
+          <rect width={W} height={H1} fill="#0B0F15" />
+          {lo < 0 && hi > 0 && <line x1={x(0)} x2={x(0)} y1={8} y2={H1 - 24} stroke="#323A47" strokeDasharray="4 4" />}
           {COMPOUNDS.flatMap((c, ci) =>
             eras.map((era, ei) => {
               const e = d.by_era.find((r) => r.compound === c && r.era === era);
@@ -60,15 +60,15 @@ export default function DegExplorer() {
               const w = Math.max(x(e.p90) - x(e.p10), 3);
               return (
                 <g key={c + era}>
-                  <text x={6} y={yy + 4} fontSize={12} fill="#eef2fb" fontWeight={700}>{c.slice(0, 1)} {era}</text>
+                  <text x={6} y={yy + 4} fontSize={12} fill="#ECE8DF" fontWeight={700}>{c.slice(0, 1)} {era}</text>
                   <rect className="grow" x={x(e.p10)} y={yy - 7} width={w} height={14} rx={7} fill={colorOf(c)} opacity={era === "2026" ? 1 : 0.5} />
                   <rect x={x(e.p50) - 1.5} y={yy - 10} width={3} height={20} rx={1.5} fill="#ffffff" />
                 </g>
               );
             }),
           )}
-          <text x={L} y={H1 - 6} fontSize={11} fill="#a4aecb">{lo.toFixed(2)} s per lap</text>
-          <text x={W - 10} y={H1 - 6} textAnchor="end" fontSize={11} fill="#a4aecb">{hi.toFixed(2)} s per lap</text>
+          <text x={L} y={H1 - 6} fontSize={11} fill="#A6A59D">{lo.toFixed(2)} s per lap</text>
+          <text x={W - 10} y={H1 - 6} textAnchor="end" fontSize={11} fill="#A6A59D">{hi.toFixed(2)} s per lap</text>
         </svg>
       </div>
 
@@ -104,7 +104,7 @@ export default function DegExplorer() {
           ))}
         </div>
       )}
-      <div className="card mt-3 !p-0 overflow-x-auto" tabIndex={0} role="region" aria-label="Realized wear slopes by season at this circuit">
+      <div className="tbl-wrap mt-3" tabIndex={0} role="region" aria-label="Realized wear slopes by season at this circuit">
         <table>
           <caption className="sr-only">Realized wear slope in s per lap by season and compound</caption>
           <thead>

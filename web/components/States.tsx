@@ -1,26 +1,21 @@
 import type { ReactNode } from "react";
-import { LIVERIES, SideCar } from "./Cars";
 
 export function Loading({ what }: { what: string }) {
   return (
-    <div role="status" className="card flex items-center gap-3 text-muted">
-      <span aria-hidden="true" className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-accent border-t-transparent" />
+    <div role="status" className="flex items-center gap-3 border-t border-line py-4 text-muted">
+      <span aria-hidden="true" className="inline-block h-4 w-4 animate-spin rounded-full border-2 border-ink border-t-transparent" />
       <span>Loading {what}...</span>
     </div>
   );
 }
 export function ErrorBox({ message }: { message: string }) {
   return (
-    <p role="alert" className="rounded-xl border border-hot bg-panel p-4 text-danger">
-      Could not load data. {message}
-    </p>
+    <div role="alert" className="border-l-2 border-danger py-1 pl-4 text-danger">
+      <p className="!mt-0 font-semibold">Could not load data.</p>
+      <p className="!mt-1 text-ink">Check your connection and reload the page. If it keeps failing, the data files may be missing from this build. ({message})</p>
+    </div>
   );
 }
 export function Empty({ children }: { children: ReactNode }) {
-  return (
-    <div className="flex items-center gap-4 rounded-xl border border-dashed border-line bg-panel/70 p-4 text-muted">
-      <SideCar livery={LIVERIES[3]} tyre="#2a3668" className="hidden w-28 shrink-0 opacity-70 sm:block" />
-      <div>{children}</div>
-    </div>
-  );
+  return <div className="border-l-2 border-line py-1 pl-4 text-muted">{children}</div>;
 }

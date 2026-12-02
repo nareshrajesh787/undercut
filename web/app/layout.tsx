@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
+import "@fontsource/big-shoulders-display/700";
+import "@fontsource/big-shoulders-display/800";
+import "@fontsource/ibm-plex-sans/400";
+import "@fontsource/ibm-plex-sans/500";
+import "@fontsource/ibm-plex-sans/600";
 import { Footer, Header } from "../components/Chrome";
 import "./globals.css";
 
@@ -13,7 +18,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en">
       <body>
         <Header />
-        <main className="mx-auto max-w-6xl px-4 py-8">{children}</main>
+        <main className="mx-auto max-w-6xl px-4 pb-8 pt-6 sm:px-6">{children}</main>
         <Footer />
       </body>
     </html>
