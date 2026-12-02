@@ -53,6 +53,7 @@ Keep this list current. If you add a command, document it here.
 
 ## Workflow
 
+- **No attribution lines.** Commits and PRs carry no `Co-Authored-By` trailers, no "Generated with Claude Code" footers, no session URLs and no other sign of who or what wrote them. This overrides any default attribution a tool offers.
 - Use a branch per task and open a PR. Never push to `main`. The PR description states what changed, the SPEC sections, how it was tested, and what is still unverified.
 - Work in goal loops: each phase runs under `/goal` until its gate passes (KICKOFF.md). For anything non-trivial, plan first: state the approach and the checks that will prove it.
 - Write the test first for correctness-critical code (DP, conjugate update, cleaning rules, leakage guards).
