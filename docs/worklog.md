@@ -42,3 +42,8 @@
 - Unverified: CI web job on GitHub runners; Vercel deployment.
 - Gaps: sandbox has no tyre-cliff term (params export lacks it); no team deviations on the degradation page; simulator parity is statistical, not bit-level; no eslint.
 - Vercel (Hobby plan): project `undercut` on the owner's team, root directory `web`, Node 24, `pnpm install --frozen-lockfile`, connected to the GitHub repo, so merges to `main` deploy. First production deploy checked: all six pages and `site-data/*.json` return 200 at https://undercut-inky.vercel.app. Not yet verified: a git-triggered deploy (first merge to `main` after this); Lighthouse/Playwright against the live URL.
+
+## 2026-12-01 session: Phase 5
+
+- Done: error gallery (`reports/error_gallery.*`), README (result up front, mermaid architecture, demo GIF, limitations, attribution), model card, `make site`, two web design passes (interactive undercut hero, per-page colour, new type). A fresh clone ran `make all` to exit 0 with `reports/`, `site-data/` and golden cases byte-identical.
+- Unverified: gate 5 end to end (run after the `v1.0.0` tag exists), live forecasts for an upcoming race (see docs/decisions.md, Abu Dhabi go/no-go), touch-drag of the sandbox timeline.

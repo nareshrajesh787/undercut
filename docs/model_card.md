@@ -9,7 +9,7 @@ a number that is not in a committed file is not claimed.
 ## Intended use
 
 Studying how well public timing data supports race-strategy forecasts, and exploring
-counterfactual pit plans on past races. Not for betting, not for real-time decisions, and not a
+counterfactual pit plans on past races. Not for financial decisions, not for real-time decisions, and not a
 statement about what any team did or should have done. Counterfactuals are model estimates with
 ranges.
 
