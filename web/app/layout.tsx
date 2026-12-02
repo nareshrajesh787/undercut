@@ -6,6 +6,7 @@ import "@fontsource/ibm-plex-sans/400";
 import "@fontsource/ibm-plex-sans/500";
 import "@fontsource/ibm-plex-sans/600";
 import { Footer, Header } from "../components/Chrome";
+import { loadSummary } from "../lib/data";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -14,11 +15,13 @@ export const metadata: Metadata = {
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
+  const n = loadSummary().headline.n_forecasts_counted;
+  const status = n === 0 ? "No forecasts counted yet" : `${n} forecasts counted`;
   return (
     <html lang="en">
       <body>
-        <Header />
-        <main className="mx-auto max-w-6xl px-4 pb-8 pt-6 sm:px-6">{children}</main>
+        <Header status={status} />
+        <main>{children}</main>
         <Footer />
       </body>
     </html>

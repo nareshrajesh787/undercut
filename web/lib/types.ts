@@ -88,3 +88,16 @@ export interface Deg {
   by_era: DegEra[];
   by_race: DegRace[];
 }
+
+export interface SiteParams {
+  season: number;
+  round: number;
+  circuit_name: string;
+  total_laps: number;
+  compounds: string[];
+  /** extra seconds per lap for every car, by track state [green, SC, VSC] */
+  slowdown_s: number[];
+  /** extra seconds a stop costs, by track state [green, SC, VSC] */
+  pit_loss_s: number[];
+  hazard: { sc_entry: number[]; vsc_entry: number[]; sc_exit: number; vsc_exit: number };
+}

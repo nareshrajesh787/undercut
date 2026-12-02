@@ -1,61 +1,84 @@
-import { Accent } from "../components/ui";
 import Link from "next/link";
-import Hero from "../components/Hero";
+import Home from "../components/home/Home";
 import { Empty } from "../components/States";
-import { fmt, loadSummary } from "../lib/data";
+import { Accent, Paper } from "../components/ui";
+import { fmt, loadDeg, loadParams, loadRace, loadSummary } from "../lib/data";
 
 const TOOLS = [
-  ["/replay/", "Replay a race", "Step through a race lap by lap. See each driver's tyres, the pit advice for that lap and how sure the wear estimate is."],
-  ["/sandbox/", "Plan a pit stop", "Place your own stops on a strategy wall and race the plan against the optimal policy, with safety cars drawn at random."],
+  ["/replay/", "Replay a race", "Step through a race lap by lap. See every driver's stints, the pit advice for that lap and how sure the wear estimate is."],
+  ["/sandbox/", "Plan a pit stop", "Place your own stops on a strategy wall and compare the plan with the optimal policy, with safety cars drawn at random."],
   ["/degradation/", "Compare tyre wear", "See how fast each compound wears, by era and by circuit, as measured in the lap data."],
+  ["/track-record/", "Read the track record", "Every pre-registered forecast against what happened, and the backtest races where the model missed most."],
 ] as const;
 
-export default function Home() {
+export default function Page() {
   const s = loadSummary();
-  const latest = s.track_record[s.track_record.length - 1];
+  const n = s.headline.n_forecasts_counted;
   return (
-    <Accent accent="#ff8f7a">
-      <Hero />
-
-      <section aria-labelledby="scores" className="sec">
-        <h2 id="scores">How well it forecasts</h2>
-        <dl>
-          <div>
-            <dt className="label">Remaining-time error at the half-race cutoff, median per race (model M1)</dt>
-            <dd className="stat-num mt-2 text-7xl sm:text-8xl">{fmt(s.headline.m1_remaining_time_error_50_s)} <span className="text-4xl text-muted">s</span></dd>
-            <dd className="mt-2 text-muted">A backtest over {fmt(s.headline.n_eval_races)} races. It is not a pre-registered forecast.</dd>
+    <Accent accent="#ff8f7a" paper="#a8321f">
+      <Home
+        race={loadRace("2025-24")}
+        params={loadParams("2025-24")}
+        eras={loadDeg().by_era}
+        lapModels={s.lap_models}
+        nRaces={s.headline.n_eval_races}
+        nCounted={n}
+      />
+      <Paper>
+        <section aria-labelledby="try">
+          <h2 id="try" className="!mt-0">Try it yourself</h2>
+          <ul className="!mt-2">
+            {TOOLS.map(([href, title, text]) => (
+              <li key={href} className="!max-w-none">
+                <Link href={href} className="row-link lg:grid-cols-[1fr_1.2fr]">
+                  <span className="row-title">{title}</span>
+                  <span className="text-muted">{text}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+        <section aria-labelledby="all-scores" className="mt-12">
+          <h2 id="all-scores">Every backtest score</h2>
+          <p className="fine !mt-0">
+            Median across {fmt(s.headline.n_eval_races)} past races, at three cutoffs (the share of the race the model has seen). Backtests, not
+            pre-registered forecasts.
+          </p>
+          <div className="tbl-wrap mt-3" tabIndex={0} role="region" aria-label="Backtest scores by model and cutoff">
+            <table className="stack">
+              <caption className="sr-only">Lap forecast accuracy by model and cutoff</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Model</th>
+                  <th scope="col" className="num">Cutoff</th>
+                  <th scope="col" className="num">Lap error (s)</th>
+                  <th scope="col" className="num">Remaining-time error (s)</th>
+                  <th scope="col" className="num">80% interval coverage</th>
+                </tr>
+              </thead>
+              <tbody>
+                {s.lap_models.map((r) => (
+                  <tr key={r.model + r.cutoff}>
+                    <th scope="row">{r.model}</th>
+                    <td className="num" data-label="Cutoff">{r.cutoff}</td>
+                    <td className="num" data-label="Lap error (s)">{r.median_lap_rmse_s}</td>
+                    <td className="num" data-label="Remaining-time error (s)">{r.median_remaining_time_medae_s}</td>
+                    <td className="num" data-label="80% interval coverage">{fmt(r.pooled_coverage_80)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
           </div>
-          <div className="mt-8">
-            <dt className="label">Pre-registered forecasts scored</dt>
-            <dd className="stat-num mt-2 text-7xl sm:text-8xl">{fmt(s.headline.n_forecasts_counted)}</dd>
-            <dd className="mt-2 text-muted">Dry runs are listed separately and never counted.</dd>
-          </div>
-        </dl>
-        {latest ? (
-          <p className="mt-6">Open the <Link href="/track-record/">track record</Link> for every scored forecast.</p>
-        ) : (
-          <div className="mt-6">
-            <Empty>
-              No pre-registered forecasts are scored yet. Each one is filed after qualifying and before the start, then scored by a
-              separate job after the race. Until then, read the <Link href="/track-record/">backtest error gallery</Link>.
-            </Empty>
-          </div>
-        )}
-      </section>
-
-      <section aria-labelledby="tools" className="sec">
-        <h2 id="tools">Try it</h2>
-        <ul className="!mt-0">
-          {TOOLS.map(([href, title, text]) => (
-            <li key={href} className="!max-w-none">
-              <Link href={href} className="row-link lg:grid-cols-[1fr_1.1fr]">
-                <span className="row-title">{title}</span>
-                <span className="text-muted">{text}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+          {n === 0 && (
+            <div className="mt-6">
+              <Empty>
+                No pre-registered forecasts are scored yet. Each one is filed after qualifying and before the start, then scored by a
+                separate job after the race. Until then, read the <Link href="/track-record/">backtest error gallery</Link>.
+              </Empty>
+            </div>
+          )}
+        </section>
+      </Paper>
     </Accent>
   );
 }

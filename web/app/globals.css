@@ -8,7 +8,7 @@
   --color-ink: #ece8df; /* bone */
   --color-muted: #a6a59d;
   --color-line: #323a47;
-  --color-kerb: #c8233b; /* kerb stripe and track-map kerbs only */
+  --color-kerb: #c8233b; /* track-map kerbs only */
   --color-kerb-white: #f7f5f0;
   --color-amber: #f2b91d; /* safety-car markers only */
   --color-teal: #5ccfb4; /* data series A */
@@ -26,7 +26,7 @@
 @theme inline {
   --color-accent: var(--accent);
 }
-:root { --accent: #ece8df; }
+:root { --accent: #ece8df; --paper: #eef1f4; }
 
 @layer base {
 html { color-scheme: dark; }
@@ -84,11 +84,17 @@ input[type="range"] { width: 100%; accent-color: var(--accent); height: 2.25rem;
 }
 
 @layer components {
-/* Cards are for interactive tools only (replay, sandbox, hero). */
+/* Cards are for interactive tools only (replay, sandbox, undercut demo). */
 .card { border: 1px solid var(--color-line); border-radius: 0.5rem; background: var(--color-panel); padding: 1rem; }
 .tbl-wrap { overflow-x: auto; border-top: 1px solid var(--color-line); }
-/* One 12-column grid. Section heading takes the left third, content the rest. */
-.sec { border-top: 3px solid var(--accent); margin-top: 3.5rem; padding-top: 1.5rem; display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 1.5rem; }
+/* The stint bar is the visual language: a rule made of three stints in the page accent. */
+.stintrule { height: 6px; border-radius: 3px; background: linear-gradient(90deg,
+  var(--accent) 0 38%, transparent 38% 39.5%, color-mix(in srgb, var(--accent) 62%, transparent) 39.5% 71%, transparent 71% 72.5%,
+  color-mix(in srgb, var(--accent) 32%, transparent) 72.5% 100%); }
+.sec { margin-top: 3.5rem; padding-top: 1.5rem; display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 1.5rem; position: relative; }
+.sec::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 6px; border-radius: 3px; background: linear-gradient(90deg,
+  var(--accent) 0 38%, transparent 38% 39.5%, color-mix(in srgb, var(--accent) 62%, transparent) 39.5% 71%, transparent 71% 72.5%,
+  color-mix(in srgb, var(--accent) 32%, transparent) 72.5% 100%); }
 .sec > h2 { margin-top: 0; }
 @media (min-width: 64rem) {
   .sec { grid-template-columns: repeat(12, minmax(0, 1fr)); }
@@ -106,14 +112,80 @@ input[type="range"] { width: 100%; accent-color: var(--accent); height: 2.25rem;
   display: inline-grid; place-items: center; width: 1.45rem; height: 1.45rem; border-radius: 50%;
   color: #10141b; font-weight: 700; font-size: 0.75rem;
 }
+.tag { display: inline-block; border-radius: 0.25rem; padding: 0.05rem 0.5rem; font-size: 0.85rem; font-weight: 600; color: #10141b; }
 .label { color: var(--color-muted); font-size: 0.9rem; font-weight: 500; }
 .stat-num { color: var(--accent); font-family: var(--font-display); font-weight: 800; line-height: 0.9; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
-/* The one stripe: kerb red and white along the hero edge. */
-.kerb-stripe { height: 10px; background: repeating-linear-gradient(115deg, var(--color-kerb) 0 16px, var(--color-kerb-white) 16px 32px); }
 .row-link { display: grid; gap: 0.25rem 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--color-line); text-decoration: none; color: var(--color-ink); }
-.row-link:hover .row-title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
-.row-link:hover .row-title { color: var(--accent); }
+.row-link:hover .row-title { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; color: var(--accent); }
 .row-title { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.8rem, 5vw, 2.8rem); line-height: 1; }
+
+/* Horizontal bars (scoreboard, error gallery, wear): a track, a fill, a value. */
+.hbar { height: 0.9rem; border-radius: 0.2rem; background: var(--color-raise); overflow: hidden; }
+.hbar > span { display: block; height: 100%; border-radius: 0.2rem; }
+
+/* Night-race world (home). The canvas pins behind the story; text steps scroll over it. */
+.world { position: relative; background: #070a0f; }
+.world-canvas { position: sticky; top: 0; z-index: 5; height: 42svh; overflow: hidden; background: #070a0f; }
+.world-scrim { position: absolute; inset: 0; pointer-events: none; background: linear-gradient(0deg, #070a0f 0, rgba(7,10,15,0) 28%); }
+.world-content { position: relative; z-index: 2; }
+.hud { background: rgba(9, 13, 19, 0.9); border: 1px solid #2b3441; border-radius: 0.6rem; padding: 1rem; backdrop-filter: blur(10px); }
+.beat { display: flex; flex-direction: column; padding-top: 3rem; }
+.beat-steps { order: 1; }
+.hud-slot { order: 2; margin-top: 1.25rem; }
+.beat-title { margin-top: 0; font-size: clamp(2rem, 6vw, 3.4rem); line-height: 0.98; }
+.beat-step { padding: 0.75rem 0; }
+.beat-step p { margin-top: 0.8rem; }
+.beat-step > :first-child { margin-top: 0; }
+.beat-step h3 { margin-top: 0; font-size: 1.6rem; }
+@media (min-width: 64rem) {
+  .world-canvas { height: 100vh; z-index: 1; }
+  .world-content { margin-top: -100vh; }
+  .world-scrim { background: linear-gradient(90deg, rgba(7,10,15,0.94) 0, rgba(7,10,15,0.78) 30%, rgba(7,10,15,0) 56%), linear-gradient(0deg, rgba(7,10,15,0.92) 0, rgba(7,10,15,0) 38%); }
+  .beat { padding-top: 0; display: block; }
+  .hud-slot { position: sticky; top: calc(100vh - var(--hud-h) - 1.25rem); height: var(--hud-h); margin-top: 0; z-index: 6; }
+  .hud { height: 100%; overflow: hidden; }
+  .beat-title { position: relative; padding-top: 8vh; max-width: 28rem; }
+  .beat-steps { max-width: 29rem; padding-bottom: 30vh; }
+  .beat-step { min-height: 74vh; padding-top: 6vh; transition: opacity 0.4s ease; }
+  .scrolly .beat-step[data-active="false"] { opacity: 0.35; }
+}
+/* Field chart and wear belief bars share this track look. */
+.field-row { display: grid; grid-template-columns: 2.9rem minmax(0, 1fr); align-items: center; gap: 0.5rem; width: 100%; min-height: 24px; padding: 0 0.25rem; border: 0; border-left: 3px solid transparent; border-radius: 0; background: transparent; font-size: 0.8rem; text-align: left; }
+button.field-row:hover:not(:disabled) { background: var(--color-raise); border-left-color: var(--color-line); }
+.field-row[aria-checked="true"] { background: var(--color-raise); border-left-color: var(--accent); }
+.field-code { font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: 0.02em; }
+
+/* Tables that become stacked cards on narrow screens. */
+@media (max-width: 40rem) {
+  table.stack, table.stack tbody, table.stack tr, table.stack th, table.stack td { display: block; width: auto; }
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+  table.stack tr { border: 1px solid var(--color-line); border-radius: 0.5rem; padding: 0.4rem 0.8rem; margin-top: 0.6rem; background: var(--color-panel); }
+  table.stack td, table.stack th[scope="row"] { border: 0; padding: 0.2rem 0; display: flex; justify-content: space-between; gap: 1rem; text-align: right; }
+  table.stack td::before { content: attr(data-label); color: var(--color-muted); text-align: left; }
+  table.stack th[scope="row"] { font-family: var(--font-display); font-size: 1.3rem; color: var(--color-ink); }
+}
+}
+
+@layer components {
+/* Paper sections: cool pale analysis surface. Variables flip so utilities and charts follow. */
+.paper {
+  --color-page: #eef1f4; --color-panel: #ffffff; --color-raise: #dfe4ea; --color-ink: #10141b; --color-muted: #4a5360;
+  --color-line: #c3cbd5; --color-amber: #8a5a00; --accent: var(--accent-paper, #10141b);
+  background: var(--color-page); color: var(--color-ink); color-scheme: light; position: relative;
+}
+.paper :focus-visible { box-shadow: 0 0 0 6px var(--color-page); }
+.paper button.primary { color: #eef1f4; }
+.wrap { margin-inline: auto; max-width: 72rem; padding-inline: 1rem; }
+@media (min-width: 40rem) { .wrap { padding-inline: 1.5rem; } }
+/* Lap-line profile: the edge where dark meets paper steps like stint boundaries. */
+.edge { height: 16px; background: #eef1f4; }
+.edge-top { clip-path: polygon(0 100%, 0 55%, 14% 55%, 14% 0, 41% 0, 41% 70%, 47% 70%, 47% 25%, 78% 25%, 78% 85%, 86% 85%, 86% 40%, 100% 40%, 100% 100%); }
+.edge-bottom { clip-path: polygon(0 0, 0 45%, 9% 45%, 9% 100%, 34% 100%, 34% 30%, 44% 30%, 44% 75%, 71% 75%, 71% 0, 100% 0, 100% 60%, 100% 0); }
+.pill { display: inline-flex; align-items: center; gap: 0.45rem; border: 1px solid var(--color-line); border-radius: 999px; padding: 0.15rem 0.75rem; font-size: 0.85rem; font-weight: 500; text-decoration: none; color: var(--color-ink); white-space: nowrap; }
+.pill:hover { border-color: var(--color-amber); }
+.pill i { width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--color-amber); display: inline-block; }
+.lede { font-size: 1.2rem; line-height: 1.5; color: var(--color-muted); max-width: 46ch; }
+.fine { font-size: 0.85rem; line-height: 1.45; color: var(--color-muted); }
 }
 
 @keyframes spin { to { transform: rotate(360deg); } }

@@ -37,12 +37,14 @@ export function TopCar({ livery = LIVERIES[0]!, tyre = "#ff4d8d" }: { livery?: L
   );
 }
 
-/** Logo mark: a wedge nose cutting under a bar, as in an undercut. */
+/** Logo mark: two stint bars, the strategist's chart, split at the stops. */
 export function LogoMark({ size = 28 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 32 32" aria-hidden="true" focusable="false">
-      <path d="M3 9 H21 L29 16 H3 Z" fill={THEME.ink} />
-      <path d="M3 21 H23 L26 24 H3 Z" fill={THEME.muted} />
+      <rect x="2" y="7" width="12" height="7" rx="1.5" fill="#ff4d8d" />
+      <rect x="16" y="7" width="14" height="7" rx="1.5" fill="#ffb020" />
+      <rect x="2" y="18" width="18" height="7" rx="1.5" fill="#86b9ea" />
+      <rect x="22" y="18" width="8" height="7" rx="1.5" fill={THEME.muted} />
     </svg>
   );
 }

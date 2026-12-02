@@ -1,10 +1,11 @@
 "use client";
 import { useEffect, useMemo, useState } from "react";
 import { StintChart, WearChart } from "./charts";
+import FieldChart from "./FieldChart";
 import { Empty, ErrorBox, Loading } from "./States";
 import { TrackMap, type TrackCar } from "./Track";
 import { CompoundChip, Legend } from "./ui";
-import { colorOf, INK_ON_FILL, letterOf } from "../lib/compound";
+import { colorOf } from "../lib/compound";
 import type { RaceData, RaceIndexEntry } from "../lib/types";
 import { useSiteJson } from "../lib/useJson";
 
@@ -91,7 +92,7 @@ export default function ReplayView() {
   const pitting = cars.filter((c) => c.pit);
 
   return (
-    <div>
+    <div className="wrap pb-16">
       <div className="card flex flex-wrap items-end gap-4">
         <div className="flex flex-col gap-1">
           <label htmlFor="race" className="text-sm font-semibold text-muted">Race</label>
@@ -154,6 +155,17 @@ export default function ReplayView() {
             <p className="text-sm text-muted">Arrow keys step one lap. Advice is given at the end of the selected lap.</p>
           </div>
 
+          <section className="card mt-4" aria-labelledby="field-h">
+            <h2 id="field-h" className="!mt-0 !text-2xl">The whole field, stint by stint</h2>
+            <p className="label !mt-1">
+              One bar per driver, coloured by tyre. A break is a pit stop. {data.neutralizations.length > 0 ? "Amber bands are safety car and virtual safety car periods. " : "This race had no safety car. "}
+              The white line is the selected lap. Choose a row to follow that driver.
+            </p>
+            <div className="mt-3">
+              <FieldChart race={data} lap={lap} selected={driverCode} onSelect={(c) => setDriverCode(c)} rowH={24} />
+            </div>
+          </section>
+
           <div className="mt-4 grid gap-4 lg:grid-cols-[1.35fr_1fr]">
             <figure className="card !p-2">
               <TrackMap cars={cars} lap={lap} />
@@ -195,28 +207,6 @@ export default function ReplayView() {
               )}
             </div>
           </div>
-
-          <h2>Tyre board</h2>
-          <p className="text-sm text-muted">Compound on each car at this lap. Choose a driver to follow.</p>
-          <ul className="!mt-3 grid grid-cols-3 gap-2 sm:grid-cols-6 lg:grid-cols-11">
-            {cars.map((c) => (
-              <li key={c.key}>
-                <button
-                  type="button"
-                  aria-pressed={c.selected}
-                  onClick={() => setDriverCode(c.key)}
-                  className="flex w-full items-center justify-between gap-1 !px-2 text-sm"
-                  style={c.selected ? { borderColor: "var(--accent)", boxShadow: "0 0 0 1px var(--accent)" } : undefined}
-                >
-                  <span>{c.code}</span>
-                  <span className="chip-dot !h-5 !w-5 !text-[0.65rem]" style={{ background: c.color, color: INK_ON_FILL }}>
-                    {c.compound === "none" ? "-" : letterOf(c.compound)}
-                  </span>
-                  {c.pit && <span className="sr-only">in the pit lane</span>}
-                </button>
-              </li>
-            ))}
-          </ul>
 
           <h2>Stints and advice for {driver.driver}</h2>
           <div className="mx-auto max-w-3xl overflow-hidden rounded-xl border border-line">

@@ -1,19 +1,32 @@
 import type { ReactNode } from "react";
 import { colorOf, INK_ON_FILL, letterOf, nameOf } from "../lib/compound";
 
-/** Wraps a page and sets its accent colour (section rules, big numbers, focus and hover). */
-export function Accent({ accent, children }: { accent: string; children: ReactNode }) {
+/** Wraps a page and sets its accent: `accent` on dark surfaces, `paper` (a darker shade) on paper. */
+export function Accent({ accent, paper, children }: { accent: string; paper?: string; children: ReactNode }) {
   return (
-    <div style={{ "--accent": accent } as React.CSSProperties}>{children}</div>
+    <div style={{ "--accent": accent, "--accent-paper": paper ?? "#10141b" } as React.CSSProperties}>{children}</div>
   );
 }
 
 export function PageHead({ title, children }: { title: string; children?: ReactNode }) {
   return (
-    <header className="pb-8 pt-6">
+    <header className="wrap pb-8 pt-8">
       <h1>{title}</h1>
       {children && <div className="mt-4 max-w-[62ch] text-lg text-muted">{children}</div>}
     </header>
+  );
+}
+
+/** A pale analysis surface. A lap-line edge steps down from the dark page above it. */
+export function Paper({ children, end = true }: { children: ReactNode; end?: boolean }) {
+  return (
+    <div className="mt-6">
+      <div className="edge edge-top" aria-hidden="true" />
+      <div className="paper">
+        <div className="wrap py-10">{children}</div>
+      </div>
+      {end && <div className="edge edge-bottom" aria-hidden="true" />}
+    </div>
   );
 }
 
