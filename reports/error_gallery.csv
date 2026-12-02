@@ -1,0 +1,7 @@
+season,round,circuit_key,event_name,remaining_time_medae_s,cause,evidence
+2025,8,22,Monaco Grand Prix,39.265913,unusual strategy,median 2 stops against 0 in 2 earlier race(s) here
+2026,14,153,Spanish Grand Prix,35.907998,unexplained,"no red flag, rain, strategy or neutralization signal in the lake (median 1 stops)"
+2026,8,19,Austrian Grand Prix,25.555014,safety car,2 neutralization periods (VSC 2) covering 7 laps
+2024,10,15,Spanish Grand Prix,20.819538,rain,rain flag on 1.5% of laps; 0 laps on wet-weather tyres
+2024,8,22,Monaco Grand Prix,20.157072,red flag,"1 red-flag period(s), first on laps 1-1"
+2025,6,151,Miami Grand Prix,20.124599,rain,rain flag on 3.5% of laps; 0 laps on wet-weather tyres
