@@ -2,7 +2,7 @@
 // site-data/ (CLAUDE.md #1); nothing here derives a new figure.
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import type { Deg, RaceIndexEntry, Summary } from "./types";
+import type { Deg, GalleryRace, RaceIndexEntry, Summary } from "./types";
 
 const root = resolve(process.cwd(), "..", "site-data");
 
@@ -11,7 +11,15 @@ function load<T>(rel: string): T {
 }
 
 export const loadSummary = () => load<Summary>("summary.json");
-export const loadDeg = () => load<Deg>("deg.json");
+/** Error gallery (site-data/gallery.json). A missing file means an empty gallery. */
+export function loadGallery(): GalleryRace[] {
+  try {
+    return load<{ races: GalleryRace[] }>("gallery.json").races;
+  } catch {
+    return [];
+  }
+}
+export const loadDeg =() => load<Deg>("deg.json");
 export const loadRaceIndex = () => load<{ races: RaceIndexEntry[] }>("races/index.json").races;
 
 /** Display a stored number without altering it. */
