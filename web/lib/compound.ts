@@ -7,18 +7,21 @@ export const COMPOUND_COLOR: Record<string, string> = {
 };
 export const COMPOUND_LETTER: Record<string, string> = { SOFT: "S", MEDIUM: "M", HARD: "H" };
 export const COMPOUND_NAME: Record<string, string> = { SOFT: "Soft", MEDIUM: "Medium", HARD: "Hard" };
-export const INK_ON_FILL = "#0a0e1c";
-export const colorOf = (c: string): string => COMPOUND_COLOR[c] ?? "#a4aecb";
+export const INK_ON_FILL = "#10141B";
+export const colorOf = (c: string): string => COMPOUND_COLOR[c] ?? "#A6A59D";
 export const letterOf = (c: string): string => COMPOUND_LETTER[c] ?? c.slice(0, 1);
 export const nameOf = (c: string): string => COMPOUND_NAME[c] ?? c;
 
 export const THEME = {
-  page: "#080c18",
-  panel: "#0f1630",
-  raise: "#17214a",
-  ink: "#eef2fb",
-  muted: "#a4aecb",
-  line: "#2a3668",
-  lime: "#b8f23a",
-  hot: "#ff3d7f",
+  page: "#10141B",
+  panel: "#171C25",
+  raise: "#1F2631",
+  ink: "#ECE8DF",
+  muted: "#A6A59D",
+  line: "#323A47",
+  kerb: "#C8233B",
+  kerbWhite: "#F7F5F0",
+  amber: "#F2B91D",
+  teal: "#5ccfb4",
+  violet: "#a99bf2",
 } as const;

@@ -72,7 +72,7 @@ export default function ReplayView() {
         key: d.driver,
         code: d.driver,
         order: i,
-        color: s ? colorOf(s.compound) : "#4a5588",
+        color: s ? colorOf(s.compound) : "#566070",
         pit,
         selected: d.driver === driverCode,
         compound: s?.compound ?? "none",
@@ -124,7 +124,7 @@ export default function ReplayView() {
           <p className="mt-4 text-muted">
             {data.season} {data.event_name}, {data.circuit_name}. {data.total_laps} laps.
           </p>
-          <div className="card kerb-top mt-3 pt-6">
+          <div className="card mt-3 pt-6">
             <div className="flex flex-wrap items-center justify-between gap-3">
               <label htmlFor="lap" className="font-semibold">
                 Lap <output htmlFor="lap" className="stat-num text-3xl text-accent">{lap}</output> of {data.total_laps}
@@ -160,7 +160,7 @@ export default function ReplayView() {
               <figcaption className="px-2 pb-1 pt-2 text-sm text-muted">
                 Each step drives every car round a stylised loop. Tyre colour and pit-lane stops come from the exported stints.
                 Spacing between cars is illustrative and is not a gap or a race position.
-                {neut && <span className="ml-1 font-bold text-medium">{neut.type} out around this lap.</span>}
+                {neut && <span className="ml-1 font-bold text-amber">{neut.type} out around this lap.</span>}
                 {pitting.length > 0 && <span className="ml-1">In the pit lane: {pitting.map((c) => c.code).join(", ")}.</span>}
               </figcaption>
             </figure>
@@ -168,13 +168,13 @@ export default function ReplayView() {
             <div>
               <h2 className="!mt-0">Advice for {driver.driver}</h2>
               {advice ? (
-                <div className="card kerb-top pt-6" aria-live="polite" key={`${driver.driver}-${lap}`}>
+                <div className="card pt-6" aria-live="polite" key={`${driver.driver}-${lap}`}>
                   <p className="!mt-0">
-                    <span className="eyebrow block">Green flag</span>
+                    <span className="label block">Green flag</span>
                     <Action a={advice.green} />
                   </p>
                   <p>
-                    <span className="eyebrow block !text-hot">If the safety car comes out</span>
+                    <span className="label block !text-amber">If the safety car comes out</span>
                     <Action a={advice.sc} />
                   </p>
                   <h3>Why</h3>
@@ -206,7 +206,7 @@ export default function ReplayView() {
                   aria-pressed={c.selected}
                   onClick={() => setDriverCode(c.key)}
                   className="flex w-full items-center justify-between gap-1 !px-2 text-sm"
-                  style={c.selected ? { borderColor: "#b8f23a", boxShadow: "0 0 0 1px #b8f23a" } : undefined}
+                  style={c.selected ? { borderColor: "#5ccfb4", boxShadow: "0 0 0 1px #5ccfb4" } : undefined}
                 >
                   <span>{c.code}</span>
                   <span className="chip-dot !h-5 !w-5 !text-[0.65rem]" style={{ background: c.color, color: INK_ON_FILL }}>
@@ -235,7 +235,7 @@ export default function ReplayView() {
           </p>
           <div className="mt-2 grid gap-4 sm:grid-cols-3">
             {COMPOUNDS.map((c) => (
-              <figure key={c} className="card lift !p-0">
+              <figure key={c} className="card !p-0">
                 <figcaption className="px-3 pt-2"><CompoundChip compound={c} /></figcaption>
                 <WearChart wear={data.wear} compound={c} lap={lap} />
               </figure>
