@@ -86,7 +86,7 @@ function Timeline({ p, start, stops, onMove }: { p: SandboxParams; start: number
             onPointerDown={(e) => { (e.target as HTMLElement).setPointerCapture(e.pointerId); drag.current = s.key; }}
             className="absolute -top-3 bottom-0 z-10 w-5 -translate-x-1/2 cursor-ew-resize"
             style={{ left: `${pct(s.lap)}%` }}>
-            <div className="mx-auto h-full w-1 bg-[#f4f6fb]" />
+            <div className="mx-auto h-full w-1 bg-[#F7F5F0]" />
             <div className="absolute -top-0.5 left-1/2 h-3 w-3 -translate-x-1/2 rotate-45 bg-accent" />
           </div>
         ))}
@@ -101,14 +101,14 @@ function Dial({ value }: { value: number }) {
   const v = Math.min(1, Math.max(0, value));
   return (
     <svg viewBox="0 0 200 118" className="mx-auto w-full max-w-xs" role="img" aria-label={`Probability your plan is fastest: ${(v * 100).toFixed(1)} per cent`}>
-      <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#17214a" strokeWidth="16" strokeLinecap="round" />
+      <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="#1F2631" strokeWidth="16" strokeLinecap="round" />
       <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="url(#dial)" strokeWidth="16" strokeLinecap="round"
         strokeDasharray={len} strokeDashoffset={len * (1 - v)} style={{ transition: "stroke-dashoffset 0.9s cubic-bezier(0.2,0.7,0.2,1)" }} />
       <defs>
-        <linearGradient id="dial" x1="0" x2="1"><stop offset="0" stopColor="#ff3d7f" /><stop offset="1" stopColor="#b8f23a" /></linearGradient>
+        <linearGradient id="dial" x1="0" x2="1"><stop offset="0" stopColor="#a99bf2" /><stop offset="1" stopColor="#5ccfb4" /></linearGradient>
       </defs>
-      <text x="100" y="92" textAnchor="middle" fontSize="34" fontWeight="800" fontStyle="italic" fill="#eef2fb">{(v * 100).toFixed(1)}%</text>
-      <text x="100" y="112" textAnchor="middle" fontSize="10" fill="#a4aecb">your plan is fastest</text>
+      <text x="100" y="92" textAnchor="middle" fontSize="34" fontWeight="800" fill="#ECE8DF">{(v * 100).toFixed(1)}%</text>
+      <text x="100" y="112" textAnchor="middle" fontSize="10" fill="#A6A59D">your plan is fastest</text>
     </svg>
   );
 }
@@ -138,16 +138,16 @@ function Histogram({ a, b, label }: { a: number[]; b: number[]; label: string })
   const mo = median(b);
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" className="w-full" aria-label={label}>
-      <rect width={W} height={H} fill="#0a1022" />
-      {bars(ha, "#b8f23a", 0)}
-      {bars(hb, "#ff3d7f", bw / 2)}
-      <line x1={xOf(mo)} x2={xOf(mo)} y1={22} y2={H - 24} stroke="#ff3d7f" strokeWidth={2} strokeDasharray="4 3" />
-      <path d={`M${xOf(mo) - 5} 12 h10 l-5 9 z`} fill="#ff3d7f" />
-      <line x1={xOf(mu)} x2={xOf(mu)} y1={22} y2={H - 24} stroke="#b8f23a" strokeWidth={2} />
-      <path d={`M${xOf(mu) - 5} 12 h10 l-5 9 z`} fill="#b8f23a" />
-      <text x={10} y={H - 7} fontSize={11} fill="#a4aecb">{mmss(lo)}</text>
-      <text x={W - 10} y={H - 7} textAnchor="end" fontSize={11} fill="#a4aecb">{mmss(hi)}</text>
-      <text x={W / 2} y={H - 7} textAnchor="middle" fontSize={11} fill="#a4aecb">optimal median {mmss(mo)}</text>
+      <rect width={W} height={H} fill="#0B0F15" />
+      {bars(ha, "#5ccfb4", 0)}
+      {bars(hb, "#a99bf2", bw / 2)}
+      <line x1={xOf(mo)} x2={xOf(mo)} y1={22} y2={H - 24} stroke="#a99bf2" strokeWidth={2} strokeDasharray="4 3" />
+      <path d={`M${xOf(mo) - 5} 12 h10 l-5 9 z`} fill="#a99bf2" />
+      <line x1={xOf(mu)} x2={xOf(mu)} y1={22} y2={H - 24} stroke="#5ccfb4" strokeWidth={2} />
+      <path d={`M${xOf(mu) - 5} 12 h10 l-5 9 z`} fill="#5ccfb4" />
+      <text x={10} y={H - 7} fontSize={11} fill="#A6A59D">{mmss(lo)}</text>
+      <text x={W - 10} y={H - 7} textAnchor="end" fontSize={11} fill="#A6A59D">{mmss(hi)}</text>
+      <text x={W / 2} y={H - 7} textAnchor="middle" fontSize={11} fill="#A6A59D">optimal median {mmss(mo)}</text>
     </svg>
   );
 }
@@ -160,11 +160,11 @@ function Trace({ trace, label }: { trace: number[]; label: string }) {
   const pts = trace.map((v, i) => `${10 + (i / Math.max(trace.length - 1, 1)) * (W - 20)},${H - 26 - ((v - lo) / Math.max(hi - lo, 1e-9)) * (H - 50)}`);
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" className="w-full" aria-label={label}>
-      <rect width={W} height={H} fill="#0a1022" />
-      <polyline points={pts.join(" ")} fill="none" stroke="#b8f23a" strokeWidth={2} strokeLinejoin="round" />
-      <text x={10} y={H - 7} fontSize={11} fill="#a4aecb">lap 1</text>
-      <text x={W - 10} y={H - 7} textAnchor="end" fontSize={11} fill="#a4aecb">lap {trace.length}</text>
-      <text x={12} y={14} fontSize={11} fill="#a4aecb">{hi.toFixed(1)} s</text>
+      <rect width={W} height={H} fill="#0B0F15" />
+      <polyline points={pts.join(" ")} fill="none" stroke="#5ccfb4" strokeWidth={2} strokeLinejoin="round" />
+      <text x={10} y={H - 7} fontSize={11} fill="#A6A59D">lap 1</text>
+      <text x={W - 10} y={H - 7} textAnchor="end" fontSize={11} fill="#A6A59D">lap {trace.length}</text>
+      <text x={12} y={14} fontSize={11} fill="#A6A59D">{hi.toFixed(1)} s</text>
     </svg>
   );
 }
@@ -262,14 +262,14 @@ export default function SandboxView() {
         <>
           <h2>Strategy wall</h2>
           <p className="text-sm text-muted">Each stop is a pit at the start of a lap, for a new set of the chosen compound.</p>
-          <div className="card kerb-top mt-3 !p-0 pt-2">
+          <div className="card mt-3 !p-0 pt-2">
             <Timeline p={p} start={start} stops={stops} onMove={moveMarker} />
           </div>
           <ul className="!mt-3 grid gap-3 md:grid-cols-2">
             {stops.map((s, i) => (
-              <li key={s.key} className="card reveal">
+              <li key={s.key} className="border-t border-line pt-3 !max-w-none">
                 <div className="flex items-center justify-between">
-                  <span className="eyebrow">Stop {i + 1}</span>
+                  <span className="label">Stop {i + 1}</span>
                   <button type="button" className="!min-h-9" onClick={() => setStops((all) => all.filter((r) => r.key !== s.key))}>
                     Remove stop {i + 1}
                   </button>
@@ -308,21 +308,21 @@ export default function SandboxView() {
                 Model estimates from {N_SCENARIOS} simulated safety-car scenarios with a fixed seed. They are not measured outcomes.
               </p>
               <div className="mt-3 grid gap-4 lg:grid-cols-[1fr_1.4fr]">
-                <div className="card kerb-top pt-6 text-center">
+                <div className="card pt-6 text-center">
                   <p className="!mt-0 font-bold">Probability your plan beats the optimal policy</p>
                   <Dial value={result.probUserFastest} />
                   <p className="sr-only">{(result.probUserFastest * 100).toFixed(1)} per cent</p>
                 </div>
                 <dl className="grid gap-3 sm:grid-cols-2">
-                  <div className="card">
+                  <div className="border-t border-line pt-3 !max-w-none">
                     <dt className="text-sm text-muted">Mean gap to optimal policy</dt>
-                    <dd className="stat-num mt-1 text-4xl text-hot">{result.gapToOptimalS.toFixed(1)} <span className="text-xl text-ink">s</span></dd>
+                    <dd className="stat-num mt-1 text-5xl text-violet">{result.gapToOptimalS.toFixed(1)} <span className="text-xl text-ink">s</span></dd>
                   </div>
-                  <div className="card">
+                  <div className="border-t border-line pt-3 !max-w-none">
                     <dt className="text-sm text-muted">Value of reacting to a safety car</dt>
-                    <dd className="stat-num mt-1 text-4xl text-accent">{result.scOptionValueS.toFixed(1)} <span className="text-xl text-ink">s</span></dd>
+                    <dd className="stat-num mt-1 text-5xl text-teal">{result.scOptionValueS.toFixed(1)} <span className="text-xl text-ink">s</span></dd>
                   </div>
-                  <div className="card sm:col-span-2">
+                  <div className="border-t border-line pt-3 sm:col-span-2">
                     <dt className="text-sm text-muted">Your finish time, 10th, 50th, 90th percentile</dt>
                     <dd className="stat-num mt-1 text-3xl">{mmss(result.userP10S)} / {mmss(result.userP50S)} / {mmss(result.userP90S)}</dd>
                   </div>
@@ -340,7 +340,7 @@ export default function SandboxView() {
               </p>
               <div className="mt-4 grid gap-4 sm:grid-cols-2">
                 <figure>
-                  <figcaption className="mb-1 text-sm font-semibold">Finishing time: your plan (lime) against optimal policy (magenta)</figcaption>
+                  <figcaption className="mb-1 text-sm font-semibold">Finishing time: your plan (teal) against optimal policy (violet)</figcaption>
                   <div className="overflow-hidden rounded-xl border border-line">
                     <Histogram a={result.userTimesS} b={result.optimalTimesS} label="Histogram of simulated finishing times for your plan and the optimal policy, with median markers" />
                   </div>

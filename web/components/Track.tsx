@@ -110,86 +110,32 @@ export function TrackMap({ cars, lap }: { cars: TrackCar[]; lap: number }) {
     <svg viewBox="0 0 480 290" className="w-full" role="img" aria-label="Stylised track map. Each dot is a driver. A ring shows the tyre compound and cars in the pit lane are stopping at the end of this lap.">
       <defs>
         <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-          <path d="M24 0H0V24" fill="none" stroke="#17214a" strokeWidth="1" />
+          <path d="M24 0H0V24" fill="none" stroke="#1F2631" strokeWidth="1" />
         </pattern>
       </defs>
-      <rect width="480" height="290" fill="#0a1022" />
+      <rect width="480" height="290" fill="#0B0F15" />
       <rect width="480" height="290" fill="url(#grid)" />
       {/* run-off, kerbs, asphalt */}
-      <path d={TRACK_D} fill="none" stroke="#f4f6fb" strokeWidth="21" strokeLinejoin="round" opacity="0.9" />
-      <path d={TRACK_D} fill="none" stroke="#ff3d7f" strokeWidth="21" strokeLinejoin="round" strokeDasharray="9 9" />
-      <path ref={pathRef} d={TRACK_D} fill="none" stroke="#1b2350" strokeWidth="16" strokeLinejoin="round" />
-      <path d={TRACK_D} fill="none" stroke="#2f3b78" strokeWidth="1.2" strokeDasharray="6 8" />
-      <path d={PIT_LINK} fill="none" stroke="#2a3668" strokeWidth="5" />
-      <path ref={pitRef} d={PIT_D} fill="none" stroke="#2a3668" strokeWidth="14" strokeLinecap="round" />
-      <text x="210" y="279" textAnchor="middle" fontSize="9" fill="#a4aecb" letterSpacing="2">PIT LANE</text>
-      <path d="M210 224 V246" stroke="#f4f6fb" strokeWidth="3" strokeDasharray="3 3" />
+      <path d={TRACK_D} fill="none" stroke="#F7F5F0" strokeWidth="21" strokeLinejoin="round" opacity="0.9" />
+      <path d={TRACK_D} fill="none" stroke="#C8233B" strokeWidth="21" strokeLinejoin="round" strokeDasharray="9 9" />
+      <path ref={pathRef} d={TRACK_D} fill="none" stroke="#262d38" strokeWidth="16" strokeLinejoin="round" />
+      <path d={TRACK_D} fill="none" stroke="#3a4452" strokeWidth="1.2" strokeDasharray="6 8" />
+      <path d={PIT_LINK} fill="none" stroke="#323A47" strokeWidth="5" />
+      <path ref={pitRef} d={PIT_D} fill="none" stroke="#323A47" strokeWidth="14" strokeLinecap="round" />
+      <text x="210" y="279" textAnchor="middle" fontSize="9" fill="#A6A59D" letterSpacing="2">PIT LANE</text>
+      <path d="M210 224 V246" stroke="#F7F5F0" strokeWidth="3" strokeDasharray="3 3" />
       {cars.map((c) => (
         <g key={c.key} ref={(el) => { if (el) els.current.set(c.key, el); else els.current.delete(c.key); }} aria-hidden="true">
           {c.selected ? (
             <g>
-              <circle r="15" fill="none" stroke="#b8f23a" strokeWidth="1.5" opacity="0.8" />
+              <circle r="15" fill="none" stroke="#5ccfb4" strokeWidth="1.5" opacity="0.8" />
               <g transform="scale(0.85)">
                 <TopCar livery={LIVERIES[0]} tyre={c.color} />
               </g>
             </g>
           ) : (
-            <circle r="3.1" fill={c.color} stroke="#05070f" strokeWidth="0.8" />
+            <circle r="3.1" fill={c.color} stroke="#07090d" strokeWidth="0.8" />
           )}
-        </g>
-      ))}
-    </svg>
-  );
-}
-
-/** Home hero: a few generic cars circulating the same invented loop. Decorative only. */
-export function HeroTrack() {
-  const pathRef = useRef<SVGPathElement>(null);
-  const els = useRef<(SVGGElement | null)[]>([]);
-  const SPEEDS = [0.055, 0.047, 0.04];
-  const OFFSETS = [0.0, 0.42, 0.7];
-  const COL = ["#ff4d8d", "#ffb020", "#86b9ea"];
-
-  useEffect(() => {
-    const path = pathRef.current;
-    if (!path) return;
-    const len = path.getTotalLength();
-    const draw = (t: number) => {
-      els.current.forEach((g, i) => {
-        if (!g) return;
-        const f = (((OFFSETS[i]! + SPEEDS[i]! * t) % 1) + 1) % 1;
-        const p = path.getPointAtLength(f * len);
-        const q = path.getPointAtLength(((f * len + 1) % len));
-        const a = (Math.atan2(q.y - p.y, q.x - p.x) * 180) / Math.PI;
-        g.setAttribute("transform", `translate(${p.x.toFixed(2)} ${p.y.toFixed(2)}) rotate(${a.toFixed(1)}) scale(1.35)`);
-      });
-    };
-    if (prefersReducedMotion()) {
-      draw(0);
-      return;
-    }
-    let id = 0;
-    const t0 = performance.now();
-    const loop = (now: number) => {
-      draw((now - t0) / 1000);
-      id = requestAnimationFrame(loop);
-    };
-    id = requestAnimationFrame(loop);
-    return () => cancelAnimationFrame(id);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  return (
-    <svg viewBox="0 0 480 290" className="w-full" aria-hidden="true" focusable="false">
-      <path d={TRACK_D} fill="none" stroke="#f4f6fb" strokeWidth="21" strokeLinejoin="round" opacity="0.14" />
-      <path d={TRACK_D} fill="none" stroke="#ff3d7f" strokeWidth="21" strokeLinejoin="round" strokeDasharray="9 9" opacity="0.55" />
-      <path ref={pathRef} d={TRACK_D} fill="none" stroke="#101a3d" strokeWidth="16" strokeLinejoin="round" />
-      <path d={TRACK_D} fill="none" stroke="#b8f23a" strokeWidth="1.5" strokeDasharray="10 10" className="dash-flow" opacity="0.8" />
-      <path d={PIT_D} fill="none" stroke="#17214a" strokeWidth="10" strokeLinecap="round" />
-      <path d="M210 224 V246" stroke="#f4f6fb" strokeWidth="3" strokeDasharray="3 3" />
-      {[0, 1, 2].map((i) => (
-        <g key={i} ref={(el) => { els.current[i] = el; }}>
-          <TopCar livery={LIVERIES[i % LIVERIES.length]} tyre={COL[i]} />
         </g>
       ))}
     </svg>
