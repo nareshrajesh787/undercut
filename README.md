@@ -1,5 +1,9 @@
 # Undercut
 
+[![CI](https://github.com/nareshrajesh787/undercut/actions/workflows/ci.yml/badge.svg)](https://github.com/nareshrajesh787/undercut/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Live site](https://img.shields.io/badge/live%20site-undercut--inky.vercel.app-0e3a52)](https://undercut-inky.vercel.app)
+
 A probabilistic race-strategy engine built on public timing data. A Bayesian lap-time model sharpens
 as a race unfolds, a closed-loop optimizer decides when to pit and what to do if a safety car comes
 out, and every forecast is registered before the race and scored in public. A static site runs the
