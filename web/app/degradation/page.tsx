@@ -13,8 +13,7 @@ export default function Page() {
     <Accent accent="#e58fd8" paper="#8a2f7d">
       <PageHead title="Tyre wear by era and circuit">
         <p className="!mt-0">
-          How many seconds a tyre loses per lap as it ages, by compound, for 2022 to 2025 against 2026, and at each circuit
-          (SPEC §10.3). Values are shown as exported. Team deviations are not exported yet.
+          How many seconds a tyre loses per lap as it ages, by compound, for 2022 to 2025 against 2026, and at each circuit. Values are shown as exported. Team deviations are not exported yet.
         </p>
       </PageHead>
       <Paper>

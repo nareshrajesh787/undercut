@@ -9,8 +9,7 @@ export default function Page() {
     <Accent accent="#a6e07a">
       <PageHead title="Strategy sandbox">
         <p className="!mt-0">
-          Build a plan and compare it with the optimal closed-loop policy. The dynamic program and the simulator run in your
-          browser, in a web worker, on parameters built only from data before the race (SPEC §10.3).
+          Build a plan and compare it with the optimal closed-loop policy. The dynamic program and the simulator run in your browser, in a web worker, on parameters built only from data before the race.
         </p>
       </PageHead>
       <SandboxView />

@@ -1,9 +1,9 @@
 "use client";
 import Link from "next/link";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import FieldChart from "../FieldChart";
 import { useScene } from "../scene/SceneContext";
-import { useSceneOnEnter } from "./World";
+import NightTrack from "../scene/NightTrack";
 import { colorOf, nameOf } from "../../lib/compound";
 import { useReducedMotion } from "../../lib/motion";
 import { compoundMix } from "../../lib/scene";
@@ -19,11 +19,6 @@ export default function Hero({ race }: { race: RaceData }) {
   const [reveal, setReveal] = useState(1);
   const [lap, setLap] = useState(n);
   const [loaded, setLoaded] = useState(false);
-  const ref = useRef<HTMLElement>(null);
-  const lapRef = useRef(n);
-  lapRef.current = lap;
-
-  useSceneOnEnter(ref, () => store.set({ mode: "hero", sc: 0, lap: lapRef.current + 0.5, hl: null }));
 
   // One orchestrated load-in: the stints draw across, lap by lap, then rest.
   useEffect(() => {
@@ -31,7 +26,7 @@ export default function Hero({ race }: { race: RaceData }) {
       setReveal(1);
       setLap(n);
       setLoaded(true);
-      store.set({ mode: "hero", lap: n + 0.5 });
+      store.set({ lap: n + 0.5 });
       return;
     }
     setReveal(0);
@@ -44,7 +39,7 @@ export default function Hero({ race }: { race: RaceData }) {
       setReveal(e);
       const L = 1 + e * (n - 1);
       setLap(Math.floor(L));
-      store.set({ mode: "hero", lap: L });
+      store.set({ lap: L });
       if (u < 1) raf = requestAnimationFrame(step);
       else {
         setLoaded(true);
@@ -61,11 +56,16 @@ export default function Hero({ race }: { race: RaceData }) {
     setLoaded(true);
     setReveal(1);
     setLap(v);
-    store.set({ mode: "hero", lap: v + 0.5 });
+    store.set({ lap: v + 0.5 });
   };
 
   return (
-    <section ref={ref} className="wrap flex min-h-[calc(100svh-4rem)] flex-col justify-between gap-8 pb-8 pt-8 lg:min-h-screen lg:pt-24" aria-labelledby="hero">
+    <section className="relative isolate overflow-hidden bg-[#070a0f]" aria-labelledby="hero">
+      <div className="absolute inset-0 -z-10">
+        <NightTrack race={race} />
+        <div className="hero-scrim" aria-hidden="true" />
+      </div>
+      <div className="wrap flex min-h-[calc(100svh-4rem)] flex-col justify-between gap-10 pb-10 pt-10 lg:pt-20">
       <div className="max-w-[34rem]">
         <h1 id="hero" className="!text-[clamp(2.8rem,7.5vw,4.9rem)]">Pit earlier. Come out ahead.</h1>
         <p className="mt-4 max-w-[28rem] text-lg">
@@ -117,6 +117,7 @@ export default function Hero({ race }: { race: RaceData }) {
           Stints and pit stops are from the race data. On the map, the order and spacing of the dots are illustrative, not gaps.
           {race.neutralizations.length === 0 ? " This race ran without a safety car." : ""}
         </p>
+      </div>
       </div>
     </section>
   );

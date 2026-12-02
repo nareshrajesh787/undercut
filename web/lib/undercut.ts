@@ -1,4 +1,4 @@
-// Home-page undercut illustration (SPEC §10.3). A deterministic two-car model that uses the
+// Home-page undercut illustration. A deterministic two-car model that uses the
 // engine's lap-time form, level + delta_c + beta_c * age + phi * lap, with fitted parameters
 // exported for one race (site-data/params/<id>.json). It is a model estimate, not a forecast,
 // and it does not touch the strategy engine in lib/engine/.

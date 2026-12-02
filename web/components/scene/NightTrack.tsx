@@ -3,11 +3,11 @@
 // Tyre compounds, pit laps and safety-car periods come from the exported race. Where the dots sit
 // along the lap is illustrative (the export holds no gaps). No photos, no real circuit shapes.
 import { useEffect, useRef } from "react";
-import { useScene, type SceneState } from "./SceneContext";
+import { useScene } from "./SceneContext";
 import { PIT_D, TRACK_D } from "../Track";
 import { colorOf } from "../../lib/compound";
 import { useReducedMotion } from "../../lib/motion";
-import { clamp, lerp, mod1, pitBlend, pitsOnLap, stintAt, trainPhase } from "../../lib/scene";
+import { lerp, mod1, pitBlend, pitsOnLap, stintAt, trainPhase } from "../../lib/scene";
 import type { RaceData } from "../../lib/types";
 
 const VB = { x0: 30, y0: 28, w: 410, h: 244 };
@@ -54,12 +54,12 @@ function onTrack(g: Geo, f: number, perp = 0): Pt & { a: number } {
   return { x: x - (dy / d) * perp, y: y + (dx / d) * perp, a: Math.atan2(dy, dx) };
 }
 
-function layout(W: number, H: number) {
-  const wide = W >= 1024;
-  const rx = wide ? W * 0.45 : W * 0.04;
+function layout(W: number, H: number, box: boolean) {
+  const wide = W >= 1024 && !box;
+  const rx = wide ? W * 0.47 : W * 0.04;
   const ry = wide ? H * 0.06 : H * 0.08;
-  const rw = wide ? W * 0.53 : W * 0.92;
-  const rh = wide ? H * 0.55 : H * 0.84;
+  const rw = wide ? W * 0.5 : W * 0.92;
+  const rh = wide ? H * 0.4 : H * 0.84;
   const s = Math.min(rw / VB.w, rh / VB.h);
   return { s, ox: rx + (rw - VB.w * s) / 2 - VB.x0 * s, oy: ry + (rh - VB.h * s) / 2 - VB.y0 * s };
 }
@@ -97,9 +97,9 @@ function strokeTrack(x: CanvasRenderingContext2D, lw: number, color: string, das
   x.stroke(new Path2D(TRACK_D));
 }
 
-function buildStatic(W: number, H: number, dpr: number, g: Geo): HTMLCanvasElement {
+function buildStatic(W: number, H: number, dpr: number, g: Geo, box: boolean): HTMLCanvasElement {
   const [c, x] = makeLayer(W, H, dpr);
-  const { s, ox, oy } = layout(W, H);
+  const { s, ox, oy } = layout(W, H, box);
   const cx = ox + 235 * s;
   const cy = oy + 150 * s;
   const bg = x.createRadialGradient(cx, cy, 0, cx, cy, Math.max(W, H) * 0.85);
@@ -191,25 +191,6 @@ function buildStatic(W: number, H: number, dpr: number, g: Geo): HTMLCanvasEleme
   return c;
 }
 
-function buildAmber(W: number, H: number, dpr: number): HTMLCanvasElement {
-  const [c, x] = makeLayer(W, H, dpr);
-  const { s, ox, oy } = layout(W, H);
-  const gr = x.createRadialGradient(ox + 235 * s, oy + 120 * s, 0, ox + 235 * s, oy + 120 * s, Math.max(W, H) * 0.6);
-  gr.addColorStop(0, "rgba(242,185,29,0.20)");
-  gr.addColorStop(1, "rgba(242,185,29,0)");
-  x.fillStyle = gr;
-  x.fillRect(0, 0, W, H);
-  x.save();
-  x.translate(ox, oy);
-  x.scale(s, s);
-  x.lineJoin = "round";
-  x.shadowColor = "#f2b91d";
-  x.shadowBlur = 26 * dpr;
-  strokeTrack(x, 21, "rgba(242,185,29,0.42)");
-  x.restore();
-  return c;
-}
-
 const sprites = new Map<string, HTMLCanvasElement>();
 function glow(color: string): HTMLCanvasElement {
   let c = sprites.get(color);
@@ -228,12 +209,11 @@ function glow(color: string): HTMLCanvasElement {
   return c;
 }
 
-export default function NightTrack({ race }: { race: RaceData }) {
+export default function NightTrack({ race, fit = "hero" }: { race: RaceData; fit?: "hero" | "box" }) {
   const store = useScene();
   const reduced = useReducedMotion();
   const wrap = useRef<HTMLDivElement>(null);
   const cv = useRef<HTMLCanvasElement>(null);
-  const redrawRef = useRef<() => void>(() => {});
 
   useEffect(() => {
     const canvas = cv.current;
@@ -244,11 +224,8 @@ export default function NightTrack({ race }: { race: RaceData }) {
     const drivers = race.drivers;
     let W = 0, H = 0, dpr = 1;
     let staticC: HTMLCanvasElement | null = null;
-    let amberC: HTMLCanvasElement | null = null;
     const trails: Pt[][] = drivers.map(() => []);
-    const cur = { dim: 0, arcs: 0, settle: 0, sc: 0 };
-    const pulses: number[] = [];
-    let lastPulse = store.state.pulse;
+    const cur = { dim: store.state.mode === "duel" ? 1 : 0 };
     let time = reduced ? 4 : 0;
     let last = performance.now();
     let raf = 0;
@@ -261,38 +238,27 @@ export default function NightTrack({ race }: { race: RaceData }) {
       dpr = Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.round(W * dpr);
       canvas.height = Math.round(H * dpr);
-      staticC = buildStatic(W, H, dpr, geo);
-      amberC = buildAmber(W, H, dpr);
+      staticC = buildStatic(W, H, dpr, geo, fit === "box");
       trails.forEach((t) => (t.length = 0));
       draw(0);
     };
 
-    function targets(st: SceneState) {
-      return { dim: st.mode === "undercut" ? 1 : 0, arcs: st.mode === "wear" ? 1 : 0, settle: st.mode === "evidence" ? 1 : 0, sc: st.sc };
-    }
-
     function draw(dt: number) {
-      if (!staticC || !amberC) return;
+      if (!staticC) return;
       const st = store.state;
-      const tg = targets(st);
       const k = reduced ? 1 : 1 - Math.exp(-dt * 3.2);
-      cur.dim += (tg.dim - cur.dim) * k;
-      cur.arcs += (tg.arcs - cur.arcs) * k;
-      cur.settle += (tg.settle - cur.settle) * k;
-      cur.sc += (tg.sc - cur.sc) * k;
+      cur.dim += ((st.mode === "duel" ? 1 : 0) - cur.dim) * k;
       if (!reduced) time += dt;
-      if (st.pulse !== lastPulse) { lastPulse = st.pulse; if (!reduced) pulses.push(time); }
 
-      const { s, ox, oy } = layout(W, H);
+      const { s, ox, oy } = layout(W, H, fit === "box");
       const px = (p: Pt): Pt => ({ x: ox + p.x * s, y: oy + p.y * s });
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       ctx.clearRect(0, 0, W, H);
       ctx.drawImage(staticC, 0, 0, W, H);
-      if (cur.sc > 0.01) { ctx.globalAlpha = cur.sc; ctx.drawImage(amberC, 0, 0, W, H); ctx.globalAlpha = 1; }
 
       const L = Math.floor(st.lap);
       const frac = st.lap - L;
-      const spacing = lerp(1, 0.38, cur.sc);
+      const spacing = 1;
       const hl = st.hl;
       const small = W < 1024 ? 0.8 : 1;
 
@@ -321,13 +287,8 @@ export default function NightTrack({ race }: { race: RaceData }) {
         const base = onTrack(geo, trainPhase(i, time, spacing), i % 2 === 0 ? -2.6 : 2.6);
         const pit = pitBlend(frac, pitsOnLap(d.stints, L), pitsOnLap(d.stints, L - 1));
         const pp = geo.pit[i]!;
-        let X = lerp(base.x, pp.x, pit);
-        let Y = lerp(base.y, pp.y, pit);
-        if (cur.settle > 0.001) {
-          const gp = onTrack(geo, 1 - 0.012 - i * 0.0098, i % 2 === 0 ? -3.2 : 3.2);
-          X = lerp(X, gp.x, cur.settle);
-          Y = lerp(Y, gp.y, cur.settle);
-        }
+        const X = lerp(base.x, pp.x, pit);
+        const Y = lerp(base.y, pp.y, pit);
         const p = px({ x: X, y: Y });
         const alpha = lerp(1, 0.16, cur.dim);
         const tr = trails[i]!;
@@ -335,13 +296,13 @@ export default function NightTrack({ race }: { race: RaceData }) {
           const lastP = tr[tr.length - 1];
           if (!lastP || Math.hypot(lastP.x - p.x, lastP.y - p.y) > 0.6) tr.push(p);
           if (tr.length > 16) tr.shift();
-          if (pit < 0.5 && cur.settle < 0.5) {
+          if (pit < 0.5) {
             for (let j = 1; j < tr.length; j++) {
               const a = tr[j - 1]!, b = tr[j]!;
               if (Math.hypot(a.x - b.x, a.y - b.y) > 30) continue;
               const u = j / tr.length;
               ctx.strokeStyle = col;
-              ctx.globalAlpha = 0.42 * u * alpha * (1 - cur.settle);
+              ctx.globalAlpha = 0.42 * u * alpha;
               ctx.lineWidth = (0.8 + 2.4 * u) * small;
               ctx.lineCap = "round";
               ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
@@ -357,30 +318,8 @@ export default function NightTrack({ race }: { race: RaceData }) {
         ctx.fillStyle = "#fff";
         ctx.globalAlpha = 0.85 * alpha;
         ctx.beginPath(); ctx.arc(p.x, p.y, 1.1 * small, 0, Math.PI * 2); ctx.fill();
-        if (cur.arcs > 0.02) {
-          const age = L - stint.start_lap + 1;
-          ctx.globalAlpha = 0.9 * cur.arcs;
-          ctx.strokeStyle = "#ece8df"; ctx.lineWidth = 1.6; ctx.lineCap = "round";
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, 7.5 * small, -Math.PI / 2, -Math.PI / 2 + clamp(age / 38) * Math.PI * 2);
-          ctx.stroke();
-        }
       });
       ctx.restore();
-
-      // Safety car at the head of the bunched field.
-      if (cur.sc > 0.02) {
-        const q = px(onTrack(geo, trainPhase(-2.5, time, spacing)));
-        ctx.save();
-        ctx.globalAlpha = cur.sc;
-        ctx.drawImage(glow("#f2b91d"), q.x - 20, q.y - 20, 40, 40);
-        ctx.fillStyle = "#f2b91d";
-        ctx.beginPath(); ctx.arc(q.x, q.y, 4.2, 0, Math.PI * 2); ctx.fill();
-        ctx.font = "600 11px 'IBM Plex Sans', sans-serif";
-        ctx.fillStyle = "#f2b91d";
-        ctx.fillText("Safety car", q.x + 10, q.y - 8);
-        ctx.restore();
-      }
 
       // Spotlight cars for the undercut.
       if (hl && cur.dim > 0.02) {
@@ -411,19 +350,7 @@ export default function NightTrack({ race }: { race: RaceData }) {
         ctx.restore();
       }
 
-      // Evidence pulses on the start line.
-      for (let i = pulses.length - 1; i >= 0; i--) {
-        const age = time - pulses[i]!;
-        if (age > 1.3) { pulses.splice(i, 1); continue; }
-        const q = px({ x: 210, y: 235 });
-        ctx.save();
-        ctx.globalAlpha = (1 - age / 1.3) * 0.7;
-        ctx.strokeStyle = "#5ccfb4"; ctx.lineWidth = 1.5;
-        ctx.beginPath(); ctx.arc(q.x, q.y, 10 + age * 60 * s, 0, Math.PI * 2); ctx.stroke();
-        ctx.restore();
-      }
     }
-    redrawRef.current = () => draw(0.016);
 
     const loop = (now: number) => {
       const dt = Math.min(0.05, (now - last) / 1000);
@@ -436,7 +363,7 @@ export default function NightTrack({ race }: { race: RaceData }) {
     ro.observe(box);
     const io = new IntersectionObserver(([e]) => { visible = e?.isIntersecting ?? true; }, { rootMargin: "100px" });
     io.observe(box);
-    const unsub = store.subscribe(() => { if (reduced) draw(0.016); });
+    const unsub = store.subscribe(() => { if (reduced || !visible) draw(1); });
     size();
     if (!reduced) raf = requestAnimationFrame(loop);
     return () => {
@@ -445,7 +372,7 @@ export default function NightTrack({ race }: { race: RaceData }) {
       io.disconnect();
       unsub();
     };
-  }, [race, reduced, store]);
+  }, [race, reduced, store, fit]);
 
   return (
     <div ref={wrap} className="absolute inset-0" aria-hidden="true">

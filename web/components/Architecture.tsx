@@ -1,4 +1,4 @@
-// How the system fits together, drawn as inline SVG (SPEC §2). Two layouts: a 2 x 3 grid on wide screens
+// How the system fits together, drawn as inline SVG. Two layouts: a 2 x 3 grid on wide screens
 // and a single column on phones, so the text stays at a readable size in both.
 const NODES = [
   { t: "Data in", a: "Session timing JSON from", b: "TracingInsights, 2022 to 2026" },

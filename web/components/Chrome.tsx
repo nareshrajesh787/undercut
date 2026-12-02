@@ -11,7 +11,7 @@ const NAV = [
   ["/methods/", "Methods", "#5ccfb4"],
 ] as const;
 
-export function Header({ status }: { status: string }) {
+export function Header() {
   const path = usePathname() ?? "/";
   const here = (href: string) => path.startsWith(href.replace(/\/$/, ""));
   return (
@@ -21,8 +21,8 @@ export function Header({ status }: { status: string }) {
           <LogoMark />
           <span className="font-display text-3xl font-extrabold leading-none">Undercut</span>
         </Link>
-        <nav aria-label="Main" className="order-3 w-full min-w-0 md:order-2 md:w-auto md:flex-1">
-          <ul className="!mt-0 flex flex-wrap gap-x-5 gap-y-0">
+        <nav aria-label="Main" className="order-3 w-full min-w-0 md:order-2 md:w-auto">
+          <ul className="!mt-0 flex flex-wrap gap-x-4 gap-y-0 md:gap-x-5">
             {NAV.map(([href, label, color]) => {
               const on = here(href);
               return (
@@ -40,10 +40,6 @@ export function Header({ status }: { status: string }) {
             })}
           </ul>
         </nav>
-        <Link href="/track-record/" className="pill ml-auto md:order-3 md:ml-0">
-          <i aria-hidden="true" />
-          {status}
-        </Link>
       </div>
     </header>
   );

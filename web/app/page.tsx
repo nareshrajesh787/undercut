@@ -1,34 +1,34 @@
 import Link from "next/link";
-import Home from "../components/home/Home";
-import { Empty } from "../components/States";
+import HomeDark from "../components/home/Home";
 import { Accent, Paper } from "../components/ui";
-import { fmt, loadDeg, loadParams, loadRace, loadSummary } from "../lib/data";
+import { fmt, loadRace, loadSummary } from "../lib/data";
+import { pct } from "../lib/scene";
 
-const TOOLS = [
-  ["/replay/", "Replay a race", "Step through a race lap by lap. See every driver's stints, the pit advice for that lap and how sure the wear estimate is."],
-  ["/sandbox/", "Plan a pit stop", "Place your own stops on a strategy wall and compare the plan with the optimal policy, with safety cars drawn at random."],
-  ["/degradation/", "Compare tyre wear", "See how fast each compound wears, by era and by circuit, as measured in the lap data."],
-  ["/track-record/", "Read the track record", "Every pre-registered forecast against what happened, and the backtest races where the model missed most."],
+const EXPLORE = [
+  ["/replay/", "Replay a race", "Scrub through a real race lap by lap and see each driver's stints and pit advice."],
+  ["/sandbox/", "Plan a pit stop", "Place your own stops and compare the plan with the best one."],
+  ["/degradation/", "Compare tyre wear", "See how fast each tyre compound wears, by era and by circuit."],
+  ["/track-record/", "Read the track record", "Every forecast against what happened, and the races it got most wrong."],
+] as const;
+
+const MODELS = [
+  ["M0", "M0, plain baseline", "#566070"],
+  ["M0b", "M0b, baseline with driver and compound structure", "#8d98aa"],
+  ["M1", "M1, Bayesian lap-time model", "#5ccfb4"],
 ] as const;
 
 export default function Page() {
   const s = loadSummary();
-  const n = s.headline.n_forecasts_counted;
+  const half = (m: string) => s.lap_models.find((r) => r.model === m && r.cutoff === 0.5)!.median_remaining_time_medae_s;
+  const max = Math.max(...MODELS.map(([m]) => half(m)));
   return (
     <Accent accent="#ff8f7a" paper="#a8321f">
-      <Home
-        race={loadRace("2025-24")}
-        params={loadParams("2025-24")}
-        eras={loadDeg().by_era}
-        lapModels={s.lap_models}
-        nRaces={s.headline.n_eval_races}
-        nCounted={n}
-      />
+      <HomeDark race={loadRace("2025-24")} />
       <Paper>
-        <section aria-labelledby="try">
-          <h2 id="try" className="!mt-0">Try it yourself</h2>
+        <section aria-labelledby="explore">
+          <h2 id="explore" className="!mt-0">Explore</h2>
           <ul className="!mt-2">
-            {TOOLS.map(([href, title, text]) => (
+            {EXPLORE.map(([href, title, text]) => (
               <li key={href} className="!max-w-none">
                 <Link href={href} className="row-link lg:grid-cols-[1fr_1.2fr]">
                   <span className="row-title">{title}</span>
@@ -38,45 +38,29 @@ export default function Page() {
             ))}
           </ul>
         </section>
-        <section aria-labelledby="all-scores" className="mt-12">
-          <h2 id="all-scores">Every backtest score</h2>
-          <p className="fine !mt-0">
-            Median across {fmt(s.headline.n_eval_races)} past races, at three cutoffs (the share of the race the model has seen). Backtests, not
-            pre-registered forecasts.
+        <section aria-labelledby="evidence" className="mt-14 max-w-[44rem]">
+          <h2 id="evidence">Does it work?</h2>
+          <p className="!mt-0">
+            Half way through a race, the model forecasts the time left. The bars show the typical miss in seconds, as the median over {fmt(s.headline.n_eval_races)} past races.
           </p>
-          <div className="tbl-wrap mt-3" tabIndex={0} role="region" aria-label="Backtest scores by model and cutoff">
-            <table className="stack">
-              <caption className="sr-only">Lap forecast accuracy by model and cutoff</caption>
-              <thead>
-                <tr>
-                  <th scope="col">Model</th>
-                  <th scope="col" className="num">Cutoff</th>
-                  <th scope="col" className="num">Lap error (s)</th>
-                  <th scope="col" className="num">Remaining-time error (s)</th>
-                  <th scope="col" className="num">80% interval coverage</th>
-                </tr>
-              </thead>
-              <tbody>
-                {s.lap_models.map((r) => (
-                  <tr key={r.model + r.cutoff}>
-                    <th scope="row">{r.model}</th>
-                    <td className="num" data-label="Cutoff">{r.cutoff}</td>
-                    <td className="num" data-label="Lap error (s)">{r.median_lap_rmse_s}</td>
-                    <td className="num" data-label="Remaining-time error (s)">{r.median_remaining_time_medae_s}</td>
-                    <td className="num" data-label="80% interval coverage">{fmt(r.pooled_coverage_80)}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
-          {n === 0 && (
-            <div className="mt-6">
-              <Empty>
-                No pre-registered forecasts are scored yet. Each one is filed after qualifying and before the start, then scored by a
-                separate job after the race. Until then, read the <Link href="/track-record/">backtest error gallery</Link>.
-              </Empty>
-            </div>
-          )}
+          <ul className="!mt-4 flex flex-col gap-3">
+            {MODELS.map(([m, name, color]) => (
+              <li key={m} className="!max-w-none">
+                <div className="flex justify-between gap-4 text-sm">
+                  <span className={m === "M1" ? "font-bold" : ""}>{name}</span>
+                  <span className="tnum font-semibold">{fmt(half(m))} s</span>
+                </div>
+                <div className="hbar mt-1 !h-4" role="img" aria-label={`${name}: ${half(m)} seconds`}>
+                  <span style={{ width: `${pct(half(m), max)}%`, background: color, boxShadow: "inset 0 0 0 1px rgba(16,20,27,0.35)" }} />
+                </div>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-4">
+            M1 barely beats M0b, and both are far ahead of the plain baseline M0.
+            These are tests on past races, not forecasts made in advance. {fmt(s.headline.n_forecasts_counted)} advance forecasts have been scored so far.{" "}
+            <Link href="/track-record/">See the track record.</Link>
+          </p>
         </section>
       </Paper>
     </Accent>

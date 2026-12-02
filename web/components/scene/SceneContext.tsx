@@ -1,9 +1,7 @@
 "use client";
 import { createContext, useContext, useRef, type ReactNode } from "react";
 
-export type Mode = "hero" | "undercut" | "wear" | "sc" | "learn" | "evidence";
-
-/** Two cars the undercut beat puts in the spotlight. Positions are fractions of a lap. */
+/** Two cars the undercut demo puts in the spotlight. Positions are fractions of a lap. */
 export interface Highlight {
   lead: number;
   chase: number;
@@ -14,20 +12,20 @@ export interface Highlight {
 }
 
 export interface SceneState {
-  mode: Mode;
+  /** "field" shows every driver; "duel" dims the field and spotlights two cars. */
+  mode: "field" | "duel";
   /** Race lap (float). The fractional part places cars in the pit-entry window. */
   lap: number;
-  /** 0 = green, 1 = safety car out (amber lights, field bunches up). */
-  sc: number;
-  /** Bumped to fire a pulse ring on the start line. */
-  pulse: number;
   hl: Highlight | null;
 }
 
-/** One mutable scene shared by the story and the canvas. The canvas reads it every frame. */
+/** One mutable scene shared by a page section and its canvas. The canvas reads it every frame. */
 export class SceneStore {
-  state: SceneState = { mode: "hero", lap: 1.5, sc: 0, pulse: 0, hl: null };
+  state: SceneState;
   private subs = new Set<() => void>();
+  constructor(mode: SceneState["mode"], lap: number) {
+    this.state = { mode, lap, hl: null };
+  }
   set(patch: Partial<SceneState>): void {
     Object.assign(this.state, patch);
     this.subs.forEach((f) => f());
@@ -40,9 +38,9 @@ export class SceneStore {
 
 const Ctx = createContext<SceneStore | null>(null);
 
-export function SceneProvider({ children }: { children: ReactNode }) {
+export function SceneProvider({ mode, lap, children }: { mode: SceneState["mode"]; lap: number; children: ReactNode }) {
   const ref = useRef<SceneStore | null>(null);
-  ref.current ??= new SceneStore();
+  ref.current ??= new SceneStore(mode, lap);
   return <Ctx.Provider value={ref.current}>{children}</Ctx.Provider>;
 }
 

@@ -40,8 +40,7 @@ export default function Page() {
     <Accent accent="#a99bf2" paper="#4b3aa6">
       <PageHead title="Track record">
         <p className="!mt-0">
-          Every pre-registered forecast against what happened, in date order. A forecast file is written after qualifying and
-          before the start, is never edited, and is scored by a separate job after the race (SPEC §9).
+          Every pre-registered forecast against what happened, in date order. A forecast file is written after qualifying and before the start, is never edited, and is scored by a separate job after the race.
         </p>
       </PageHead>
       <Paper>
@@ -49,9 +48,8 @@ export default function Page() {
           <h2 id="scored" className="!mt-0">Scored forecasts</h2>
           {s.track_record.length === 0 ? (
             <Empty>
-              <p className="!mt-0 font-semibold text-ink">None yet.</p>
-              <p className="!mt-1">
-                Nothing here counts until a forecast has been filed before a race and scored after it. Check back after the next race weekend.
+              <p className="!mt-0">
+                Forecasts are filed before each race and scored after it. The first one appears here once it has been scored.
               </p>
             </Empty>
           ) : (
@@ -60,16 +58,16 @@ export default function Page() {
         </section>
 
         <section aria-labelledby="dry" className="mt-12">
-          <h2 id="dry">Dry runs</h2>
-          <p className="fine !mt-0">Dry runs replay past races to test the pipeline. They are never counted in the track record.</p>
-          <div className="mt-3">{s.dry_runs.length === 0 ? <Empty>No dry runs yet.</Empty> : <Table rows={s.dry_runs} label="Dry run table" />}</div>
+          <h2 id="dry">Example dry runs</h2>
+          <p className="fine !mt-0">Dry runs replay past races to test the process. They are labelled examples and are not counted.</p>
+          <div className="mt-3">{s.dry_runs.length === 0 ? <Empty>No dry runs to show yet.</Empty> : <Table rows={s.dry_runs} label="Dry run table" />}</div>
         </section>
 
         <section aria-labelledby="gallery" className="mt-12">
           <h2 id="gallery">Where the forecast missed most</h2>
           <p className="fine !mt-0 max-w-[62ch]">
             These backtest races had the largest median remaining-time error, each with the likely cause found in the data.
-            They are backtests, not pre-registered forecasts. A longer bar is a bigger miss.
+            They are tests on past races, not forecasts made in advance. A longer bar is a bigger miss.
           </p>
           {gallery.length === 0 ? (
             <div className="mt-3"><Empty>No error gallery has been exported yet. Run the site export to create it.</Empty></div>

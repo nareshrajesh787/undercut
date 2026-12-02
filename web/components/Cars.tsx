@@ -1,5 +1,5 @@
 // Original generic open-wheel car illustrations. Geometry is invented for this project and does
-// not copy any real car; livery colours come from the site palette (SPEC §10.3, CLAUDE.md #5).
+// not copy any real car; livery colours come from the site palette.
 import { THEME } from "../lib/compound";
 
 export interface Livery {

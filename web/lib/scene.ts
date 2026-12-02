@@ -1,7 +1,7 @@
-// Pure helpers for the night-race scene and the scroll-driven story (SPEC §10.3).
+// Pure helpers for the night-race scene.
 // Tyres, pit laps and neutralization periods come from exported data. Positions along the
 // lap are illustrative (the export holds no gaps), and every caption says so.
-import type { Neutralization, Stint } from "./types";
+import type { Stint } from "./types";
 
 export const clamp = (x: number, a = 0, b = 1): number => Math.min(b, Math.max(a, x));
 export const lerp = (a: number, b: number, t: number): number => a + (b - a) * t;
@@ -11,16 +11,6 @@ export function smooth(a: number, b: number, x: number): number {
   return t * t * (3 - 2 * t);
 }
 
-/** 0..1 progress of a block through the viewport: 0 when its top is at `anchor` of the viewport height, 1 when its bottom is. */
-export function scrollProgress(top: number, height: number, vh: number, anchor = 0.55): number {
-  return clamp((vh * anchor - top) / Math.max(height, 1));
-}
-
-/** Lap number (1-indexed) for a 0..1 progress over `n` laps. */
-export function lapForProgress(p: number, n: number): number {
-  return Math.min(n, Math.max(1, 1 + Math.floor(clamp(p) * n)));
-}
-
 export function stintAt(stints: Stint[], lap: number): Stint | null {
   return stints.find((s) => s.start_lap <= lap && lap <= s.end_lap) ?? null;
 }
@@ -28,10 +18,6 @@ export function stintAt(stints: Stint[], lap: number): Stint | null {
 export function pitsOnLap(stints: Stint[], lap: number): boolean {
   return stints.some((s, k) => s.end_lap === lap && k < stints.length - 1);
 }
-export function neutralizedAt(neuts: Neutralization[], lap: number): string | null {
-  return neuts.find((n) => n.start_lap <= lap && lap <= n.end_lap)?.type ?? null;
-}
-
 /** How far a car sits towards the pit lane (0 on track, 1 in the lane) at lap fraction `frac`. */
 export function pitBlend(frac: number, pitsThisLap: boolean, pittedLastLap: boolean): number {
   let b = 0;

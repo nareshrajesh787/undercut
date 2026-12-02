@@ -18,14 +18,14 @@ const DEFAULT_STOP = 4;
 
 const behind = (g: number) => `${Math.abs(g).toFixed(1)} s ${g >= 0 ? "behind" : "ahead of"} the rival`;
 
-export default function UndercutDemo({ run }: { run: boolean }) {
+export default function UndercutDemo() {
   const params = useSiteJson<RaceParams>(`params/${PARAMS_ID}.json`);
   if (params.error) return <ErrorBox message={params.error} />;
   if (!params.data) return <Loading what="the model for this race" />;
-  return <Tool p={params.data} run={run} />;
+  return <Tool p={params.data} />;
 }
 
-function Tool({ p, run }: { p: RaceParams; run: boolean }) {
+function Tool({ p }: { p: RaceParams }) {
   const store = useScene();
   const reduced = useReducedMotion();
   const [stop, setStop] = useState(DEFAULT_STOP);
@@ -33,11 +33,10 @@ function Tool({ p, run }: { p: RaceParams; run: boolean }) {
   const [speed, setSpeed] = useState<Speed>("Slow");
   const [t, setT] = useState(0);
   const [playing, setPlaying] = useState(false);
-  const [said, setSaid] = useState(false);
+  const [said, setSaid] = useState(true);
   const raf = useRef(0);
   const tRef = useRef(0);
   const msRef = useRef<number>(SPEEDS.Slow);
-  const autoplayed = useRef(false);
 
   const sc: Scenario = useMemo(() => ({ ...SCENARIO, newK }), [newK]);
   const out = useMemo(() => simulate(p, sc, stop), [p, sc, stop]);
@@ -72,20 +71,11 @@ function Tool({ p, run }: { p: RaceParams; run: boolean }) {
     [end],
   );
 
-  // The scenario plays once, slowly, the first time the beat is on screen.
+  // Start on the finished result; Play replays it slowly.
   useEffect(() => {
-    if (reduced) {
-      cancelAnimationFrame(raf.current);
-      setPlaying(false);
-      set(end);
-      return;
-    }
-    if (run && !autoplayed.current) {
-      autoplayed.current = true;
-      play(0);
-    }
-    return undefined;
-  }, [reduced, play, end, run]);
+    set(end);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [end]);
   useEffect(() => () => cancelAnimationFrame(raf.current), []);
 
   // Put the two cars on the big map.

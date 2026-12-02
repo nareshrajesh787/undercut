@@ -37,7 +37,6 @@ export default function Page() {
             <li>FastF1 (MIT) is a local cross-check only. Source credit is due to both projects.</li>
             <li>Joins use the circuit key, never the event name: a 2026 race can carry another circuit&apos;s name.</li>
             <li>Drivers appear as three-letter codes. Tyre colours are this site&apos;s own scheme.</li>
-            <li>Details: <a href={`${REPO}/docs/data_card.md`}>data card</a>, <a href={`${REPO}/docs/model_card.md`}>model card</a>.</li>
           </ul>
         </Sec>
 
@@ -46,15 +45,15 @@ export default function Page() {
             <li><strong>M0 and M0b</strong>: baselines. M0b adds driver and compound structure without the shared prior.</li>
             <li>
               <strong>M1</strong>: Bayesian linear lap-time model with a Gaussian prior from earlier races only. New laps update it in
-              closed form (conjugate update, SPEC §6.1). The wear belief on the home page and in the replay is this posterior.
+              closed form (a conjugate update). The wear belief in the replay is this posterior.
             </li>
-            <li><strong>M2</strong>: pit-loss distribution by circuit and track state (SPEC §6.2).</li>
-            <li><strong>M3</strong>: safety-car and virtual-safety-car hazard per lap with geometric exits (SPEC §6.2).</li>
+            <li><strong>M2</strong>: pit-loss distribution by circuit and track state.</li>
+            <li><strong>M3</strong>: safety-car and virtual-safety-car hazard per lap with geometric exits.</li>
             <li>
-              <strong>Strategy DP</strong>: closed-loop dynamic program over tyre, age, compounds used and track state (SPEC §7.1).
+              <strong>Strategy DP</strong>: closed-loop dynamic program over tyre, age, compounds used and track state.
               The TypeScript port runs in a web worker and is tested against Python golden cases.
             </li>
-            <li><strong>Simulator</strong>: runs the policy on seeded track-state paths (SPEC §7.2). The browser uses its own seeded generator.</li>
+            <li><strong>Simulator</strong>: runs the policy on seeded track-state paths. The browser uses its own seeded generator.</li>
           </ul>
         </Sec>
 
@@ -102,7 +101,6 @@ export default function Page() {
             <li>The optimizer models one car against a track state it cannot change. It does not model traffic, rivals&apos; pit calls or team orders.</li>
             <li>Wet and red-flagged races are out of scope or flagged.</li>
             <li>The sandbox has no tyre-cliff term and uses the same pre-race parameters as the replay, so its absolute times are indicative.</li>
-            <li>The exported stop costs under a safety car and a virtual safety car are still being checked.</li>
             <li>Counterfactuals are model estimates, shown with their scenario spread, not facts about what would have happened.</li>
             <li>The dots on the home-page map are illustrative: their order and spacing are not race positions or gaps. Tyres, pit laps and safety-car periods are from the race data.</li>
             <li>Team-level deviations in tyre wear are not exported yet.</li>
