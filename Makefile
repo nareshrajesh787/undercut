@@ -1,4 +1,4 @@
-.PHONY: install data test lint eval site all gate-1 gate-2 gate-3 gate-4
+.PHONY: install data test lint eval site all gate-1 gate-2 gate-3 gate-4 gate-5
 
 install:
 	uv sync
@@ -38,3 +38,7 @@ gate-3:
 # Needs node + pnpm and `cd web && pnpm exec playwright install chromium`.
 gate-4:
 	uv run python scripts/gates/phase4.py $(GATE_ARGS)
+
+# Full gate needs network, node, pnpm and a clean tree. --no-clone / --offline never print PASS.
+gate-5:
+	uv run python scripts/gates/phase5.py $(GATE_ARGS)
