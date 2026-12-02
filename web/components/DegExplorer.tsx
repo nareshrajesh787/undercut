@@ -2,15 +2,17 @@
 import { useMemo, useState } from "react";
 import { ErrorBox, Loading } from "./States";
 import { CompoundChip } from "./ui";
-import { colorOf } from "../lib/compound";
+import { colorOf, nameOf } from "../lib/compound";
+import { pct } from "../lib/scene";
 import type { Deg } from "../lib/types";
 import { useSiteJson } from "../lib/useJson";
 
 const COMPOUNDS = ["SOFT", "MEDIUM", "HARD"];
 const ERAS = ["2022-2025", "2026"];
 type View = "both" | "2022-2025" | "2026";
+const OUTLINE = "inset 0 0 0 1px rgba(16,20,27,0.4)";
 
-/** Era spread per compound and the realized slope of every race at one circuit. */
+/** Era spread per compound as stint-style bars (10th to 90th percentile, tick at the median), and the realized slope at one circuit. */
 export default function DegExplorer() {
   const deg = useSiteJson<Deg>("deg.json");
   const [view, setView] = useState<View>("both");
@@ -25,21 +27,16 @@ export default function DegExplorer() {
   const d = deg.data;
   const sel = circuit ?? circuits[0]?.[0] ?? null;
   const rows = d.by_race.filter((r) => r.circuit_key === sel);
-  const all = d.by_era.flatMap((e) => [e.p10, e.p90]);
-  const lo = Math.min(...all, ...d.by_race.map((r) => r.slope_s_per_lap));
-  const hi = Math.max(...all, ...d.by_race.map((r) => r.slope_s_per_lap));
-  const W = 560;
-  const L = 78;
-  const x = (v: number) => L + ((v - lo) / Math.max(hi - lo, 1e-9)) * (W - L - 16);
+  const lo = Math.min(...d.by_era.map((e) => e.p10));
+  const hi = Math.max(...d.by_era.map((e) => e.p90));
+  const at = (v: number) => pct(v - lo, hi - lo);
   const seasons = [...new Set(rows.map((r) => r.season))].sort();
   const eras = view === "both" ? ERAS : [view];
-  const RH = 30;
-  const H1 = 22 + COMPOUNDS.length * eras.length * RH + 28;
-  const rowMax = Math.max(...rows.map((r) => Math.abs(r.slope_s_per_lap)), 1e-9);
+  const rowMax = Math.max(...d.by_race.map((r) => Math.abs(r.slope_s_per_lap)), 1e-9);
 
   return (
     <div>
-      <h2 className="!mt-0">Wear slope spread by era</h2>
+      <h2 className="!mt-0">How fast each compound wears</h2>
       <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Era">
         {(["both", "2022-2025", "2026"] as View[]).map((v) => (
           <button key={v} type="button" className="tab" aria-pressed={view === v} onClick={() => setView(v)}>
@@ -47,32 +44,41 @@ export default function DegExplorer() {
           </button>
         ))}
       </div>
-      <p className="text-sm text-muted">Bars run from the 10th to the 90th percentile of realized slopes. The white tick is the median. A bar further right wears faster.</p>
-      <div className="card mt-2 !p-1">
-        <svg viewBox={`0 0 ${W} ${H1}`} role="img" className="w-full" aria-label="Wear slope spread by compound and era" key={view}>
-          <rect width={W} height={H1} fill="#0B0F15" />
-          {lo < 0 && hi > 0 && <line x1={x(0)} x2={x(0)} y1={8} y2={H1 - 24} stroke="#323A47" strokeDasharray="4 4" />}
-          {COMPOUNDS.flatMap((c, ci) =>
-            eras.map((era, ei) => {
-              const e = d.by_era.find((r) => r.compound === c && r.era === era);
-              const yy = 24 + (ci * eras.length + ei) * RH;
-              if (!e) return null;
-              const w = Math.max(x(e.p90) - x(e.p10), 3);
-              return (
-                <g key={c + era}>
-                  <text x={6} y={yy + 4} fontSize={12} fill="#ECE8DF" fontWeight={700}>{c.slice(0, 1)} {era}</text>
-                  <rect className="grow" x={x(e.p10)} y={yy - 7} width={w} height={14} rx={7} fill={colorOf(c)} opacity={era === "2026" ? 1 : 0.5} />
-                  <rect x={x(e.p50) - 1.5} y={yy - 10} width={3} height={20} rx={1.5} fill="#ffffff" />
-                </g>
-              );
-            }),
-          )}
-          <text x={L} y={H1 - 6} fontSize={11} fill="#A6A59D">{lo.toFixed(2)} s per lap</text>
-          <text x={W - 10} y={H1 - 6} textAnchor="end" fontSize={11} fill="#A6A59D">{hi.toFixed(2)} s per lap</text>
-        </svg>
+      <p className="fine mt-3 max-w-[62ch]">
+        Each bar runs from the 10th to the 90th percentile of realized wear slopes (seconds lost per lap, per race). The dark tick is the median.
+        A bar further right wears faster. A slope can dip below zero when a car gets faster as fuel burns off.
+      </p>
+
+      <div className="mt-4 flex flex-col gap-5">
+        {COMPOUNDS.map((c) => (
+          <div key={c} className="grid items-start gap-x-6 gap-y-1 md:grid-cols-[8rem_1fr]">
+            <div className="pt-0.5"><CompoundChip compound={c} /></div>
+            <div className="flex flex-col gap-2">
+              {eras.map((era) => {
+                const e = d.by_era.find((r) => r.compound === c && r.era === era);
+                if (!e) return null;
+                return (
+                  <div key={era}>
+                    <div className="relative h-5 rounded-sm bg-raise" role="img" aria-label={`${nameOf(c)}, ${era}: 10th percentile ${e.p10}, median ${e.p50}, 90th percentile ${e.p90} seconds per lap`}>
+                      <span className="grow absolute inset-y-0.5 rounded-sm" style={{ left: `${at(e.p10)}%`, width: `${Math.max(at(e.p90) - at(e.p10), 0.8)}%`, background: colorOf(c), boxShadow: OUTLINE, opacity: era === "2026" ? 1 : 0.7 }} />
+                      <span className="absolute -inset-y-0.5 w-[3px] rounded-sm bg-[#10141b]" style={{ left: `${at(e.p50)}%` }} />
+                    </div>
+                    <p className="fine !mt-0.5">
+                      <span className="font-semibold text-ink">{era}</span>: median <span className="tnum">{e.p50}</span>, range <span className="tnum">{e.p10}</span> to <span className="tnum">{e.p90}</span> s per lap, <span className="tnum">{e.n_races}</span> race{e.n_races === 1 ? "" : "s"}
+                    </p>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+        <p className="fine !mt-0 flex justify-between md:pl-[9.5rem]" aria-hidden="true">
+          <span>{lo} s per lap</span>
+          <span>{hi} s per lap</span>
+        </p>
       </div>
 
-      <h2>Circuit explorer</h2>
+      <h2>One circuit, season by season</h2>
       <div className="flex flex-col gap-1">
         <label htmlFor="circuit" className="text-sm font-semibold text-muted">Circuit</label>
         <select id="circuit" value={sel ?? ""} onChange={(e) => setCircuit(Number(e.target.value))} className="max-w-xs">
@@ -82,50 +88,40 @@ export default function DegExplorer() {
       {rows.length === 0 ? (
         <p className="mt-3 text-muted">No realized slopes at this circuit.</p>
       ) : (
-        <div className="mt-3 grid gap-3 sm:grid-cols-3" key={sel}>
-          {COMPOUNDS.map((c) => (
-            <div key={c} className="card">
-              <CompoundChip compound={c} />
-              <ul className="!mt-3 flex flex-col gap-2">
-                {seasons.map((s) => {
-                  const r = rows.find((q) => q.season === s && q.compound === c);
-                  return (
-                    <li key={s} className="flex items-center gap-2 text-sm">
-                      <span className="w-10 text-muted">{s}</span>
-                      <span className="h-2.5 flex-1 rounded-full bg-raise" aria-hidden="true">
-                        {r && <span className="grow block h-2.5 rounded-full" style={{ width: `${(Math.abs(r.slope_s_per_lap) / rowMax) * 100}%`, background: colorOf(c) }} />}
-                      </span>
-                      <span className="w-14 text-right tabular-nums">{r ? r.slope_s_per_lap : "n/a"}</span>
-                    </li>
-                  );
-                })}
-              </ul>
-            </div>
-          ))}
+        <div className="tbl-wrap mt-3" tabIndex={0} role="region" aria-label="Realized wear slopes by season at this circuit" key={sel}>
+          <table className="stack">
+            <caption className="sr-only">Realized wear slope in s per lap by season and compound. Bars are scaled to the largest slope at any circuit.</caption>
+            <thead>
+              <tr>
+                <th scope="col">Season</th>
+                {COMPOUNDS.map((c) => (<th scope="col" key={c}>{nameOf(c)}</th>))}
+              </tr>
+            </thead>
+            <tbody>
+              {seasons.map((s) => (
+                <tr key={s}>
+                  <th scope="row">{s}</th>
+                  {COMPOUNDS.map((c) => {
+                    const r = rows.find((q) => q.season === s && q.compound === c);
+                    return (
+                      <td key={c} data-label={nameOf(c)}>
+                        {r ? (
+                          <span className="flex min-w-[55%] flex-col gap-1 sm:min-w-0">
+                            <span className="tnum">{r.slope_s_per_lap} s per lap</span>
+                            <span className="hbar !h-2" aria-hidden="true">
+                              <span className="grow" style={{ width: `${pct(Math.abs(r.slope_s_per_lap), rowMax)}%`, background: colorOf(c), boxShadow: OUTLINE }} />
+                            </span>
+                          </span>
+                        ) : "n/a"}
+                      </td>
+                    );
+                  })}
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
       )}
-      <div className="tbl-wrap mt-3" tabIndex={0} role="region" aria-label="Realized wear slopes by season at this circuit">
-        <table>
-          <caption className="sr-only">Realized wear slope in s per lap by season and compound</caption>
-          <thead>
-            <tr>
-              <th scope="col">Season</th>
-              {COMPOUNDS.map((c) => (<th scope="col" className="num" key={c}>{c}</th>))}
-            </tr>
-          </thead>
-          <tbody>
-            {seasons.map((s) => (
-              <tr key={s}>
-                <th scope="row">{s}</th>
-                {COMPOUNDS.map((c) => {
-                  const r = rows.find((q) => q.season === s && q.compound === c);
-                  return <td className="num" key={c}>{r ? r.slope_s_per_lap : "n/a"}</td>;
-                })}
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
     </div>
   );
 }

@@ -1,4 +1,4 @@
-// Shapes of site-data/ files (SPEC §10.4; written by src/undercut/export/site.py).
+// Shapes of site-data/ files.
 export interface RaceIndexEntry {
   event_name: string;
   id: string;

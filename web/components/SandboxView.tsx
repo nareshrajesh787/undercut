@@ -1,7 +1,6 @@
 "use client";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Empty, ErrorBox, Loading } from "./States";
-import { CompoundChip } from "./ui";
 import { colorOf, INK_ON_FILL, letterOf, nameOf } from "../lib/compound";
 import { EngineClient } from "../lib/engine/client";
 import type { SandboxParams, SandboxResult } from "../lib/engine/sandbox";
@@ -92,6 +91,30 @@ function Timeline({ p, start, stops, onMove }: { p: SandboxParams; start: number
         ))}
       </div>
       <div className="mt-1 flex justify-between text-xs text-muted"><span>Start</span><span>Drag a marker to move its stop</span><span>Flag</span></div>
+    </div>
+  );
+}
+
+
+/** One plan as a stint bar: compound by lap range, with the stop laps written out. */
+function PlanRow({ label, p, start, stops, medianS, tone }: {
+  label: string; p: SandboxParams; start: number; stops: { lap: number; compound: number }[]; medianS: number; tone: string;
+}) {
+  const sorted = [...stops].sort((a, b) => a.lap - b.lap);
+  const segs = [{ from: 1, to: (sorted[0]?.lap ?? p.total_laps + 1), c: start }, ...sorted.map((s, i) => ({ from: s.lap, to: sorted[i + 1]?.lap ?? p.total_laps + 1, c: s.compound }))];
+  const total = p.total_laps;
+  return (
+    <div className="grid items-center gap-x-4 gap-y-1 sm:grid-cols-[8rem_1fr_6.5rem]">
+      <span className="font-semibold" style={{ color: tone }}>{label}</span>
+      <div className="flex h-7 overflow-hidden rounded-md" role="img"
+        aria-label={`${label}: ${segs.map((g) => `${nameOf(p.compounds[g.c] ?? "")} from lap ${g.from}`).join(", then ")}`}>
+        {segs.map((g, i) => (
+          <span key={i} className="grid place-items-center text-xs font-extrabold" style={{ width: `${((g.to - g.from) / total) * 100}%`, background: colorOf(p.compounds[g.c] ?? ""), color: INK_ON_FILL, boxShadow: i > 0 ? "inset 2px 0 0 #10141b" : undefined }}>
+            {(g.to - g.from) / total > 0.08 ? letterOf(p.compounds[g.c] ?? "") : ""}
+          </span>
+        ))}
+      </div>
+      <span className="tnum text-right font-semibold">{mmss(medianS)}</span>
     </div>
   );
 }
@@ -238,7 +261,7 @@ export default function SandboxView() {
   if (index.data.races.length === 0) return <Empty>No races have been exported yet.</Empty>;
 
   return (
-    <div>
+    <div className="wrap pb-16">
       <div className="card flex flex-wrap items-end gap-4">
         <div className="flex flex-col gap-1">
           <label htmlFor="srace" className="text-sm font-semibold text-muted">Race</label>
@@ -303,10 +326,16 @@ export default function SandboxView() {
           {result && (
             <div aria-live="polite" aria-busy={busy} style={{ opacity: busy ? 0.65 : 1, transition: "opacity 0.2s" }}>
               {!result.valid && <p role="alert" className="mt-4 text-danger">{result.reason}</p>}
-              <h2>Result</h2>
+              <h2>Your plan against the optimal policy</h2>
+              <p className="mt-1 inline-block rounded border border-line px-2 py-0.5 text-sm text-muted">Model estimate, not a measured outcome</p>
               <p className="text-sm text-muted">
-                Model estimates from {N_SCENARIOS} simulated safety-car scenarios with a fixed seed. They are not measured outcomes.
+                {N_SCENARIOS} simulated safety-car scenarios with a fixed seed. Both plans race the same scenarios. The bars are stints; the time is the median finish.
               </p>
+              <div className="card mt-3 flex flex-col gap-3">
+                <PlanRow label="Your plan" p={p} start={start} stops={stops} medianS={result.userP50S} tone="#5ccfb4" />
+                <PlanRow label="Optimal policy" p={p} start={start} stops={result.optimalPlan} medianS={median(result.optimalTimesS)} tone="#a99bf2" />
+                <p className="label !mt-0">The optimal bar shows its green-flag plan. In a race with a safety car it changes its stops, which is where its edge comes from.</p>
+              </div>
               <div className="mt-3 grid gap-4 lg:grid-cols-[1fr_1.4fr]">
                 <div className="card pt-6 text-center">
                   <p className="!mt-0 font-bold">Probability your plan beats the optimal policy</p>
@@ -328,16 +357,6 @@ export default function SandboxView() {
                   </div>
                 </dl>
               </div>
-              <p className="mt-3 flex flex-wrap items-center gap-2">
-                <span>Optimal green-flag plan:</span>
-                {result.optimalPlan.length === 0
-                  ? "no stop"
-                  : result.optimalPlan.map((s, i) => (
-                      <span key={i} className="inline-flex items-center gap-1.5">
-                        lap {s.lap} <CompoundChip compound={p.compounds[s.compound] ?? ""} />
-                      </span>
-                    ))}
-              </p>
               <div className="mt-4 grid gap-4 sm:grid-cols-2">
                 <figure>
                   <figcaption className="mb-1 text-sm font-semibold">Finishing time: your plan (teal) against optimal policy (violet)</figcaption>

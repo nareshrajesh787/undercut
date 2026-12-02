@@ -1,8 +1,8 @@
 // Build-time loaders (server components only). Numbers are shown exactly as stored in
-// site-data/ (CLAUDE.md #1); nothing here derives a new figure.
+// site-data/; nothing here derives a new figure.
 import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
-import type { Deg, GalleryRace, RaceIndexEntry, Summary } from "./types";
+import type { Deg, GalleryRace, RaceData, RaceIndexEntry, Summary } from "./types";
 
 const root = resolve(process.cwd(), "..", "site-data");
 
@@ -22,7 +22,6 @@ export function loadGallery(): GalleryRace[] {
 export const loadDeg =() => load<Deg>("deg.json");
 export const loadRaceIndex = () => load<{ races: RaceIndexEntry[] }>("races/index.json").races;
 
-/** Display a stored number without altering it. */
-export function fmt(x: number | null | undefined): string {
-  return x === null || x === undefined ? "n/a" : String(x);
-}
+export { fmt } from "./format";
+
+export const loadRace = (id: string) => load<RaceData>(`races/${id}.json`);
