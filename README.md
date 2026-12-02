@@ -123,7 +123,7 @@ docs/                   model card, data card, decisions, worklog
 
 Timing data: [TracingInsights](https://github.com/TracingInsights) (Apache-2.0), pinned by commit
 in `data/manifest.json`. Cross-checks used [FastF1](https://github.com/theOehrly/Fast-F1) (MIT) on
-the owner's machine only. Model card: [docs/model_card.md](docs/model_card.md). Data card:
+the owner's machine only. Fonts, data and marks are covered in [NOTICE.md](NOTICE.md). Model card: [docs/model_card.md](docs/model_card.md). Data card:
 [docs/data_card.md](docs/data_card.md). Code: MIT ([LICENSE](LICENSE)).
 
 ## Disclaimer

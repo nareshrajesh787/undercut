@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Undercut: a probabilistic race-strategy engine"
+type: software
+version: 1.0.0
+date-released: "2026-12-01"
+authors:
+  - family-names: Rajesh
+    given-names: Naresh
+repository-code: "https://github.com/nareshrajesh787/undercut"
+url: "https://undercut-inky.vercel.app"
+license: MIT
+abstract: >-
+  A race-strategy engine built on public timing data. A Bayesian lap-time model that updates lap by lap, a
+  closed-loop pit-stop optimizer that accounts for safety cars, forecasts registered before each race and scored
+  in public, and a static site that runs the engine in the browser. Unofficial and not affiliated with Formula 1,
+  the FIA or any team.
+keywords:
+  - race strategy
+  - motorsport
+  - forecasting
+  - Bayesian inference
+  - dynamic programming
