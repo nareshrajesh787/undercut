@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { PageHead } from "../../components/ui";
 import { fmt, loadSummary } from "../../lib/data";
 
 export const metadata: Metadata = { title: "Methods and model card" };
@@ -9,11 +10,12 @@ export default function Page() {
   const s = loadSummary();
   return (
     <>
-      <h1>Methods and model card</h1>
-      <p className="text-muted">What the numbers on this site are, where they come from and what they do not show.</p>
+      <PageHead eyebrow="Model card" title="Methods and model card">
+        <p className="!mt-0">What the numbers on this site are, where they come from and what they do not show.</p>
+      </PageHead>
 
-      <h2>Data and attribution</h2>
-      <ul className="bullets">
+      <h2 className="!mt-0">Data and attribution</h2>
+      <ul className="bullets card">
         <li>
           Session-level timing data from the TracingInsights repositories on GitHub (Apache-2.0), 2022 to 2026, pinned by commit.
           Only session JSON is used. No telemetry, images, radio or team material.
@@ -28,7 +30,7 @@ export default function Page() {
       </ul>
 
       <h2>Models</h2>
-      <ul className="bullets">
+      <ul className="bullets card">
         <li><strong>M0 and M0b</strong>: baselines. M0b adds driver and compound structure without the shared prior.</li>
         <li>
           <strong>M1</strong>: Bayesian linear lap-time model with a Gaussian prior from earlier races only. New laps update it in
@@ -48,7 +50,7 @@ export default function Page() {
         Median over races of per-race metrics, from reports/summary_lap.csv. Cutoff is the fraction of race distance seen.
         Backtests, not pre-registered forecasts.
       </p>
-      <div className="overflow-x-auto" tabIndex={0} role="region" aria-label="Lap forecast results table">
+      <div className="card !p-0 overflow-x-auto" tabIndex={0} role="region" aria-label="Lap forecast results table">
         <table>
           <caption className="sr-only">Lap forecast accuracy by model and cutoff</caption>
           <thead>
@@ -69,13 +71,13 @@ export default function Page() {
         </table>
       </div>
       <h3>Hazard model</h3>
-      <ul className="bullets">
+      <ul className="bullets card">
         {s.hazard.map((h) => (<li key={h.model}>{h.model}: pooled log-loss {h.pooled_log_loss}</li>))}
       </ul>
       <p>Full tables and plots: <a href={`${REPO}/reports/summary.md`}>reports/summary.md</a>, <a href={`${REPO}/reports/era_shift.md`}>era shift</a>.</p>
 
       <h2>Limitations</h2>
-      <ul className="bullets">
+      <ul className="bullets card">
         <li>Backtests are not forecasts. Only pre-registered, later-scored forecasts count toward the track record.</li>
         <li>2026 has new energy-management rules, so wear and pace shift between eras. The degradation page shows this directly.</li>
         <li>The optimizer models one car against a track state it cannot change. It does not model traffic, rivals&apos; pit calls or team orders.</li>

@@ -27,6 +27,7 @@ from undercut.eval.backtest import (
     target_laps,
     total_laps,
 )
+from undercut.eval.gallery import build_gallery, write_gallery_md
 from undercut.eval.metrics import (
     conformal_scale,
     covered,
@@ -441,6 +442,9 @@ def run(root: Path, reports_dir: Path | None = None, models: Sequence[str] = LAP
     if set(models) != set(LAP_MODELS):
         LOG.warning("partial model set %s: skipping hazard, era shift and summary", models)
         return
+    gal = build_gallery(lake, lap_table)
+    _write_csv(gal, out / "error_gallery.csv")
+    write_gallery_md(pd.read_csv(out / "error_gallery.csv"), out / "error_gallery.md")
     hz = run_hazard(lake)
     _write_csv(hz, out / "hazard_2026.csv")
     era = run_era_shift(lake, lap_table)

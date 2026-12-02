@@ -76,6 +76,14 @@ export interface DegRace {
   season: number;
   slope_s_per_lap: number;
 }
+export interface GalleryRace {
+  season: number;
+  round: number;
+  event_name: string;
+  remaining_time_medae_s: number;
+  cause: string;
+  evidence: string;
+}
 export interface Deg {
   by_era: DegEra[];
   by_race: DegRace[];

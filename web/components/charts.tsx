@@ -1,9 +1,9 @@
 import { colorOf, letterOf } from "../lib/compound";
 import type { DriverReplay, Neutralization, WearPoint } from "../lib/types";
 
-const INK = "#1c1917";
-const MUTED = "#57534e";
-const GRID = "#d6d3d1";
+const INK = "#eef2fb";
+const MUTED = "#a4aecb";
+const GRID = "#2a3668";
 
 /** Wear slope belief (mean +/- sd, s per lap) for one compound over the laps seen so far. */
 export function WearChart({
@@ -36,7 +36,7 @@ export function WearChart({
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" className="w-full"
       aria-label={`${compound} wear slope belief, mean plus or minus one standard deviation, laps ${first} to ${last}`}>
-      <rect x={0} y={0} width={W} height={H} fill="#fff" />
+      <rect x={0} y={0} width={W} height={H} fill="#0a1022" />
       <line x1={m.l} x2={W - m.r} y1={y(0)} y2={y(0)} stroke={GRID} strokeDasharray="3 3" />
       <polygon points={band(pts)} fill={color} opacity={0.12} />
       {upto.length > 1 && <polygon points={band(upto)} fill={color} opacity={0.3} />}
@@ -45,7 +45,7 @@ export function WearChart({
         <polyline points={upto.map((p) => `${x(p.lap)},${y(p.mean)}`).join(" ")} fill="none" stroke={color} strokeWidth={2} />
       )}
       <line x1={x(lap)} x2={x(lap)} y1={m.t} y2={H - m.b} stroke={INK} strokeWidth={1} />
-      {cur && <circle cx={x(cur.lap)} cy={y(cur.mean)} r={3.5} fill={color} stroke="#fff" />}
+      {cur && <circle cx={x(cur.lap)} cy={y(cur.mean)} r={3.5} fill={color} stroke="#0a1022" />}
       <text x={m.l - 4} y={y(hi) + 8} textAnchor="end" fontSize={10} fill={MUTED}>{hi.toFixed(2)}</text>
       <text x={m.l - 4} y={y(lo)} textAnchor="end" fontSize={10} fill={MUTED}>{lo.toFixed(2)}</text>
       <text x={m.l} y={H - 8} fontSize={10} fill={MUTED}>lap {first}</text>
@@ -77,10 +77,10 @@ export function StintChart({
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" className="w-full"
       aria-label={`Stints for ${driver.driver}, neutralizations, green-flag pit window and safety-car reaction laps`}>
-      <rect x={0} y={0} width={W} height={H} fill="#fff" />
+      <rect x={0} y={0} width={W} height={H} fill="#0a1022" />
       {neutralizations.map((n, i) => (
         <g key={i}>
-          <rect x={x(n.start_lap)} y={m.t - 4} width={(n.end_lap - n.start_lap + 1) * lw} height={H - m.t - m.b + 4} fill="#e7e5e4" />
+          <rect x={x(n.start_lap)} y={m.t - 4} width={(n.end_lap - n.start_lap + 1) * lw} height={H - m.t - m.b + 4} fill="#232e63" />
           <text x={x(n.start_lap) + 2} y={m.t - 6} fontSize={10} fill={MUTED}>{n.type}</text>
         </g>
       ))}
@@ -91,7 +91,7 @@ export function StintChart({
         <g key={i}>
           <rect x={x(s.start_lap)} y={lanes.stint} width={(s.end_lap - s.start_lap + 1) * lw} height={22} fill={colorOf(s.compound)} />
           {(s.end_lap - s.start_lap + 1) * lw > 12 && (
-            <text x={x(s.start_lap) + 4} y={lanes.stint + 15} fontSize={11} fill="#fff" fontWeight={700}>{letterOf(s.compound)}</text>
+            <text x={x(s.start_lap) + 4} y={lanes.stint + 15} fontSize={11} fill="#0a0e1c" fontWeight={800}>{letterOf(s.compound)}</text>
           )}
         </g>
       ))}

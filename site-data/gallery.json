@@ -1,0 +1,52 @@
+{
+  "races": [
+    {
+      "cause": "unusual strategy",
+      "event_name": "Monaco Grand Prix",
+      "evidence": "median 2 stops against 0 in 2 earlier race(s) here",
+      "remaining_time_medae_s": 39.3,
+      "round": 8,
+      "season": 2025
+    },
+    {
+      "cause": "unexplained",
+      "event_name": "Spanish Grand Prix",
+      "evidence": "no red flag, rain, strategy or neutralization signal in the lake (median 1 stops)",
+      "remaining_time_medae_s": 35.9,
+      "round": 14,
+      "season": 2026
+    },
+    {
+      "cause": "safety car",
+      "event_name": "Austrian Grand Prix",
+      "evidence": "2 neutralization periods (VSC 2) covering 7 laps",
+      "remaining_time_medae_s": 25.6,
+      "round": 8,
+      "season": 2026
+    },
+    {
+      "cause": "rain",
+      "event_name": "Spanish Grand Prix",
+      "evidence": "rain flag on 1.5% of laps; 0 laps on wet-weather tyres",
+      "remaining_time_medae_s": 20.8,
+      "round": 10,
+      "season": 2024
+    },
+    {
+      "cause": "red flag",
+      "event_name": "Monaco Grand Prix",
+      "evidence": "1 red-flag period(s), first on laps 1-1",
+      "remaining_time_medae_s": 20.2,
+      "round": 8,
+      "season": 2024
+    },
+    {
+      "cause": "rain",
+      "event_name": "Miami Grand Prix",
+      "evidence": "rain flag on 3.5% of laps; 0 laps on wet-weather tyres",
+      "remaining_time_medae_s": 20.1,
+      "round": 6,
+      "season": 2025
+    }
+  ]
+}

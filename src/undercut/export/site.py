@@ -120,6 +120,24 @@ def summary(root: Path) -> dict[str, Any]:
     }
 
 
+def gallery(root: Path) -> dict[str, Any]:
+    """The error gallery (SPEC §8.5) as written by `make eval`."""
+    g = pd.read_csv(root / "reports" / "error_gallery.csv")
+    return {
+        "races": [
+            {
+                "season": int(x.season),
+                "round": int(x.round),
+                "event_name": str(x.event_name),
+                "remaining_time_medae_s": r(float(x.remaining_time_medae_s), 1),
+                "cause": str(x.cause),
+                "evidence": str(x.evidence),
+            }
+            for x in tuples_of(g)
+        ]
+    }
+
+
 # -------------------------------------------------------------------------------- deg
 
 
@@ -324,6 +342,9 @@ def write(lake: Lake, root: Path, out_root: Path) -> list[Path]:
     paths.append(p)
     p = out / "deg.json"
     p.write_text(fb.dump_json(degradation(lake)))
+    paths.append(p)
+    p = out / "gallery.json"
+    p.write_text(fb.dump_json(gallery(root)))
     paths.append(p)
     index = []
     for key in replay_races(lake):

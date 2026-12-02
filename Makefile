@@ -18,7 +18,8 @@ eval:
 	uv run undercut eval
 
 site:
-	@echo "not yet implemented (Phase 4)"
+	uv run undercut export site
+	cd web && pnpm install --frozen-lockfile && pnpm build
 
 all: data test lint eval site
 
