@@ -47,3 +47,9 @@
 
 - Done: error gallery (`reports/error_gallery.*`), README (result up front, mermaid architecture, demo GIF, limitations, attribution), model card, `make site`, two web design passes (interactive undercut hero, per-page colour, new type). A fresh clone ran `make all` to exit 0 with `reports/`, `site-data/` and golden cases byte-identical.
 - Unverified: gate 5 end to end (run after the `v1.0.0` tag exists), live forecasts for an upcoming race (see docs/decisions.md, Abu Dhabi go/no-go), touch-drag of the sandbox timeline.
+
+## 2026-12-23 session: demo video
+
+- Done: narrated walkthrough of the live site at `docs/demo.mp4` (1:55, 1920x1080, synthetic voice, captions), linked from the README.
+- Failed: `make gate-5` passes 11/13 on `main` at f4c4988. 5.10 and 5.11 fail on last-digit floating-point differences when results are regenerated; being fixed separately.
+- Unverified: the audio has not been listened to. In the replay scene, the green-flag versus safety-car pit advice and the negative soft-tyre wear estimate have not been checked.
