@@ -47,3 +47,9 @@
 
 - Done: error gallery (`reports/error_gallery.*`), README (result up front, mermaid architecture, demo GIF, limitations, attribution), model card, `make site`, two web design passes (interactive undercut hero, per-page colour, new type). A fresh clone ran `make all` to exit 0 with `reports/`, `site-data/` and golden cases byte-identical.
 - Unverified: gate 5 end to end (run after the `v1.0.0` tag exists), live forecasts for an upcoming race (see docs/decisions.md, Abu Dhabi go/no-go), touch-drag of the sandbox timeline.
+
+## 2026-12-23 session: gate 5 byte stability (SPEC §12)
+
+- Done: `make gate-5` on 2026-12-22 failed 5.10 (one CSV value) and 5.11 (golden rewritten). Cause: Accelerate changed with the macOS 27.2.1 update on Dec 14. Outputs are now rounded in `eval/run.py` and `export/golden.py` (docs/decisions.md); reports and golden cases regenerated; `tests/unit/test_writer_determinism.py` added. `site-data/` unchanged.
+- Checked: Accelerate and OpenBLAS numpy write identical `reports/` and golden files. `make test`, `make lint` and `cd web && pnpm test` pass.
+- Unverified: byte stability on Linux or another macOS version (only the OpenBLAS build above stood in for another BLAS).
