@@ -50,6 +50,7 @@
 
 ## 2026-12-23 session: gate 5 byte stability (SPEC §12)
 
-- Done: `make gate-5` on 2026-12-22 failed 5.10 (one CSV value) and 5.11 (golden rewritten). Cause: Accelerate changed with the macOS 27.2.1 update on Dec 14. Outputs are now rounded in `eval/run.py` and `export/golden.py` (docs/decisions.md); reports and golden cases regenerated; `tests/unit/test_writer_determinism.py` added. `site-data/` unchanged.
-- Checked: Accelerate and OpenBLAS numpy write identical `reports/` and golden files. `make test`, `make lint` and `cd web && pnpm test` pass.
+- Done: `make gate-5` on 2026-12-22 failed 5.10 (one CSV value) and 5.11 (golden rewritten). Cause: Accelerate changed with the macOS 27.2.1 update on Dec 14. Outputs are now rounded in `eval/` and `export/golden.py`, and `forecast/score.py` rounds its remaining-time error the same way (docs/decisions.md); reports and golden cases regenerated; `tests/unit/test_writer_determinism.py` added. `site-data/` unchanged.
+- Checked: Accelerate and OpenBLAS numpy write identical `reports/` and golden files. `make test`, `make lint` and `cd web && pnpm test` pass. `make gate-5` prints `GATE 5: PASS` (13/13) at commit 265e6f7, run in a clean git worktree; gate 3 runs `--offline` inside it, so its three online checks were not run.
+- Failed on the way: rounding only `reports/` broke gate 3.10 (the score job is compared with it to 1e-6).
 - Unverified: byte stability on Linux or another macOS version (only the OpenBLAS build above stood in for another BLAS).
