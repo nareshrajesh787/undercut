@@ -120,10 +120,10 @@ The simulator uses uniforms stratified within each previous-state group. This is
 
 **Alternatives:** pin numpy to OpenBLAS (uv has no clean way to pick between two wheels for the same platform); make M1 better conditioned (changes the model and its published numbers).
 
-## 2026-12-23: gate 5.06 fails on `docs/demo.mp4` (open, needs the owner)
+## 2026-12-23: gate 5.06 false match on `docs/demo.mp4` (closed: video moved)
 
 **What:** since `docs/demo.mp4` landed on `main` (#36), gate 5.06 reports `betting language in: ['docs/demo.mp4']`. The check decodes every tracked file under `docs/` as text, and the compressed video bytes happen to match its word pattern 7 times (for example `beT` between unreadable bytes). `docs/demo.gif` is read the same way and passes only by chance.
 
-**Proposed gate change (not made; CLAUDE.md #7):** in `c_legal`, skip files that are not text, for example those containing a NUL byte, or check only `.md` files under `docs/`. The betting rule then still covers every written page; it does not check speech or captions inside a video either way.
+**Decision (owner):** publish the video as a release asset, remove it from `docs/` and link the release from the README (#38). No gate change.
 
-**Alternative without a gate change:** publish the video as a release asset, remove it from `docs/` and point the README link there.
+**Still true of the gate:** 5.06 reads every tracked file under `docs/` as text, so `docs/demo.gif`, or any binary added there, can match by chance.
