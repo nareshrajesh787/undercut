@@ -53,3 +53,9 @@
 - Done: narrated walkthrough of the live site at `docs/demo.mp4` (1:55, 1920x1080, synthetic voice, captions), linked from the README.
 - Failed: `make gate-5` passes 11/13 on `main` at f4c4988. 5.10 and 5.11 fail on last-digit floating-point differences when results are regenerated; being fixed separately.
 - Unverified: the audio has not been listened to. In the replay scene, the green-flag versus safety-car pit advice and the negative soft-tyre wear estimate have not been checked.
+
+## 2026-12-23 session: demo video moved to a release
+
+- Done: the walkthrough is now an asset on the `demo-video` release; `docs/demo.mp4` is removed and the README links the release.
+- Failed: the committed video tripped gate check 5.06, which reads every file under `docs/` as text.
+- Unverified: the audio has not been listened to. The video is still in git history.
