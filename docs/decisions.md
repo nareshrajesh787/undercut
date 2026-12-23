@@ -112,7 +112,7 @@ The simulator uses uniforms stratified within each previous-state group. This is
 
 ## 2026-12-23: round BLAS-dependent outputs before writing them
 
-**What:** `make eval` CSVs are rounded to 9 decimals and then 5 (was 6). Golden DP expected values, conjugate posteriors and the generated `prior_cov` are rounded to 9 decimals.
+**What:** `make eval` CSVs are rounded to 9 decimals and then 5 (was 6). The score job rounds `remaining_time_error_s` with the same function (`eval.metrics.round_metric`), because gate 3.10 compares it with `reports/` to within 1e-6; published scores are not touched. Golden DP expected values, conjugate posteriors and the generated `prior_cov` are rounded to 9 decimals.
 
 **Why:** numpy's macOS arm64 wheel uses Apple's Accelerate, which ships with the OS. The committed files were written before this machine moved from macOS 26.2 to 27.2.1 (Dec 14), and the last digits of solves and matrix products no longer matched. Measured between Accelerate (27.2.1) and an OpenBLAS build of numpy 2.5.5: unrounded M1 `remaining_time_medae_s` differs by up to 8e-8 s, golden DP values by about 2e-13 and conjugate values by about 2e-15. After this change both write identical `reports/` and golden files.
 

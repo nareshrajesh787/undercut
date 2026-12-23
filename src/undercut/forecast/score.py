@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 
 from undercut.eval.backtest import forecast_race, race_laps, target_laps
-from undercut.eval.metrics import join_targets, score_laps
+from undercut.eval.metrics import join_targets, round_metric, score_laps
 from undercut.forecast.build import (
     classified_drivers,
     race_key,
@@ -115,7 +115,7 @@ def remaining_time_errors(lake: Lake, season: int, rnd: int) -> dict[str, float 
         fc = forecast_race(lake, key, c, "M1")
         sc = score_laps(join_targets(fc, target_laps(laps, cutoff_lap(int(row["total_laps"]), c))))
         v = sc.remaining_time_medae_s
-        out[f"{c:g}"] = v if np.isfinite(v) else None
+        out[f"{c:g}"] = round_metric(v) if np.isfinite(v) else None
     return out
 
 

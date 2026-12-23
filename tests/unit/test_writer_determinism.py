@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import dataclasses
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 import pandas as pd
@@ -15,6 +16,7 @@ import pytest
 
 from undercut.eval.run import _write_csv
 from undercut.export import golden
+from undercut.forecast import score
 
 
 def _csv(value: float, path: Path) -> str:
@@ -31,6 +33,20 @@ def test_eval_csv_absorbs_backend_noise(tmp_path: Path) -> None:
 def test_eval_csv_rounds_ties_the_same_way(tmp_path: Path) -> None:
     tie = 12.000125
     assert _csv(tie - 3e-13, tmp_path / "a.csv") == _csv(tie + 3e-13, tmp_path / "b.csv")
+
+
+def test_score_remaining_time_equals_reports(
+    monkeypatch: pytest.MonkeyPatch, tmp_path: Path
+) -> None:
+    # Gate 3.10 compares the score job with reports/ to 1e-6, so both must round alike.
+    raw = 11.812362223535679
+    monkeypatch.setattr(score, "race_row", lambda *a: {"total_laps": 58})
+    for name in ("race_key", "race_laps", "forecast_race", "target_laps", "join_targets"):
+        monkeypatch.setattr(score, name, lambda *a: None)
+    monkeypatch.setattr(score, "score_laps", lambda *a: SimpleNamespace(remaining_time_medae_s=raw))
+    reported = float(_csv(raw, tmp_path / "a.csv").split()[1])
+    errors = score.remaining_time_errors(None, 2025, 24)  # type: ignore[arg-type]
+    assert list(errors.values()) == [reported] * len(errors)
 
 
 def test_golden_cases_absorb_backend_noise(monkeypatch: pytest.MonkeyPatch) -> None:

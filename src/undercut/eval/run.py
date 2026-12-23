@@ -33,6 +33,7 @@ from undercut.eval.metrics import (
     covered,
     covered_scaled,
     join_targets,
+    round_metric,
     score_laps,
     standardized_abs_residuals,
     tuples_of,
@@ -60,11 +61,6 @@ LAP_COLUMNS = (
     "covered_80",
     "coverage_80_raw",
 )
-# Last digits of solves and matrix products change with the BLAS (on macOS, with the OS), by up
-# to 8e-8 s on M1 remaining time, so 6 decimals was not byte-stable. Not fewer than 5: gate 2
-# compares M0 with rtol 1e-5. The first pass makes exact ties round the same way every time.
-SNAP_DECIMALS = 9
-ROUND_DECIMALS = 5
 
 
 def eval_races(lake: Lake, seasons: Sequence[int] = EVAL_SEASONS) -> list[RaceKey]:
@@ -433,7 +429,7 @@ def write_era_shift(md_path: Path, png_path: Path, era: pd.DataFrame) -> None:
 
 
 def _write_csv(df: pd.DataFrame, path: Path) -> None:
-    df.round(SNAP_DECIMALS).round(ROUND_DECIMALS).to_csv(path, index=False)
+    round_metric(df).to_csv(path, index=False)
 
 
 def run(root: Path, reports_dir: Path | None = None, models: Sequence[str] = LAP_MODELS) -> None:
