@@ -119,3 +119,11 @@ The simulator uses uniforms stratified within each previous-state group. This is
 **Limits:** rounding makes a flip unlikely, not impossible: a value can still land within the noise of a rounding boundary. If gate 5.10 fails again on one last digit, this is the first thing to check. 4 or fewer decimals is ruled out without a gate change: gate 2 recomputes M0 and compares with `np.isclose(atol=1e-6)` and the default `rtol=1e-5`.
 
 **Alternatives:** pin numpy to OpenBLAS (uv has no clean way to pick between two wheels for the same platform); make M1 better conditioned (changes the model and its published numbers).
+
+## 2026-12-23: gate 5.06 fails on `docs/demo.mp4` (open, needs the owner)
+
+**What:** since `docs/demo.mp4` landed on `main` (#36), gate 5.06 reports `betting language in: ['docs/demo.mp4']`. The check decodes every tracked file under `docs/` as text, and the compressed video bytes happen to match its word pattern 7 times (for example `beT` between unreadable bytes). `docs/demo.gif` is read the same way and passes only by chance.
+
+**Proposed gate change (not made; CLAUDE.md #7):** in `c_legal`, skip files that are not text, for example those containing a NUL byte, or check only `.md` files under `docs/`. The betting rule then still covers every written page; it does not check speech or captions inside a video either way.
+
+**Alternative without a gate change:** publish the video as a release asset, remove it from `docs/` and point the README link there.

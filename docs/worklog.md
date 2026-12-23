@@ -60,3 +60,4 @@
 - Checked: Accelerate and OpenBLAS numpy write identical `reports/` and golden files. `make test`, `make lint` and `cd web && pnpm test` pass. `make gate-5` prints `GATE 5: PASS` (13/13) at commit 265e6f7, run in a clean git worktree; gate 3 runs `--offline` inside it, so its three online checks were not run.
 - Failed on the way: rounding only `reports/` broke gate 3.10 (the score job is compared with it to 1e-6).
 - Unverified: byte stability on Linux or another macOS version (only the OpenBLAS build above stood in for another BLAS).
+- Open: after merging `main` (#36) into the branch, `make gate-5` at 0f4cb6b fails 5.06 only (12/13), a false match on the bytes of `docs/demo.mp4`. It needs an owner decision (docs/decisions.md).
