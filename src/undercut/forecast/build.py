@@ -117,7 +117,8 @@ def utc_now() -> dt.datetime:
 
 
 def start_utc(row: pd.Series) -> dt.datetime:
-    return pd.Timestamp(row["start_utc"]).to_pydatetime().astimezone(dt.UTC)
+    start: dt.datetime = pd.Timestamp(row["start_utc"]).to_pydatetime()
+    return start.astimezone(dt.UTC)
 
 
 def clean_json(x: Any) -> Any:
