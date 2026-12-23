@@ -14,6 +14,8 @@ financial or live race decisions**.
 
 ![Demo: the night-race home with every driver's stints, the interactive undercut, and the full-field race replay](docs/demo.gif)
 
+[Narrated walkthrough with sound (about 2 minutes)](docs/demo.mp4)
+
 ## The result, up front
 
 Everything in this section is read from files that `make eval` writes to `reports/`; nothing is
