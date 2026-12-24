@@ -16,6 +16,21 @@ from undercut.types import FloatArray
 
 _SQRT_PI = math.sqrt(math.pi)
 _erf = np.frompyfunc(math.erf, 1, 1)
+
+# Last digits of solves and matrix products change with the BLAS (on macOS, with the OS), by up
+# to 8e-8 s on M1 remaining time, so 6 decimals was not byte-stable. Not fewer than 5: gate 2
+# compares M0 with rtol 1e-5. The first pass makes exact ties round the same way every time.
+SNAP_DECIMALS = 9
+ROUND_DECIMALS = 5
+
+
+def round_metric[Rounded: (float, pd.DataFrame)](x: Rounded) -> Rounded:
+    """Precision of every metric written to reports/, and of scores compared with them."""
+    if isinstance(x, pd.DataFrame):
+        return x.round(SNAP_DECIMALS).round(ROUND_DECIMALS)
+    return round(round(x, SNAP_DECIMALS), ROUND_DECIMALS)
+
+
 _PROB_EPS = 1e-6
 
 
