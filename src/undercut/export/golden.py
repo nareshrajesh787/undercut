@@ -19,6 +19,13 @@ N_DP = 50
 N_ZERO_HAZARD = 12
 N_CONJ = 12
 SEED = 2026
+# Outputs of BLAS calls differ in the last digits between machines; 9 decimals hides that and
+# stays well inside the parity tolerances (1e-6 for the DP, 1e-8 for the conjugate update).
+ROUND_DECIMALS = 9
+
+
+def rounded(x: Any) -> Any:
+    return np.round(x, ROUND_DECIMALS).tolist()
 
 
 def policy_string(policy: Any) -> str:
@@ -87,9 +94,9 @@ def solution_json(case_id: str, p: DPProblem, sol: DPSolution) -> dict[str, Any]
     return {
         "id": case_id,
         "problem": problem_json(p),
-        "expected_time_s": sol.expected_time_s,
-        "open_loop_time_s": sol.open_loop_time_s,
-        "sc_option_value_s": sol.sc_option_value_s,
+        "expected_time_s": rounded(sol.expected_time_s),
+        "open_loop_time_s": rounded(sol.open_loop_time_s),
+        "sc_option_value_s": rounded(sol.sc_option_value_s),
         "green_plan": [[s.lap, s.compound] for s in sol.green_plan],
         "policy": policy_string(sol.policy),
     }
@@ -127,7 +134,7 @@ def conjugate_cases() -> list[dict[str, Any]]:
         k = int(rng.integers(2, 8))
         mean = rng.normal(0, 1, k)
         a = rng.normal(0, 0.5, (k, k))
-        cov = a @ a.T + np.eye(k) * 0.5
+        cov = np.round(a @ a.T + np.eye(k) * 0.5, ROUND_DECIMALS)
         sigma = float(rng.uniform(0.3, 1.2))
         batches = []
         for _ in range(int(rng.integers(1, 4))):
@@ -143,8 +150,8 @@ def conjugate_cases() -> list[dict[str, Any]]:
                 "prior_cov": cov.tolist(),
                 "sigma_s": sigma,
                 "batches": [{"x": x.tolist(), "y": y.tolist()} for x, y in batches],
-                "posterior_mean": pm.tolist(),
-                "posterior_cov": pc.tolist(),
+                "posterior_mean": rounded(pm),
+                "posterior_cov": rounded(pc),
             }
         )
     return out

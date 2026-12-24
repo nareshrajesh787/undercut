@@ -109,3 +109,21 @@ The simulator uses uniforms stratified within each previous-state group. This is
 **If any step fails by Sat midday, skip:** the first official pre-registration is then the 2027 opener (CLAUDE.md, key dates), with the 2027 pre-season for dry runs.
 
 **Forecast quality is not a reason to skip.** A badly wrong public forecast is expected and is scored, never edited (SPEC §13). The 2025 Abu Dhabi replay put 2 of the top 10 inside their windows; that number is in the worklog and was not tuned.
+
+## 2026-12-23: round BLAS-dependent outputs before writing them
+
+**What:** `make eval` CSVs are rounded to 9 decimals and then 5 (was 6). The score job rounds `remaining_time_error_s` with the same function (`eval.metrics.round_metric`), because gate 3.10 compares it with `reports/` to within 1e-6; published scores are not touched. Golden DP expected values, conjugate posteriors and the generated `prior_cov` are rounded to 9 decimals.
+
+**Why:** numpy's macOS arm64 wheel uses Apple's Accelerate, which ships with the OS. The committed files were written before this machine moved from macOS 26.2 to 27.2.1 (Dec 14), and the last digits of solves and matrix products no longer matched. Measured between Accelerate (27.2.1) and an OpenBLAS build of numpy 2.5.5: unrounded M1 `remaining_time_medae_s` differs by up to 8e-8 s, golden DP values by about 2e-13 and conjugate values by about 2e-15. After this change both write identical `reports/` and golden files.
+
+**Limits:** rounding makes a flip unlikely, not impossible: a value can still land within the noise of a rounding boundary. If gate 5.10 fails again on one last digit, this is the first thing to check. 4 or fewer decimals is ruled out without a gate change: gate 2 recomputes M0 and compares with `np.isclose(atol=1e-6)` and the default `rtol=1e-5`.
+
+**Alternatives:** pin numpy to OpenBLAS (uv has no clean way to pick between two wheels for the same platform); make M1 better conditioned (changes the model and its published numbers).
+
+## 2026-12-23: gate 5.06 false match on `docs/demo.mp4` (closed: video moved)
+
+**What:** since `docs/demo.mp4` landed on `main` (#36), gate 5.06 reports `betting language in: ['docs/demo.mp4']`. The check decodes every tracked file under `docs/` as text, and the compressed video bytes happen to match its word pattern 7 times (for example `beT` between unreadable bytes). `docs/demo.gif` is read the same way and passes only by chance.
+
+**Decision (owner):** publish the video as a release asset, remove it from `docs/` and link the release from the README (#38). No gate change.
+
+**Still true of the gate:** 5.06 reads every tracked file under `docs/` as text, so `docs/demo.gif`, or any binary added there, can match by chance.

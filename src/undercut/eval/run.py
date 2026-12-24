@@ -33,6 +33,7 @@ from undercut.eval.metrics import (
     covered,
     covered_scaled,
     join_targets,
+    round_metric,
     score_laps,
     standardized_abs_residuals,
     tuples_of,
@@ -60,7 +61,6 @@ LAP_COLUMNS = (
     "covered_80",
     "coverage_80_raw",
 )
-ROUND_DECIMALS = 6
 
 
 def eval_races(lake: Lake, seasons: Sequence[int] = EVAL_SEASONS) -> list[RaceKey]:
@@ -429,7 +429,7 @@ def write_era_shift(md_path: Path, png_path: Path, era: pd.DataFrame) -> None:
 
 
 def _write_csv(df: pd.DataFrame, path: Path) -> None:
-    df.round(ROUND_DECIMALS).to_csv(path, index=False)
+    round_metric(df).to_csv(path, index=False)
 
 
 def run(root: Path, reports_dir: Path | None = None, models: Sequence[str] = LAP_MODELS) -> None:
